@@ -38,6 +38,7 @@ jobs:
         run: |
           python src/evaluate.py --cases "${{ github.event.inputs.cases }}" --out eval/report.md
           if [ -n "${{ github.event.inputs.baseline }}" ]; then
+            git fetch -q --depth=100 origin main     # checkout is shallow; older profiles are not in it
             git show "${{ github.event.inputs.baseline }}:config/profile.md" > /tmp/baseline-profile.md
             python src/evaluate.py --cases "${{ github.event.inputs.cases }}" \
               --profile /tmp/baseline-profile.md --out eval/report-baseline.md
