@@ -108,7 +108,9 @@ def main() -> None:
              f"{len(papers)} cases re-screened with `{args.profile}`; "
              f"abstract recovered for {got}. Nothing in `data/` or `archive/` was touched.", ""]
     for grp, want in (("in-zotero-but-dropped", "should now be selected"),
-                      ("previously-selected", "should stay selected")):
+                      ("previously-selected", "should stay selected"),
+                      ("rejected-and-not-saved", "should stay rejected: this arm measures how much "
+                                                 "a looser rule inflates the daily list")):
         sub = [m for m in meta if m[0] == grp]
         hit = [m for m in sub if new.get(m[3]) in ("core", "high")]
         lines += [f"## {grp} — {want}", "",
