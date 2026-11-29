@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-11-01",
-   "2026-11-28"
+   "2026-11-29"
   ]
  ],
  "items": [
@@ -497,6 +497,36 @@
    "takeaway": "用一份粪便宏基因组在全部公开宏基因组中检索，94% 的 483 名成人可找回同一人的另一份样本。",
    "reason": "不涉及质粒，但个体特异的菌株指纹可迁移到纵向队列的个体内追踪；同时提示婴儿数据公开的隐私风险。",
    "run_date": "2026-11-28"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.11.28.769857",
+   "title": "Evidence of widespread balancing selection in a bacterial pangenome",
+   "authors": "Conradsen, C.; Feil, E.; Bayliss, S. C.; Eyre-Walker, A.; Vos, M.",
+   "date": "2026-11-28",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769857",
+   "grade": "high",
+   "takeaway": "用同义位点多样性检验 accessory gene 选择；K. pneumoniae 4,071 个基因中 28.8% 呈 balancing selection。",
+   "reason": "不直接涉及质粒，但可借鉴其检验 MGE 携带 accessory gene 维持的思路，用于质粒货物基因的选择分析。",
+   "run_date": "2026-11-29"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.11.23.768622",
+   "title": "Systematic discovery of plasmid-dependent inoviruses highlights broad infectivity across divergent IncF plasmids",
+   "authors": "Githuku, E.; Kumar, H. R.; Mariano, R. T.; Rokes, A. B.; Lasek-Nesselquist, E.; Owen, S. V.",
+   "date": "2026-11-28",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768622",
+   "grade": "high",
+   "takeaway": "用 Phage DisCo 系统分离 27 株 F 依赖 inovirus，均能感染携带 F 或 pED208 的菌，宿主质粒范围宽。",
+   "reason": "属噬菌体–质粒相互作用实验研究（PDP），湿实验也算 High；可为质粒–噬菌体联合生态提供参考。",
+   "run_date": "2026-11-29"
   }
  ]
 }

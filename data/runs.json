@@ -90,5 +90,19 @@
    "PubMed": 978,
    "after_dedupe": 1366
   }
+ },
+ {
+  "date": "2026-11-29",
+  "at": "2026-11-29T11:53:16Z",
+  "candidates": 1073,
+  "screened": 73,
+  "picked": 2,
+  "by_source": {
+   "bioRxiv": 277,
+   "medRxiv": 0,
+   "Crossref": 159,
+   "PubMed": 743,
+   "after_dedupe": 1073
+  }
  }
 ]

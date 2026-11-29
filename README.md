@@ -1,6 +1,15 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-11-28 16:09. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-11-29 13:52. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-11-29 (Sun)
+
+Screened 73 · selected 2
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Systematic discovery of plasmid-dependent inoviruses highlights broad infectivity across divergent IncF plasmids](https://www.biorxiv.org/content/10.64898/2026.11.23.768622) — Githuku, E. et al. | bioRxiv | 2026-11-28 | 用 Phage DisCo 系统分离 27 株 F 依赖 inovirus，均能感染携带 F 或 pED208 的菌，宿主质粒范围宽。 | 属噬菌体–质粒相互作用实验研究（PDP），湿实验也算 High；可为质粒–噬菌体联合生态提供参考。 |
+| High | [Evidence of widespread balancing selection in a bacterial pangenome](https://www.biorxiv.org/content/10.64898/2026.11.28.769857) — Conradsen, C. et al. | bioRxiv | 2026-11-28 | 用同义位点多样性检验 accessory gene 选择；K. pneumoniae 4,071 个基因中 28.8% 呈 balancing selection。 | 不直接涉及质粒，但可借鉴其检验 MGE 携带 accessory gene 维持的思路，用于质粒货物基因的选择分析。 |
 
 ## 2026-11-28 (Sat)
 
