@@ -1,0 +1,49 @@
+name: evaluate
+
+# Re-screens eval/cases.tsv with the current profile and commits eval/report.md.
+# Touches nothing in data/ or archive/.
+on:
+  workflow_dispatch:
+    inputs:
+      cases:
+        description: "Case file to score"
+        default: "eval/cases.tsv"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trawl-eval
+  cancel-in-progress: false
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Score the cases
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+        run: python src/evaluate.py --cases "${{ github.event.inputs.cases }}" --out eval/report.md
+      - name: Commit
+        run: |
+          git config user.name  "Haotian Zheng"
+          git config user.email "49090241+marveloushaotian@users.noreply.github.com"
+          git add eval/
+          git diff --cached --quiet && { echo "no changes"; exit 0; }
+          git commit -q -m "trawl: profile evaluation"
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git rebase -q origin/main && git push -q && exit 0
+            git rebase --abort || true
+            sleep $((i * 15))
+          done
+          exit 1
