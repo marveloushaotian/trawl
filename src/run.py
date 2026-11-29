@@ -91,17 +91,31 @@ def dedupe(cands: list[dict]) -> list[dict]:
     return result
 
 
-def should_run(runs: list[dict], now: datetime, scheduled: bool) -> bool:
+MIN_GAP_HOURS = 6
+
+
+def should_run(runs: list[dict], now: datetime, scheduled: bool) -> tuple[bool, str]:
+    """Once per Helsinki day, at any hour, but never within MIN_GAP_HOURS of the last run.
+
+    This is the only place the rule lives. GitHub fires the schedule at unpredictable
+    hours, so the run takes whichever trigger arrives first; the gap keeps a late-evening
+    run and one just after midnight from splitting a day's papers across two lists.
+    """
     if not scheduled:
-        return True
-    if now.hour < 12:
-        return False
-    return not any(r["date"] == now.date().isoformat() for r in runs)
+        return True, ""
+    if any(r["date"] == now.date().isoformat() for r in runs):
+        return False, f"already ran on {now.date()}"
+    last = next((r.get("at") for r in reversed(runs) if r.get("at")), None)
+    if last:
+        gap = (datetime.now(timezone.utc) - datetime.fromisoformat(last.replace("Z", "+00:00"))).total_seconds() / 3600
+        if gap < MIN_GAP_HOURS:
+            return False, f"last run was {gap:.1f}h ago, under the {MIN_GAP_HOURS}h minimum"
+    return True, ""
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--scheduled", action="store_true", help="cron mode: run once per day after 12:00 Helsinki")
+    ap.add_argument("--scheduled", action="store_true", help="cron mode: run once per Helsinki day, whatever hour the trigger arrives")
     ap.add_argument("--render-only", action="store_true")
     ap.add_argument("--window-days", type=int, default=None)
     ap.add_argument("--reset-today", action="store_true",
@@ -119,8 +133,9 @@ def main() -> None:
     if args.render_only:
         render(items, runs, cfg, now)
         return
-    if not should_run(runs, now, args.scheduled):
-        print("Nothing to do (before 12:00 Helsinki or already ran today).")
+    due, why = should_run(runs, now, args.scheduled)
+    if not due:
+        print(f"Nothing to do: {why}.")
         return
     if args.window_days:
         cfg["window_days"] = args.window_days
