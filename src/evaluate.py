@@ -82,10 +82,12 @@ def main() -> None:
     ap.add_argument("--cases", default="eval/cases.tsv")
     ap.add_argument("--out", default="eval/report.md")
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--profile", default="config/profile.md",
+                    help="profile to score against; point at an older copy for a baseline arm")
     args = ap.parse_args()
 
     cfg = yaml.safe_load((ROOT / "config/sources.yaml").read_text())
-    profile = (ROOT / "config/profile.md").read_text()
+    profile = Path(args.profile).read_text()
     rows = [l.split("\t") for l in Path(args.cases).read_text().splitlines()[1:] if l.strip()]
 
     papers, meta = [], []
@@ -103,7 +105,7 @@ def main() -> None:
     new = {p["url"]: p.get("final", "?") for p in picked}
 
     lines = ["# Profile evaluation", "",
-             f"{len(papers)} cases re-screened with the current `config/profile.md`; "
+             f"{len(papers)} cases re-screened with `{args.profile}`; "
              f"abstract recovered for {got}. Nothing in `data/` or `archive/` was touched.", ""]
     for grp, want in (("in-zotero-but-dropped", "should now be selected"),
                       ("previously-selected", "should stay selected")):

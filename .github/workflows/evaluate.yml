@@ -8,6 +8,9 @@ on:
       cases:
         description: "Case file to score"
         default: "eval/cases.tsv"
+      baseline:
+        description: "Also score the profile as of this commit, for an A/B comparison"
+        default: ""
 
 permissions:
   contents: write
@@ -32,7 +35,13 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
-        run: python src/evaluate.py --cases "${{ github.event.inputs.cases }}" --out eval/report.md
+        run: |
+          python src/evaluate.py --cases "${{ github.event.inputs.cases }}" --out eval/report.md
+          if [ -n "${{ github.event.inputs.baseline }}" ]; then
+            git show "${{ github.event.inputs.baseline }}:config/profile.md" > /tmp/baseline-profile.md
+            python src/evaluate.py --cases "${{ github.event.inputs.cases }}" \
+              --profile /tmp/baseline-profile.md --out eval/report-baseline.md
+          fi
       - name: Commit
         run: |
           git config user.name  "Haotian Zheng"
