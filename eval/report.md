@@ -1,10 +1,10 @@
 # Profile evaluation
 
-200 cases re-screened with the current `config/profile.md`; abstract recovered for 193. Nothing in `data/` or `archive/` was touched.
+200 cases re-screened with `config/profile.md`; abstract recovered for 193. Nothing in `data/` or `archive/` was touched.
 
 ## in-zotero-but-dropped — should now be selected
 
-**21 of 100 selected** (21%)
+**18 of 100 selected** (18%)
 
 | new | old | abstract | paper |
 |---|---|---|---|
@@ -22,12 +22,12 @@
 | low | low | yes | [Connecting structure to function with the recovery of over 1000 high-quality metagenome-assembl](https://doi.org/10.1038/s41467-021-22203-2) |
 | high | maybe | NO | [Phages in the infant gut: a framework for virome development during early life](https://doi.org/10.1038/s41396-021-01090-x) |
 | low | high | yes | [Defining nosocomial transmission of Escherichia coli and antimicrobial resistance genes: a geno](https://doi.org/10.1016/s2666-5247(21)00117-8) |
-| high | high | yes | [Horizontal gene transfer and adaptive evolution in bacteria.](https://doi.org/10.1038/s41579-021-00650-4) |
-| high | high | yes | [Long-read metagenomic sequencing reveals shifts in associations of antibiotic resistance genes ](https://doi.org/10.1186/s40168-021-01216-5) |
+| low | high | yes | [Horizontal gene transfer and adaptive evolution in bacteria.](https://doi.org/10.1038/s41579-021-00650-4) |
+| low | high | yes | [Long-read metagenomic sequencing reveals shifts in associations of antibiotic resistance genes ](https://doi.org/10.1186/s40168-021-01216-5) |
 | low | low | yes | [Mendelian randomization analyses support causal relationships between blood metabolites and the](https://doi.org/10.1038/s41588-021-00968-y) |
 | low | high | yes | [Effects of early-life antibiotics on the developing infant gut microbiome and resistome: a rand](https://doi.org/10.1038/s41467-022-28525-z) |
 | low | low | yes | [Assessment of global health risk of antibiotic resistance genes](https://doi.org/10.1038/s41467-022-29283-8) |
-| high | low | yes | [Islet autoantibody seroconversion in type-1 diabetes is associated with metagenome-assembled ge](https://doi.org/10.1038/s41467-022-31227-1) |
+| low | low | yes | [Islet autoantibody seroconversion in type-1 diabetes is associated with metagenome-assembled ge](https://doi.org/10.1038/s41467-022-31227-1) |
 | low | low | yes | [Capturing the antibiotic resistome of preterm infants reveals new benefits of probiotic supplem](https://doi.org/10.1186/s40168-022-01327-7) |
 | low | low | yes | [Antibiotic resistance genes in the gut microbiota of mothers and linked neonates with or withou](https://doi.org/10.1038/s41564-022-01184-y) |
 | low | low | yes | [Gut microbiome in type 1 diabetes: the immunological perspective.](https://doi.org/10.1080/1744666x.2023.2150612) |
@@ -47,7 +47,7 @@
 | low | low | yes | [Function-based selection of synthetic communities enables mechanistic microbiome studies.](https://doi.org/10.1093/ismejo/wraf209) |
 | low | low | yes | [Protein and genomic language models chart a vast landscape of antiphage defenses](https://www.biorxiv.org/content/10.1101/2025.01.08.631966) |
 | low | low | yes | [From Microbes to Metabolites: Advances in Gut Microbiome Research in Type 1 Diabetes](https://doi.org/10.3390/metabo15020138) |
-| high | low | yes | [Conjugative Transfer from Escherichia coli to Gram-positive Bacteria: A Systematic Review and M](https://www.biorxiv.org/content/10.1101/2025.03.11.642732) |
+| low | low | yes | [Conjugative Transfer from Escherichia coli to Gram-positive Bacteria: A Systematic Review and M](https://www.biorxiv.org/content/10.1101/2025.03.11.642732) |
 | low | low | yes | [The intestinal microbiome in type 1 diabetes: bridging early childhood exposures with translati](https://doi.org/10.1016/j.coi.2025.102553) |
 | low | low | yes | [Gut microbiota development across the lifespan: Disease links and health‐promoting intervention](https://doi.org/10.1111/joim.20089) |
 | high | low | yes | [Effects of Different Feeding Patterns on the Gut Virome of 6-Month-Old Infants.](https://doi.org/10.1002/jmv.70344) |
@@ -80,7 +80,7 @@
 | high | maybe | yes | [Cross-cohort analysis reveals conserved gut virome signatures and phage-encoded auxiliary funct](https://www.biorxiv.org/content/10.64898/2026.01.21.700755) |
 | low | low | yes | [Meta-analysis of the uncultured gut microbiome across 11,115 global metagenomes reveals a candi](https://doi.org/10.1016/j.chom.2026.01.013) |
 | low | low | yes | [Genomic Determinants of Phage Activity Against Pseudomonas aeruginosa: Roles of Receptors, Defe](https://www.biorxiv.org/content/10.64898/2026.02.22.706922) |
-| low | high | yes | [Defensomes, counter-defensomes, and the remodeling of microbial communities](https://doi.org/10.1093/pnasnexus/pgag073) |
+| high | high | yes | [Defensomes, counter-defensomes, and the remodeling of microbial communities](https://doi.org/10.1093/pnasnexus/pgag073) |
 | low | low | yes | [Fitness effects of antimicrobial resistance genes in changing environments](https://www.biorxiv.org/content/10.64898/2026.03.06.710025) |
 | low | low | yes | [Discovery of novel antimicrobial resistance genes in food and fertiliser using a high-throughpu](https://www.biorxiv.org/content/10.64898/2026.03.15.711940) |
 | low | low | yes | [A simple test demonstrates that many prokaryotic accessory genes are adaptive.](https://www.biorxiv.org/content/10.64898/2026.03.16.712127) |
@@ -111,7 +111,7 @@
 
 ## previously-selected — should stay selected
 
-**76 of 100 selected** (76%)
+**75 of 100 selected** (75%)
 
 | new | old | abstract | paper |
 |---|---|---|---|
@@ -130,7 +130,7 @@
 | high | high | yes | [Schistosoma mansoni infection enhances insertion sequence activity in the host gut microbiome](https://www.biorxiv.org/content/10.64898/2026.09.23.753824) |
 | high | high | yes | [Simulating the Influence of Conjugative-Plasmid Kinetic Values on the Multilevel Dynamics of An](https://doi.org/10.1128/aac.00593-20) |
 | low | high | yes | [Whole-genome epidemiology links phage-mediated acquisition of a virulence gene to the clonal ex](https://doi.org/10.1099/mgen.0.000456) |
-| low | high | yes | [Effectiveness of CRISPR-Cas in sensitizing bacterial populations with plasmid-encoded antimicro](https://doi.org/10.1093/genetics/iyaf192) |
+| high | high | yes | [Effectiveness of CRISPR-Cas in sensitizing bacterial populations with plasmid-encoded antimicro](https://doi.org/10.1093/genetics/iyaf192) |
 | high | high | yes | [Horizontal transfer promotes allele segregation in multicopy plasmids](https://www.biorxiv.org/content/10.64898/2026.03.13.711586) |
 | high | high | yes | [Flexible genes establish widespread bacteriophage pan-genomes in cryoconite hole ecosystems](https://doi.org/10.1038/s41467-020-18236-8) |
 | low | high | NO | [Plasmid and phage lifestyles in crAssphage](https://doi.org/10.1038/s41579-025-01229-z) |
@@ -138,7 +138,7 @@
 | high | high | yes | [Host dependent maintenance of a blaNDM-1-encoding plasmid in clinical Escherichia coli isolates](https://doi.org/10.1038/s41598-020-66239-8) |
 | low | high | yes | [Phageome Analysis of Bifidobacteria-Rich Samples.](https://doi.org/10.1007/978-1-0716-1274-3_7) |
 | low | high | yes | [NDM-5-plasmid diversity in multiple international high-risk Escherichia coli clones associated ](https://doi.org/10.1016/j.vetmic.2024.110338) |
-| high | high | yes | [Gut microbiota wellbeing index predicts overall health in a cohort of 1000 infants.](https://doi.org/10.1038/s41467-024-52561-6) |
+| low | high | yes | [Gut microbiota wellbeing index predicts overall health in a cohort of 1000 infants.](https://doi.org/10.1038/s41467-024-52561-6) |
 | high | high | yes | [Ecological Structuring of Temperate Bacteriophages in the Inflammatory Bowel Disease-Affected G](https://doi.org/10.3390/microorganisms8111663) |
 | high | high | yes | [Identification and characterization of thousands of bacteriophage satellites across bacteria](https://www.biorxiv.org/content/10.1101/2022.09.14.508007) |
 | high | high | yes | [Genome-Based Analyses of Fitness Effects and Compensatory Changes Associated with Acquisition o](https://doi.org/10.3390/antibiotics10010090) |
@@ -154,7 +154,7 @@
 | high | high | yes | [Rapid modular evolution of antiviral repertoires in P2 phages and their P4 satellites: shuttlin](https://www.biorxiv.org/content/10.64898/2026.02.27.708500) |
 | high | high | yes | [Horizontal transfer of chromosomal DNA mediated by an integrative and conjugative element gener](https://www.biorxiv.org/content/10.64898/2026.03.24.713927) |
 | high | high | yes | [Mobile Integrons Encode Phage Defence Systems](https://www.biorxiv.org/content/10.1101/2024.07.02.601719) |
-| high | high | yes | [New insights regarding Acinetobacter genomic island-related elements.](https://doi.org/10.1016/j.ijantimicag.2020.106117) |
+| low | high | yes | [New insights regarding Acinetobacter genomic island-related elements.](https://doi.org/10.1016/j.ijantimicag.2020.106117) |
 | high | high | yes | [Accurate identification of bacteriophages from metagenomic data using Transformer](https://doi.org/10.1093/bib/bbac258) |
 | high | high | yes | [What do we know about plasmids carried by members of the Acinetobacter genus?](https://doi.org/10.1007/s11274-020-02890-7) |
 | high | high | yes | [Proof-of-concept of host attribution of antimicrobial resistance genes using wastewater Hi-C me](https://doi.org/10.2166/wh.2025.162) |
@@ -168,14 +168,14 @@
 | low | high | yes | [A role for ColV plasmids in the evolution of pathogenic Escherichia coli ST58](https://doi.org/10.1038/s41467-022-28342-4) |
 | high | high | yes | [Common Oral Medications Lead to Prophage Induction in Bacterial Isolates from the Human Gut.](https://doi.org/10.3390/v13030455) |
 | high | high | yes | [Antimicrobial resistance dissemination via horizontal gene transfer is constrained in stratifie](https://doi.org/10.1038/s42003-026-09857-8) |
-| low | high | yes | [Heterogeneous multicopy of blaCTX-M variants on the same plasmid enhances evolutionary adaptabi](https://doi.org/10.1038/s41467-026-69266-7) |
+| high | high | yes | [Heterogeneous multicopy of blaCTX-M variants on the same plasmid enhances evolutionary adaptabi](https://doi.org/10.1038/s41467-026-69266-7) |
 | high | high | yes | [Role of mobile genetic elements in the global dissemination of the carbapenem resistance gene b](https://doi.org/10.1038/s41467-022-28819-2) |
 | high | high | yes | [Interaction of bacteriophage P1 with an epiphytic Pantoea agglomerans strain—the role of the in](https://doi.org/10.3389/fmicb.2024.1356206) |
 | high | high | yes | [Analysis of metagenome-assembled viral genomes from the human gut reveals diverse putative CrAs](https://doi.org/10.1038/s41467-021-21350-w) |
 | high | high | yes | [Plasmid copy number affects the DNA methylation-driven expression dynamics of the CfrBI restric](https://www.biorxiv.org/content/10.64898/2025.12.04.692298) |
 | high | high | yes | [Pangenome sequence evolution within human gut microbiomes is explained by gene-specific rather ](https://www.biorxiv.org/content/10.1101/2020.09.30.319558) |
 | high | high | yes | [Evolution of the gut microbiome in infancy: recent advances.](https://doi.org/10.1097/mco.0000000000001209) |
-| high | high | yes | [Quantification of discrete gut bacterial strains following fecal transplantation for recurrent ](https://www.biorxiv.org/content/10.1101/2020.09.10.292136) |
+| low | high | yes | [Quantification of discrete gut bacterial strains following fecal transplantation for recurrent ](https://www.biorxiv.org/content/10.1101/2020.09.10.292136) |
 | low | high | yes | [Concurrent carriage of blaNDM plasmids in distinct Gram-negative bacterial species in the gut m](https://doi.org/10.1093/jac/dkag229) |
 | low | high | yes | [FirmiData: a set of 40 genomes of Firmicutes with a curated annotation of ICEs and IMEs.](https://doi.org/10.1186/s13104-022-06036-w) |
 | high | high | yes | [Phage-mediated peripheral kill-the-winner facilitates the maintenance of costly antibiotic resi](https://doi.org/10.1038/s41467-025-61055-y) |
@@ -200,8 +200,8 @@
 | high | high | yes | [Why do plasmids manipulate the expression of bacterial phenotypes?](https://doi.org/10.1098/rstb.2020.0461) |
 | high | high | yes | [TADB 3.0: an updated database of bacterial toxin–antitoxin loci and associated mobile genetic e](https://doi.org/10.1093/nar/gkad962) |
 | high | high | yes | [Biofilms can act as plasmid reserves in the absence of plasmid specific selection](https://doi.org/10.1038/s41522-021-00249-w) |
-| low | high | yes | [Dynamics of IS1071 and Its Accessory Gene Functions During Start-Up of an On-Farm Biopurificati](https://doi.org/10.1111/1462-2920.70120) |
-| high | high | yes | [Small amounts of misassembly can have disproportionate effects on pangenome-based metagenomic a](https://www.biorxiv.org/content/10.1101/2024.10.11.617902) |
+| high | high | yes | [Dynamics of IS1071 and Its Accessory Gene Functions During Start-Up of an On-Farm Biopurificati](https://doi.org/10.1111/1462-2920.70120) |
+| low | high | yes | [Small amounts of misassembly can have disproportionate effects on pangenome-based metagenomic a](https://www.biorxiv.org/content/10.1101/2024.10.11.617902) |
 | low | high | yes | [Combinatorial Algorithms for Strain Level Metagenomic Microbial Detection and Quantification](https://www.biorxiv.org/content/10.1101/2020.06.12.149245) |
 | high | high | yes | [Linear scaling reveals low-dimensional structure in observable microbial dynamics](https://doi.org/10.1073/pnas.2536565123) |
 | high | high | yes | [Genetic Architecture and Fitness of Bacterial Interspecies Hybrids](https://doi.org/10.1093/molbev/msaa307) |
