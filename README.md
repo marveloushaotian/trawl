@@ -1,6 +1,16 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-11-30 00:03. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-01 00:04. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-01 (Tue)
+
+Screened 323 · selected 3
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [A 29‐Year Surveillance Reveals Helper‐Plasmid‐Mediated Convergence of Carbapenem‐Resistance and Hypervirulence of Klebsiella pneumoniae in China](https://doi.org/10.1002/advs.78849) — Heng H et al. | Adv Sci | 2026-11-29 | 29年946株+1.5万国家基因组构建 plasmidome，揭示 helper plasmid 介导非可移动 hv 质粒进入 CR 谱系 | 虽为单一病原菌，但分析了质粒谱系、共携带与融合及跨克隆传播，属质粒群体层面结论；可借鉴其时间解析 plasmidome 思路。 |
+| High | [Interhost gut microbiome connectivity drives mass host colonization and buffers against antibiotic-induced collapse](https://doi.org/10.1371/journal.pbio.3003721) — Bañuelos M et al. | PLoS Biol | 2026-11-30 | 斑马鱼模型中，宿主间扩散形成再播种反馈，使 CD50 剂量下定殖由随机变为普遍，并缓冲抗生素扰动。 | 属肠道菌群组装与传播的生态模型，非质粒研究；其定殖–扩散模型可借鉴于质粒在宿主间传播与扰动后恢复。 |
+| High | [Artefact or ecology? Integrating bacteria-phage defence and mobilome signatures to distinguish human-associated MAGs from probable contaminants in low biomass cancer metagenomes](https://www.biorxiv.org/content/10.64898/2026.11.27.769564) — Muthuraman, V. et al. | bioRxiv | 2026-11-30 | 用 phage-host、defence 与 mobilome（IS、质粒、prophage）特征区分肿瘤 MAG 的人源菌与污染，污染 MAG 质粒序列负担约高 20 倍。 | 可借鉴：用 mobilome 特征做 MAG 质量/污染判定；defence 与 MGE 联合分析；但样本为癌症低生物量，故仅 High。 |
 
 ## 2026-11-30 (Mon)
 
