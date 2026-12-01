@@ -3,8 +3,33 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-01"
+   "2026-12-02"
   ]
  ],
- "items": []
+ "items": [
+  {
+   "source": "Antibiotics",
+   "doi": "10.3390/antibiotics15121208",
+   "title": "Aztreonam–Avibactam-Resistant NDM-5 Escherichia coli ST617 High-Risk Clone: Clinical Implications—Genomics",
+   "authors": "Gona F, Tempesta A, Boscarelli L, Grassi P, Manuele R, Montineri A",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.3390/antibiotics15121208",
+   "grade": "high",
+   "takeaway": "4 株近同源 E. coli ST617（1–6 SNPs）中，同一 replicon 以游离质粒、多 replicon 共整合体或染色体整合串联结构出现，提示 IS6/IS26 介导重组。",
+   "reason": "虽是临床分离株，但用 HiFi 长读长分析了 IS26 模块与质粒骨架的重组和共整合，可作 MGE 可塑性的参考案例。",
+   "run_date": "2026-12-02"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00822-26",
+   "title": "Prophage induction states drive structural and synergistic outcomes in marine bacterial biofilms",
+   "authors": "Tuttle M, Steinbach G, Goel T, Weitz J, Buchan A",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1128/msystems.00822-26",
+   "grade": "high",
+   "takeaway": "宿主质粒基因型决定两种异免疫原噬菌体处于高/低诱导态，进而塑造 biofilm 结构与竞争结果，共培养出现共存与协同增强。",
+   "reason": "质粒基因型调控 prophage 诱导，属质粒–噬菌体联合生态的实验证据；湿实验、海洋体系，但结论可推广。",
+   "run_date": "2026-12-02"
+  }
+ ]
 }

@@ -1,6 +1,16 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-01 00:04. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-02 01:48. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-02 (Wed)
+
+Screened 395 · selected 3
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Aztreonam–Avibactam-Resistant NDM-5 Escherichia coli ST617 High-Risk Clone: Clinical Implications—Genomics](https://doi.org/10.3390/antibiotics15121208) — Gona F et al. | Antibiotics | 2026-12-01 | 4 株近同源 E. coli ST617（1–6 SNPs）中，同一 replicon 以游离质粒、多 replicon 共整合体或染色体整合串联结构出现，提示 IS6/IS26 介导重组。 | 虽是临床分离株，但用 HiFi 长读长分析了 IS26 模块与质粒骨架的重组和共整合，可作 MGE 可塑性的参考案例。 |
+| High | [The mcr-1-bearing IncI2 plasmid promotes persistence of MDR IncFII plasmids through PcnR-mediated cross-plasmid copy-number regulation.](https://doi.org/10.1038/s41467-026-79079-3) — He K et al. | Nat Commun | 2026-10-31 | IncI2 质粒编码的 PcnR 通过 repA tap 反义 RNA 样元件跨质粒调控 IncFII 拷贝数，促进共存质粒的持续存在。 | 属质粒维持与拷贝数理论/实验研究，可迁移：质粒共存与互作可解释宏基因组中共现模式及 read 归属。 |
+| High | [Prophage induction states drive structural and synergistic outcomes in marine bacterial biofilms](https://doi.org/10.1128/msystems.00822-26) — Tuttle M et al. | mSystems | 2026-12-01 | 宿主质粒基因型决定两种异免疫原噬菌体处于高/低诱导态，进而塑造 biofilm 结构与竞争结果，共培养出现共存与协同增强。 | 质粒基因型调控 prophage 诱导，属质粒–噬菌体联合生态的实验证据；湿实验、海洋体系，但结论可推广。 |
 
 ## 2026-12-01 (Tue)
 

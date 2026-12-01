@@ -313,5 +313,42 @@
   "takeaway": "用 phage-host、defence 与 mobilome（IS、质粒、prophage）特征区分肿瘤 MAG 的人源菌与污染，污染 MAG 质粒序列负担约高 20 倍。",
   "reason": "可借鉴：用 mobilome 特征做 MAG 质量/污染判定；defence 与 MGE 联合分析；但样本为癌症低生物量，故仅 High。",
   "run_date": "2026-12-01"
+ },
+ {
+  "source": "mSystems",
+  "doi": "10.1128/msystems.00822-26",
+  "title": "Prophage induction states drive structural and synergistic outcomes in marine bacterial biofilms",
+  "authors": "Tuttle M, Steinbach G, Goel T, Weitz J, Buchan A",
+  "date": "2026-12-01",
+  "url": "https://doi.org/10.1128/msystems.00822-26",
+  "grade": "high",
+  "takeaway": "宿主质粒基因型决定两种异免疫原噬菌体处于高/低诱导态，进而塑造 biofilm 结构与竞争结果，共培养出现共存与协同增强。",
+  "reason": "质粒基因型调控 prophage 诱导，属质粒–噬菌体联合生态的实验证据；湿实验、海洋体系，但结论可推广。",
+  "run_date": "2026-12-02"
+ },
+ {
+  "source": "Antibiotics",
+  "doi": "10.3390/antibiotics15121208",
+  "title": "Aztreonam–Avibactam-Resistant NDM-5 Escherichia coli ST617 High-Risk Clone: Clinical Implications—Genomics",
+  "authors": "Gona F, Tempesta A, Boscarelli L, Grassi P, Manuele R, Montineri A",
+  "date": "2026-12-01",
+  "url": "https://doi.org/10.3390/antibiotics15121208",
+  "grade": "high",
+  "takeaway": "4 株近同源 E. coli ST617（1–6 SNPs）中，同一 replicon 以游离质粒、多 replicon 共整合体或染色体整合串联结构出现，提示 IS6/IS26 介导重组。",
+  "reason": "虽是临床分离株，但用 HiFi 长读长分析了 IS26 模块与质粒骨架的重组和共整合，可作 MGE 可塑性的参考案例。",
+  "run_date": "2026-12-02"
+ },
+ {
+  "source": "Nat Commun",
+  "pmid": "43113687",
+  "doi": "10.1038/s41467-026-79079-3",
+  "title": "The mcr-1-bearing IncI2 plasmid promotes persistence of MDR IncFII plasmids through PcnR-mediated cross-plasmid copy-number regulation.",
+  "authors": "He K, Bai Y, Cui J, Dong Y, Xing S, Wei Z",
+  "date": "2026-10-31",
+  "url": "https://doi.org/10.1038/s41467-026-79079-3",
+  "grade": "high",
+  "takeaway": "IncI2 质粒编码的 PcnR 通过 repA tap 反义 RNA 样元件跨质粒调控 IncFII 拷贝数，促进共存质粒的持续存在。",
+  "reason": "属质粒维持与拷贝数理论/实验研究，可迁移：质粒共存与互作可解释宏基因组中共现模式及 read 归属。",
+  "run_date": "2026-12-02"
  }
 ]
