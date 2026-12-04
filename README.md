@@ -1,6 +1,15 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-03 13:03. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-04 13:02. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-04 (Fri)
+
+Screened 294 · selected 2
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| **Core** | [Conjugation machinery divergence defines F-like plasmid species](https://www.biorxiv.org/content/10.64898/2026.12.02.770823) — Matlock, W. et al. | bioRxiv | 2026-12-03 | F-like 质粒 T4SSF 接合机器分化（含 TraN 变体）划定质粒“物种”及基因交换边界，限制宿主范围。 | 命中主线 4、6：质粒分类/进化与宿主范围；可借鉴 TraN 作为质粒聚类与宿主预测特征。 |
+| High | [Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery](https://www.medrxiv.org/content/10.64898/2026.12.02.26369364) — Gounot, J.-S. E. E. et al. | medRxiv | 2026-12-03 | 约800份纵向粪便宏基因组揭示CPE清除伴随微生物组恢复的多状态轨迹网络，仅稳定终态清除率高。 | 不涉及质粒；可借鉴其纵向宏基因组状态转移/轨迹网络建模，用于个体内耐药组与菌群动态分析。 |
 
 ## 2026-12-03 (Thu)
 

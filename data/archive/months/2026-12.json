@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-03"
+   "2026-12-04"
   ]
  ],
  "items": [
@@ -54,6 +54,36 @@
    "takeaway": "Population models 显示 plasmid-dependent phages 可压低高代价质粒丰度、抵消群体层面代价，延长其存续。",
    "reason": "命中质粒维持理论与噬菌体–质粒相互作用（质粒悖论），模型思路可迁移到质粒–噬菌体共变分析。",
    "run_date": "2026-12-03"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.02.770823",
+   "title": "Conjugation machinery divergence defines F-like plasmid species",
+   "authors": "Matlock, W.; Frankel, G.; Lipworth, S.; MacLean, R. C.; Mulkern, A. J.; Nagy, D.; Stoesser, N.; Williams, T. A.",
+   "date": "2026-12-03",
+   "version": "1",
+   "category": "genetics",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770823",
+   "grade": "core",
+   "takeaway": "F-like 质粒 T4SSF 接合机器分化（含 TraN 变体）划定质粒“物种”及基因交换边界，限制宿主范围。",
+   "reason": "命中主线 4、6：质粒分类/进化与宿主范围；可借鉴 TraN 作为质粒聚类与宿主预测特征。",
+   "run_date": "2026-12-04"
+  },
+  {
+   "source": "medRxiv",
+   "doi": "10.64898/2026.12.02.26369364",
+   "title": "Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery",
+   "authors": "Gounot, J.-S. E. E.; On, Y. Y.; Pohan, C.; Tin, J. Y.; Jaffar, F. B. M.; Chua, J. Y.; Lim, A. Y.; Loy, S. Q. D.; Koh, V.; Lye, D. C.; Ng, O. T.; Marimuthu, K.; Nagarajan, N.",
+   "date": "2026-12-03",
+   "version": "1",
+   "category": "public and global health",
+   "published_doi": "",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369364",
+   "grade": "high",
+   "takeaway": "约800份纵向粪便宏基因组揭示CPE清除伴随微生物组恢复的多状态轨迹网络，仅稳定终态清除率高。",
+   "reason": "不涉及质粒；可借鉴其纵向宏基因组状态转移/轨迹网络建模，用于个体内耐药组与菌群动态分析。",
+   "run_date": "2026-12-04"
   },
   {
    "source": "Adv Sci",
