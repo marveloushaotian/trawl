@@ -5,8 +5,10 @@ high	high	Antibiotics	2026-12-01	Aztreonam–Avibactam-Resistant NDM-5 Escherich
 high	high	PLoS Biol	2026-12-02	DNA-damaging bacteriocins from human gut Escherichia coli trigger prophage induction and promote lysogeny	https://doi.org/10.1371/journal.pbio.3003844
 high	high	mSystems	2026-12-01	Prophage induction states drive structural and synergistic outcomes in marine bacterial biofilms	https://doi.org/10.1128/msystems.00822-26
 high	high	mSystems	2026-12-02	Do plasmid-dependent phages promote the survival of costly plasmids?	https://doi.org/10.1128/msystems.01292-26
+high	low	Antibiotics	2026-12-04	Emergence of Extended-Spectrum Beta-Lactamase-Producing Haemophilus influenzae in Sweden: First Reported Strain Outside Portugal	https://doi.org/10.3390/antibiotics15121220
 high	low	Appl Environ Microbiol	2026-12-02	Seasonal environmental pressure drives co-restructuring of the resistome, mobilome, and host community in an urban wastewater microbiome	https://doi.org/10.1128/aem.01316-26
 high	low	BMC Genomics	2026-12-03	Characterisation of Staphylococcus aureus from Italian red deer and of its prophages that harbour the bovine leukocidin lukM/lukF-P83.	https://doi.org/10.1186/s12864-026-13625-7
+high	low	Bioinformatics	2026-12-04	CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data	https://doi.org/10.1093/bioinformatics/btag914
 high	low	Commun Biol	2026-12-03	Recurrent MSHA pathway mutations confer phage resistance with physiological costs and a shared transcriptional signature	https://doi.org/10.1038/s42003-026-11225-5
 high	low	Front Microbiol	2026-12-01	Genomic and phenotypic characterization of a purposively selected panel of non-O157 Shiga toxin-producing Escherichia coli from Xinjiang, China: polyclonal structure, virulence, and transferable resis	https://doi.org/10.3389/fmicb.2026.1976136
 high	low	Front Microbiol	2026-12-02	Deciphering DNA viral communities in marmot gut: antimicrobial potential, metabolic contributions, and candidate antibiotic resistance-associated genes	https://doi.org/10.3389/fmicb.2026.2005339
@@ -20,6 +22,7 @@ high	low	Sci Rep	2026-12-02	First linear megaplasmid identified in a clinical is
 high	low	bioRxiv	2026-12-01	Post-fire soil viral communities follow trait-based recovery trajectories with consequences for nitrogen cycling	https://www.biorxiv.org/content/10.64898/2026.11.29.770030
 high	low	bioRxiv	2026-12-02	Specificity-subunit truncation drives repeated loss of Type I restriction in multi-host Streptococcus agalactiae	https://www.biorxiv.org/content/10.64898/2026.11.30.770246
 high	low	bioRxiv	2026-12-03	From bacterial growth to viral production: the physiological transformation of an infected cell	https://www.biorxiv.org/content/10.64898/2026.12.02.770892
+low		3 Biotech	2026-12-02	Microbiome-immune crosstalk in respiratory health and disease: insights from the lung microbiome and gut-airway axis.	https://doi.org/10.1007/s13205-026-05143-w
 low		ACS Appl Bio Mater	2026-12-03	Engineering a Dual Gel-Channel Device: Toward a Vascularized Intestine on Chip.	https://doi.org/10.1021/acsabm.6c01283
 low		ACS Chem Neurosci	2026-12-03	DJ-1 Protects Spinal Dorsal Horn Neurons via Nrf2-Keap1 Signaling: A Potential Preventive Target for Chronic Post-thoracotomy Pain.	https://doi.org/10.1021/acschemneuro.6c00512
 low		ACS Nano	2026-12-01	Bispecific Nanobody Broadly Neutralizes and Cross-Protects against Three Highly Pathogenic Human Coronaviruses.	https://doi.org/10.1021/acsnano.6c10948
@@ -35,6 +38,7 @@ low		Adv Sci	2026-12-03	Targeting MCAM and Exploiting NBS1 Loss for Effective AD
 low		Adv Sci (Weinh)	2026-12-03	The Promise and the Paradox of Agricultural Microbial Biotechnology: Three Decades of Failure Modes, a Convergence Roadmap, and the Path to Lasting Field Success.	https://doi.org/10.1002/advs.79104
 low		Aging Cell	2026-12-01	Dietary Hercynine Protects Intestinal Stem Cell Function During Epithelial Repair and Aging Through Insulin Signaling.	https://doi.org/10.1111/acel.70861
 low		Aging Cell	2026-12-01	Intra-Ovarian Menstrual Blood-Derived Mesenchymal Stem Cell Transplantation Improves Reproductive Function and Is Accompanied by Multisystem Phenotypic Benefits in Naturally Aged Rats.	https://doi.org/10.1111/acel.70845
+low		Alzheimers Dement	2026-12-01	Abstract Supplement: Basic Science and Pathogenesis.	https://doi.org/10.1002/alz71965_004772
 low		Am J Pathol	2026-12-02	Effects of stress on the gut microenvironment in a murine model of post-traumatic stress disorder.	https://doi.org/10.1016/j.ajpath.2026.11.005
 low		Am J Physiol Heart Circ Physiol	2026-12-02	Pulmonary Clearance Clarifies Molecular Hydrogen Pharmacokinetics.	https://doi.org/10.1152/ajpheart.90229.2026
 low		Am J Physiol Regul Integr Comp Physiol	2026-12-02	The Gut microbiome in hypertensive disorders of pregnancy: Health implications and Probiotic insights.	https://doi.org/10.1152/ajpregu.90124.2026
@@ -53,6 +57,9 @@ low		Antibiotics	2026-12-03	Antibiotic Exposure and Wound Culture Profiles in Ha
 low		Antibiotics	2026-12-03	Phaeopyridones D–I, New 2-Pyridone Derivatives with Antibacterial Activity from Endophytic Fungus Phaeobotryon negundinis 12020	https://doi.org/10.3390/antibiotics15121217
 low		Antibiotics	2026-12-03	Prevalence of MRSA Colonization of Horses in the Community and of Humans in Regular Contact with Them	https://doi.org/10.3390/antibiotics15121214
 low		Antibiotics	2026-12-03	Vegetation Length Predicts Blood Culture Time to Positivity in Staphylococcus aureus Infective Endocarditis: A 12-Year Retrospective Cohort Study	https://doi.org/10.3390/antibiotics15121213
+low		Antibiotics	2026-12-04	A Preliminary Three-Site Read-Based Metagenomic Study Revealing Microbial Diversity and Metabolic Potential in Agricultural and Coastal Soils of Kuwait	https://doi.org/10.3390/antibiotics15121225
+low		Antibiotics	2026-12-04	Antibacterial Mechanism and Field Application of Dandelion Root Ethanolic Extract Against Multidrug-Resistant Salmonella in Laying Hens	https://doi.org/10.3390/antibiotics15121226
+low		Antibiotics	2026-12-04	Antibiotic Resistance in Respiratory Tract Infections: Current Challenges and Future Perspectives	https://doi.org/10.3390/antibiotics15121224
 low		Anticancer Res	2026-12-01	Subcellular Hydrogen Peroxide Generation and Epithelial-Mesenchymal Plasticity in Non-small-cell Lung Cancer Cells.	https://doi.org/10.21873/anticanres.18484
 low		Antimicrob Agents Chemother	2026-12-03	Broad and uniform in vitro activity of the second-generation fungerp SCY-247 across clinical Candida isolates	https://doi.org/10.1128/aac.01112-26
 low		Antimicrob Agents Chemother	2026-12-03	Echinocandins in the prevention and treatment of Pneumocystis jirovecii pneumonia: a reappraisal of current evidence	https://doi.org/10.1128/aac.00955-26
@@ -70,6 +77,8 @@ low		Appl Environ Microbiol	2026-12-01	Refining direct molecular detection of th
 low		Appl Environ Microbiol	2026-12-01	The VacA homolog differentially regulates conidiation via calcium homeostasis in Aspergillus nidulans and osmotic stress adaptation in Aspergillus fumigatus	https://doi.org/10.1128/aem.01346-26
 low		Appl Environ Microbiol	2026-12-02	An improved and expanded protocol for 14 CO 2 assimilation assays in environmental and cultured microbial communities	https://doi.org/10.1128/aem.01410-26
 low		Appl Environ Microbiol	2026-12-03	Cold shock protein CapB regulates organic compound tolerance via releasing outer membrane vesicles in Pseudomonas putida KT2440	https://doi.org/10.1128/aem.01758-26
+low		Appl Environ Microbiol	2026-12-04	Engineering the hyperthermophilic archaeon Pyrococcus furiosus for 2,3-butanediol production informed by metabolic modeling and metabolomics	https://doi.org/10.1128/aem.01408-26
+low		Appl Environ Microbiol	2026-12-04	The enterococcal endolysin LysH1 has cross-class activity against Mediterraneibacter gnavus	https://doi.org/10.1128/aem.01416-26
 low		Arch Virol	2026-12-04	Identification and molecular characterization of a novel duamitovirus infecting the plant-pathogenic fungus Serpula himantioides.	https://doi.org/10.1007/s00705-026-06786-z
 low		BMC Microbiol	2026-12-01	Correction: The healthy human gut as a covert reservoir for mobile antimicrobial resistance: nationwide genomic surveillance of Enterobacter cloacae complex in China	https://doi.org/10.1186/s12866-026-05894-9
 low		BMC Microbiol	2026-12-01	De novo mutations arising in Candida glabrata evolved in simulated host environments reveal niche-specific adaptive pathways driven by regulatory change	https://doi.org/10.1186/s12866-026-05930-8
@@ -90,6 +99,7 @@ low		BMC Microbiol	2026-12-04	Emergence of plasmid-mediated tigecycline resistan
 low		BMC Microbiol	2026-12-04	Smartphone-assisted measurement of streptococcal disk diffusion inhibition zones using convolutional neural networks and internal disk calibration	https://doi.org/10.1186/s12866-026-05869-w
 low		Benef Microbes	2026-12-02	Psychobiotics and allostatic overload: Probiotic strategies for the gut-brain axis in stress-related mental disorders.	https://doi.org/10.1163/18762891-bja00138
 low		Biochem Biophys Res Commun	2026-12-02	Glucocorticoid receptor-driven signaling networks in dexamethasone-induced osteoporosis.	https://doi.org/10.1016/j.bbrc.2026.154988
+low		Biochem J	2026-12-04	The omega subunit of RNA polymerase modulates sensitivity to Rho-dependent transcription termination in Escherichia coli.	https://doi.org/10.1042/bcj20260473
 low		Biochim Biophys Acta Gen Subj	2026-12-01	Delivery of AKT1 to epithelial ovarian cancer cells disrupts spheroid formation.	https://doi.org/10.1016/j.bbagen.2026.131030
 low		Bioinformatics	2026-12-01	MetaTracer: An alignment-based framework for high-resolution taxonomic and functional assignment of bacterial metatranscriptomic reads	https://doi.org/10.1093/bioinformatics/btag870
 low		Bioinformatics	2026-12-01	REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning	https://doi.org/10.1093/bioinformatics/btag901
@@ -103,8 +113,11 @@ low		CNS Neurosci Ther	2026-12-01	Microbiota-Derived Acetate Alleviates Cognitiv
 low		CNS Neurosci Ther	2026-12-01	Shouhui Tongbian Capsule Alleviates Depressive-Associated Behavior and Dopaminergic Neurodegeneration in a Mouse Model of Parkinson's Disease Depression.	https://doi.org/10.1002/cns.71299
 low		CRISPR J	2026-12-02	CRISPR-Cas Interference Decays Rapidly with Distance from the Leader Sequence in a Long Array.	https://doi.org/10.1177/25731599261512232
 low		Cancer Lett	2026-12-02	Colorectal Cancer Liver Metastasis: From Niche Formation to Precision Therapy.	https://doi.org/10.1016/j.canlet.2026.219017
+low		Cancer Res	2026-12-04	Carnitine-Linked Metabolism in Cancer: A Context-Dependent Tumor-Host Therapeutic Axis.	https://doi.org/10.1158/0008-5472.can-26-3667
+low		Cell Host Microbe	2026-12-01	Mucoricin binding to β-glucan sites on germinating Mucorales spores disrupts neutrophil clustering to promote pathogenicity	https://doi.org/10.1016/j.chom.2026.11.008
 low		Cell Rep	2026-12-01	SARS-CoV-2 variants rewire host RNA and RBP landscapes through distinct post-transcriptional programs.	https://doi.org/10.1016/j.celrep.2026.118354
 low		Cell Rep	2026-12-03	Engineered probiotics for targeted delivery of PD-L1-expressing vesicles and immunomodulatory treatment of inflammatory bowel diseases.	https://doi.org/10.1016/j.celrep.2026.118422
+low		Chem Biodivers	2026-12-01	Anthocyanin-Rich Mulberry Extracts Alleviate Hepatic Lipid Accumulation and Shape Gut Microbiota in High-Fat-Induced Obesity Mice.	https://doi.org/10.1002/cbdv.71996
 low		Chem Biodivers	2026-12-01	Multitarget Molecular Mechanisms of Natural Bioactives in Modulating Lipid Metabolism, Inflammation, and Gut-Liver Axis in Nonalcoholic Fatty Liver Disease.	https://doi.org/10.1002/cbdv.71935
 low		Chembiochem	2026-12-04	Rationally Designed Heteroleptic Copper (II) Complexes for Triple-Negative Breast Cancer: Structural Tuning Enhances Reactive Oxygen Species-Mediated Cytotoxicity.	https://doi.org/10.1002/cbic.70625
 low		Chin J Integr Med	2026-12-02	Electroacupuncture According to Voll Mitigates Ovariectomy-Induced Osteoporosis in Rats via Alterations in Gut Microbiota.	https://doi.org/10.1007/s11655-026-3863-z
@@ -118,8 +131,10 @@ low		Clin Microbiol Rev	2026-12-02	Klebsiella pneumoniae virulence nomenclature	
 low		Clin Nutr ESPEN	2026-12-01	Associations of nutritional status and micronutrient concentrations with neuromuscular function six months after ICU discharge: an ancillary analysis of the FATCOVID cohort.	https://doi.org/10.1016/j.clnesp.2026.105269
 low		Clinics (Sao Paulo)	2026-12-01	Human milk-derived immunoglobulin A in newborns undergoing gastroschisis surgery: a therapeutic approach to postoperative care.	https://doi.org/10.1016/j.clinsp.2026.101234
 low		Commun Biol	2026-12-03	Uncovering natural products from Euglena mutabilis consortia through combined metabolomics and metagenomics	https://doi.org/10.1038/s42003-026-11328-z
+low		Commun Biol	2026-12-04	NLRP6: immune system adaptor and master mediator of the microbiome	https://doi.org/10.1038/s42003-026-11434-y
 low		Curr Environ Health Rep	2026-12-03	The Developing Gut Microbiome as a Link Between Environmental Mixtures and Child Neurodevelopment.	https://doi.org/10.1007/s40572-026-00577-z
 low		Curr Issues Mol Biol	2026-12-01	Targeting CIDEB in MASLD: A Narrative Review Spanning from Lipid Droplet Pathobiology to Therapeutic Translation	https://doi.org/10.3390/cimb48121314
+low		Curr Issues Mol Biol	2026-12-04	GLP-1-Based Therapies in Psoriasis: Immunometabolic Mechanisms and Clinical Evidence	https://doi.org/10.3390/cimb48121339
 low		Curr Opin Biotechnol	2026-12-03	Bacterial biofilms and the gut-brain axis.	https://doi.org/10.1016/j.copbio.2026.103594
 low		Curr Opin Chem Biol	2026-12-03	Can we predict what we design? AI-designed biology from molecule to genome.	https://doi.org/10.1016/j.cbpa.2026.102831
 low		Curr Pharm Des	2026-12-02	Gut Microbiota and Obesity: From Pathogenesis to Potential Therapeutic Approaches.	https://doi.org/10.2174/0113816128513081261124090809
@@ -133,16 +148,19 @@ low		Environ Microbiol	2026-12-01	Microbially Induced Carbonate Precipitation fo
 low		Environ Microbiol	2026-12-01	Urban and Natural Forest Soils Determine Gut Microbiota Assembly and Host Immune Response in a Wild Rodent	https://doi.org/10.1111/1462-2920.70508
 low		Environ Microbiol	2026-12-02	Prokaryotic Communities and Methane Dynamics in Pond‐to‐Lake Continuum Influenced by Permafrost Thaw	https://doi.org/10.1111/1462-2920.70507
 low		Environ Microbiol	2026-12-02	The Apical–Basal Axis of Gracilaria chilensis Shapes Its Bacterial and Microbial Eukaryotic Communities	https://doi.org/10.1111/1462-2920.70509
+low		Environ Microbiol	2026-12-04	Deciphering Diversity, Auxiliary Functions and Health Implications of RNA Virome in Human Wastewater Treatment Plants	https://doi.org/10.1111/1462-2920.70512
 low		Environ Monit Assess	2026-12-03	Temporal stabilization and continuous detection of microplastics, organic matter, and a fecal viral marker in wastewater using fixed biofilm media (FBM).	https://doi.org/10.1007/s10661-026-16199-9
 low		Environ Monit Assess	2026-12-03	Wastewater as a potential reservoir of antimicrobial resistance genes (ARGs): a case study of domestic, industrial, and livestock sources.	https://doi.org/10.1007/s10661-026-16238-5
 low		Environ Pollut	2026-12-01	Catechin Attenuates Cadmium-Induced Female Reproductive Toxicity: Potential Involvement of the Gut-Systemic-Reproductive Axis.	https://doi.org/10.1016/j.envpol.2026.129666
 low		Environ Pollut	2026-12-03	Hexafluoropropylene oxide trimer acid (HFPO-TA)-induced intestinal toxicity in zebrafish: Integrating intestinal morphology, barrier function and gut microbiota.	https://doi.org/10.1016/j.envpol.2026.129671
+low		Essays Biochem	2026-12-04	For better and for worse: the gut microbiota as an (un)conditional partner in aging	https://doi.org/10.1042/ebc20260036
 low		Eur J Mass Spectrom (Chichester)	2026-12-03	Proteomic insights into the antimicrobial and anti-virulence potential of Weissella confusa metabolites against Staphylococcus aureus.	https://doi.org/10.1177/14690667261512674
 low		Eur Respir Rev	2026-12-02	The lung microbiome and asthma: from biomarkers to targeted intervention.	https://doi.org/10.1183/16000617.0070-2026
 low		Expert Rev Clin Immunol	2026-12-03	Advances in Pediatric asthma: biologics, biomarkers, and immune clues to prevention.	https://doi.org/10.1080/1744666x.2026.2774266
 low		Expert Rev Gastroenterol Hepatol	2026-12-01	Gastrointestinal Health in a post-COVID-19 era.	https://doi.org/10.1080/17474124.2026.2772584
 low		FASEB J	2026-12-15	The Putative Contribution of Gut Microbiota-Regulated Ferroptosis to Nonalcoholic Fatty Liver Disease Revealed by Combined Single-Cell and Bulk RNA Sequencing.	https://doi.org/10.1096/fj.202602942r
 low		FEMS Microbiol Ecol	2026-12-03	Microbial and diazotrophic diversity across supra-, sub- and pro-glacial habitats of a southern Patagonian glacier	https://doi.org/10.1093/femsec/fiag134
+low		FEMS Microbiol Ecol	2026-12-04	Global supraglacial microbiomes: a small, taxonomically restricted core community and contrasting biogeographic structuring for prokaryotes and eukaryotes	https://doi.org/10.1093/femsec/fiag133
 low		Folia Microbiol (Praha)	2026-12-02	Streptococcus salivarius as a respiratory probiotic: strain-specific mechanisms, evaluation of clinical evidence, and precision translation strategies.	https://doi.org/10.1007/s12223-026-01649-1
 low		Food Funct	2026-12-02	The antidepression mechanisms of cinnamon essential oil: insights from the neuroendocrine system, inflammation, network pharmacology, molecular docking and gut microbiota.	https://doi.org/10.1039/d6fo02105k
 low		Front Cell Infect Microbiol	2026-12-01	Association between gastrointestinal microbiota and gastric precancerous lesions: a systematic review and meta-analysis	https://doi.org/10.3389/fcimb.2026.1982527
@@ -249,6 +267,7 @@ low		ISME Commun	2026-12-02	Enhanced high-temperature tolerance of coral zoochlo
 low		ISME Commun	2026-12-02	Population dynamics of Arctic phytoplankton and mycoplankton provide strong evidence for chytrid-mediated diatom bloom termination	https://doi.org/10.1093/ismeco/ycag349
 low		ISME Commun	2026-12-02	Soil microbial communities show no detectable sex-specific differentiation and promote seedling performance in a subtropical dioecious tree species	https://doi.org/10.1093/ismeco/ycag350
 low		ISME Commun	2026-12-03	Linking Microcystis Genomic Variation to Cyanotoxin Concentrations Through Genome-Resolved Metagenomics	https://doi.org/10.1093/ismeco/ycag352
+low		ISME Commun	2026-12-04	Differential drought sensitivity of total and active wheat rhizosphere microbiome during rainfall reduction	https://doi.org/10.1093/ismeco/ycag354
 low		ISME J	2026-12-02	Phenotypic differentiation during biofilm dispersal enables long-term surface persistence	https://doi.org/10.1093/ismejo/wrag299
 low		ISME J	2026-12-03	Fusarium verticillioides infection associated with an oviposition-attracting and feeding-repelling strategy in a four-species interaction system	https://doi.org/10.1093/ismejo/wrag300
 low		ISME J	2026-12-03	In high-latitude soda lakes, alkaliphilic cyanobacteria thrive during winter	https://doi.org/10.1093/ismejo/wrag301
@@ -275,6 +294,7 @@ low		J Anim Sci Biotechnol	2026-12-03	Flavonoids derived from fermented potato p
 low		J Antimicrob Chemother	2026-12-03	Evaluation of the inoculum effect on the activity of amikacin and β-lactam combinations against Burkholderia cepacia complex.	https://doi.org/10.1093/jac/dkag407
 low		J Antimicrob Chemother	2026-12-03	Impact of antimicrobial stewardship programmes in patients with haematological disorders: a systematic review and meta-analysis.	https://doi.org/10.1093/jac/dkag420
 low		J Antimicrob Chemother	2026-12-03	Need for standardization of time-kill curves in in vitro antimicrobial evaluation systems: a European multicentre study.	https://doi.org/10.1093/jac/dkag384
+low		J Appl Microbiol	2026-12-04	Comparative Evaluation of Cryoprotectants for Lyophilization and Storage Stability of Salmonella Bacteriophages.	https://doi.org/10.1093/jambio/lxag300
 low		J Control Release	2026-12-02	Oral plant lipid nanomedicines and galactooligosaccharide remodel the gut-brain axis to alleviate colitis and neurobehavioral disorders.	https://doi.org/10.1016/j.jconrel.2026.115605
 low		J Environ Manage	2026-12-03	Micro/nanoplastics reshape antibiotic resistome across soil-plant continuum: A systematic meta-analysis uncovers non-linear thresholds and transmission risks.	https://doi.org/10.1016/j.jenvman.2026.131539
 low		J Ethnopharmacol	2026-12-02	TianZhuHuangSan ameliorates inflammatory bowel disease accompanied with anxiety/depression-like behaviors in mice: a microbiota-associated contribution and butyrate/HDAC-related changes.	https://doi.org/10.1016/j.jep.2026.122720
@@ -282,10 +302,12 @@ low		J Exp Med	2026-12-01	Variants in interferon λ are associated with infantil
 low		J Gastroenterol	2026-12-02	Clinical significance of the E148Q variant in the MEFV gene among patients with inflammatory bowel disease unclassified: a retrospective cohort study.	https://doi.org/10.1007/s00535-026-02547-6
 low		J Gen Virol	2026-12-01	Metagenomic detection and characterization of a novel orthoflavivirus in Culex mosquitoes from Papua New Guinea.	https://doi.org/10.1099/jgv.0.002371
 low		J Glob Antimicrob Resist	2026-12-01	Dosing Strategies for Ampicillin-Sulbactam in the Treatment of Carbapenem-Resistant Acinetobacter baumannii Bacterial Infections in Renally Impaired Patients: A Multicenter Cohort Study	https://doi.org/10.1016/j.jgar.2026.11.014
+low		J Glob Antimicrob Resist	2026-12-01	Isolation, Genomic Characterization, and Cross-Serovar Lytic Activity of a Novel Kayfunavirus Phage against Salmonella Typhi, Paratyphi A, and Typhimurium	https://doi.org/10.1016/j.jgar.2026.11.016
 low		J Hum Nutr Diet	2026-12-01	Probiotic Supplementation Reduces Waist Circumference in Adults With Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis.	https://doi.org/10.1111/jhn.70379
 low		J Intern Med	2026-12-01	Hereditary angioedema is associated with increased risk of bacterial infections	https://doi.org/10.1111/joim.70187
 low		J Med Microbiol	2026-12-01	Faecal microbiota transplantation in the management of biologic-refractory psoriasis - from mechanisms to clinical practice: an updated review.	https://doi.org/10.1099/jmm.0.002220
 low		J Med Primatol	2026-12-01	Evaluation of a Rectal Swab-Based Colorimetric LAMP Assay Targeting ipaH for Detection of Shigella/EIEC DNA in Rhesus Macaques (Macaca mulatta).	https://doi.org/10.1111/jmp.70133
+low		J Natl Cancer Inst	2026-12-04	Risk factors for adolescent and young adult cancer: a scoping review of global evidence, 2014-2024.	https://doi.org/10.1093/jnci/djag477
 low		J Neonatal Perinatal Med	2026-12-01	Is prolonged use of parenteral nutrition associated with alterations of bile acid levels in neonates?	https://doi.org/10.1177/19345798261511570
 low		J Pediatric Infect Dis Soc	2026-12-03	Antimicrobial resistance-related signals in preschool communities: a one-year longitudinal wastewater study.	https://doi.org/10.1093/jpids/piag128
 low		J Perinat Med	2026-12-02	Global research trends, hotspots, and emerging Frontiers in preterm birth and the microbiome: a bibliometric analysis (2010-2025).	https://doi.org/10.1515/jpm-2026-0432
@@ -308,6 +330,7 @@ low		Microb Pathog	2026-12-02	Recombinant lectin rPFL-96 from Pinctada fucata co
 low		Microbiol Resour Announc	2026-12-02	Complete genome sequence of Lentilactobacillus parabuchneri NSMJ16, a lactic acid bacterium isolated from makgeolli, a traditional Korean fermented alcoholic beverage.	https://doi.org/10.1128/mra.01174-26
 low		Microbiol Resour Announc	2026-12-02	Complete genome sequence of Moraxella sp. NBMW28729, isolated from the Qinling Mountains.	https://doi.org/10.1128/mra.01117-26
 low		Microbiol Resour Announc	2026-12-02	Shotgun metagenomic profiling of fecal microbiome in Bangladesh: first insights from Black Bengal, Jamunapari, and crossbred goats.	https://doi.org/10.1128/mra.01175-26
+low		Microbiol Resour Announc	2026-12-04	Mycobacteriophage Kraw: a novel cluster K4 phage discovered in Oak Bluffs, Martha's Vineyard, Massachusetts.	https://doi.org/10.1128/mra.01034-26
 low		Microbiol Spectr	2026-12-01	2026 Acknowledgment of Microbiology Spectrum Ad Hoc Reviewers	https://doi.org/10.1128/spectrum.03585-26
 low		Microbiol Spectr	2026-12-01	Biopolymer antigen conjugate-based ELISA for serodiagnosis of Q fever	https://doi.org/10.1128/spectrum.01717-26
 low		Microbiol Spectr	2026-12-01	DNA-level rRNA depletion for low-input bacterial RNA sequencing	https://doi.org/10.1128/spectrum.02225-26
@@ -316,6 +339,8 @@ low		Microbiol Spectr	2026-12-01	Tracking pathogens in real time: near-infrared 
 low		Microbiol Spectr	2026-12-02	Genomic and functional characterization of vaginal probiotic Lactobacillus gasseri GY40-1 and its protective effects in a mouse model of vulvovaginal candidiasis	https://doi.org/10.1128/spectrum.02465-26
 low		Microbiol Spectr	2026-12-02	Isolation and genomic characterization of three Lentzea phages reveals novel actinophage genera adapted to mycolic-acid-free hosts	https://doi.org/10.1128/spectrum.02752-26
 low		Microbiol Spectr	2026-12-02	Whole-body homogenates restore disrupted microbiota composition in a model insect better than feces or no restoration treatment	https://doi.org/10.1128/spectrum.03572-26
+low		Microbiol Spectr	2026-12-04	Dynamic changes of cervical microbiota during early pregnancy in Qianbei Ma goats	https://doi.org/10.1128/spectrum.02836-26
+low		Microbiol Spectr	2026-12-04	Trends in bacterial respiratory infections in the U.S. Navy Personnel at the United States Naval Academy, 2023–2025: epidemiology, testing, and antimicrobial prescription practices	https://doi.org/10.1128/spectrum.01975-26
 low		Microbiology (Reading)	2026-12-01	Microbe Profile: Morganella morganii: a silent health threat and architect of resistance	https://doi.org/10.1099/mic.0.001796
 low		Microbiologyopen	2026-12-01	Between the Farm and the Hospital: β-Lactamases as Tracers of Antimicrobial Resistance Connectivity Across One Health Compartments.	https://doi.org/10.1002/mbo3.70472
 low		Microbiologyopen	2026-12-01	Maternal Gut Microbiota and Pregnancy Outcomes: A Systematic Review of Associations With Preterm Birth, Fetal Growth, and Neonatal Health.	https://doi.org/10.1002/mbo3.70480
@@ -330,12 +355,16 @@ low		Microsc Res Tech	2026-12-01	Robust Estimation of FRET G-Factor by Dynamic M
 low		Mol Biol Evol	2026-12-01	Entrenchment of germline amino-acid differences in antibody affinity maturation.	https://doi.org/10.1093/molbev/msag295
 low		Mol Biol Evol	2026-12-02	An Allele-Specific Expression Atlas across Ancestries and Tissues Provides New Insights into Adaptive Evolution of Cattle	https://doi.org/10.1093/molbev/msag294
 low		Mol Biol Evol	2026-12-02	Single cell RNA sequencing of D. pseudoobscura testes reveals transcriptional signatures of heteromorphic spermatogenesis	https://doi.org/10.1093/molbev/msag297
+low		Mol Biol Evol	2026-12-04	Accounting for Global Synonymous Substitution-Rate Heterogeneity Improves the Calibration of Episodic Positive Selection Inference	https://doi.org/10.1093/molbev/msag302
+low		Mol Biol Evol	2026-12-04	BUSTED-PH: Isolating the genomic signatures of convergent phenotypes	https://doi.org/10.1093/molbev/msag303
+low		Mol Biol Evol	2026-12-04	Recombination on “non-recombining” sex chromosomes: empirical insights from the blackspotted stickleback	https://doi.org/10.1093/molbev/msag301
 low		Mol Biol Rep	2026-12-02	Gut microbiota-blood-bone axis in post-traumatic bone healing: molecular, immunological, and vascular perspectives.	https://doi.org/10.1007/s11033-026-13222-7
 low		Mol Biol Rep	2026-12-03	Microbiota-associated metabolites in asthma: a critical appraisal of immunometabolic mechanisms and clinical evidence along the gut-lung axis.	https://doi.org/10.1007/s11033-026-13261-0
 low		Mol Nutr Food Res	2026-12-01	Polysaccharides With Hypoglycemic Activity From Ginger (Zingiber officinale Roscoe) and Their Renoprotective Effects Against Diabetic Nephropathy.	https://doi.org/10.1002/mnfr.70649
 low		NAR Genom Bioinform	2026-12-02	Detecting and typing Chlamydia trachomatis strains in metagenomes using the MetaChlam pipeline	https://doi.org/10.1093/nargab/lqag147
 low		NPJ Antimicrob Resist	2026-12-01	Identifying metabolic modulators of antibiotic efficacy through multi-environment genetic screening	https://doi.org/10.1038/s44259-026-00304-6
 low		NPJ Antimicrob Resist	2026-12-02	From Acinetobacter genus to Enterobacterales: epidemiology and clinical impact of underrecognized carbapenem-hydrolyzing class D β-Lactamases	https://doi.org/10.1038/s44259-026-00308-2
+low		NPJ Antimicrob Resist	2026-12-04	The multilayered nature of antibiotic recalcitrance	https://doi.org/10.1038/s44259-026-00284-7
 low		NPJ Biofilms Microbiomes	2026-12-01	Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial	https://doi.org/10.1038/s41522-026-01194-2
 low		Nat Commun	2026-12-01	A pipeline for improved 16S rRNA gene-based phylogeny and diversity analyses of Bacteria and Archaea	https://doi.org/10.1038/s41467-026-79839-1
 low		Nat Commun	2026-12-02	Identification of inhibitors of the Pseudomonas aeruginosa NADH:ubiquinone oxidoreductase (NQR) that hinder virulence factors	https://doi.org/10.1038/s41467-026-79820-y
@@ -343,6 +372,8 @@ low		Nat Commun	2026-12-02	Rapid speciation characterized by incomplete lineage 
 low		Nat Commun	2026-12-03	Author Correction: Targeted and high-throughput gene knockdown in diverse bacteria using synthetic sRNAs	https://doi.org/10.1038/s41467-026-80293-2
 low		Nat Commun	2026-12-03	Impact of pea-based meals on the duodenal microbiome, luminal metabolite and gut hormone responses: a randomised controlled trial	https://doi.org/10.1038/s41467-026-80177-5
 low		Nat Commun	2026-12-03	Split inteins for generating combinatorial non-ribosomal peptide libraries	https://doi.org/10.1038/s41467-026-79767-0
+low		Nat Commun	2026-12-04	Microbiome-based assessment of pathogen diversity and ecological drivers in Asian longhorned ticks	https://doi.org/10.1038/s41467-026-79736-7
+low		Nat Commun	2026-12-04	Tension TRAAKer: a chemigenetic fluorescent membrane tension reporter	https://doi.org/10.1038/s41467-026-79816-8
 low		Nat Genet	2026-12-01	Root microbiota enhance rice salt tolerance via a specific bacterial metabolite	https://doi.org/10.1038/s41588-026-02847-w
 low		Nat Med	2026-12-03	Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment	https://doi.org/10.1038/s41591-026-04764-1
 low		Nat Prod Res	2026-12-03	Phytolacca acinosa Roxb. ethanol extract improves mammary gland hyperplasia in rats: associations with changes in gut microbiota and the RNF12/AKT pathway.	https://doi.org/10.1080/14786419.2026.2768914
@@ -360,9 +391,11 @@ low		Nucleic Acids Res	2026-12-04	SUMOylation of SLBP promotes histone mRNA degr
 low		Nucleic Acids Res	2026-12-04	VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease.	https://doi.org/10.1093/nar/gkag1243
 low		Nutr Neurosci	2026-12-03	Fish oil ameliorates depressive behaviors via PI3K/AKT-mediated glycolipid metabolic regulation.	https://doi.org/10.1080/1028415x.2026.2755830
 low		Oncogene	2026-12-02	Immunotherapy in non-small cell lung cancer: from fundamental mechanisms to clinical translation.	https://doi.org/10.1038/s41388-026-04034-x
+low		Oncoimmunology	2026-12-04	The trio effect: bacteriophage nanovaccine co-delivering alpha-galactosylceramide orchestrates iNKT-dendritic cells-CD8+ T cells antitumor immunity.	https://doi.org/10.1080/2162402x.2026.2770980
 low		Ophthalmic Epidemiol	2026-12-01	Gut Microbiome, Age-Related Macular Degeneration and Reticular Pseudodrusen in Postmenopausal Women (65-95 Years): A Cross-Sectional Analysis.	https://doi.org/10.1080/09286586.2026.2765314
 low		PLoS Biol	2026-12-03	Aeromonas adhesins facilitate kin and non-kin attachment to enable T6SS-mediated antagonism in liquid environments	https://doi.org/10.1371/journal.pbio.3004140
 low		PLoS Biol	2026-12-03	Structural basis of substrate recognition and transport in bacterial anion:cation symporter proteins	https://doi.org/10.1371/journal.pbio.3004132
+low		PLoS Genet	2026-12-04	Distinct regulatory pathways and activation kinetics define the temporal window of natural transformation in Staphylococcus aureus	https://doi.org/10.1371/journal.pgen.1012396
 low		PLoS One	2026-12-01	In-Silico design and evaluation of a multi-epitope vaccine candidate for major oral pathogens	https://doi.org/10.1371/journal.pone.0363059
 low		PLoS One	2026-12-02	Characterization of BMA1, a novel Dhillonvirus isolated from a tropical estuary in Guayaquil, Ecuador	https://doi.org/10.1371/journal.pone.0363063
 low		PLoS One	2026-12-02	Facile synthesis, in vitro evaluation and in silico validation of benzofuran-triazole tethered N-Aryl acetamides as bacterial tyrosinase inhibitors	https://doi.org/10.1371/journal.pone.0363211
@@ -370,6 +403,13 @@ low		PLoS One	2026-12-02	Non-crop host- and food-plants of Bactericera cockerell
 low		PLoS One	2026-12-03	Engineered bacteria delivering TNF-targeting RNA interference induce transcriptional changes associated with TNF silencing in inflammatory bowel disease	https://doi.org/10.1371/journal.pone.0364128
 low		PLoS One	2026-12-03	Limited ovarian colonization and failed vertical transmission of Wolbachia wFur in naturally uninfected Ostrinia furnacalis following artificial transinfection.	https://doi.org/10.1371/journal.pone.0363889
 low		PLoS One	2026-12-03	Phylogenetic analysis and structural evaluation of Staphylococcus aureus serine-aspartate repeat-containing protein D with a focus on periprosthetic joint infection	https://doi.org/10.1371/journal.pone.0363486
+low		PLoS One	2026-12-04	Correction: Fabrication and evaluation of a sulfacetamide-loaded niosomal gel for the treatment of ocular bacterial infections	https://doi.org/10.1371/journal.pone.0364273
+low		PLoS One	2026-12-04	Filename-grouped evaluation of deep learning AI models for pediatric pneumonia classification in chest radiographs	https://doi.org/10.1371/journal.pone.0364142
+low		PLoS One	2026-12-04	Fratricide-induced cell lysis in Streptococcus pneumoniae is independent of the type IV competence pilus	https://doi.org/10.1371/journal.pone.0364183
+low		PLoS One	2026-12-04	Genome-resolved metagenomics characterizes novel bacterial diversity, metabolic potential, and host-, site-, and symptom-associated candidate biomarkers in citrus and coffee rhizospheres in Vietnam	https://doi.org/10.1371/journal.pone.0364224
+low		PLoS One	2026-12-04	Larval habitat bacteria emit volatile semiochemicals that modulate oviposition site selection in the malaria vector Anopheles gambiae (Diptera: Culicidae)	https://doi.org/10.1371/journal.pone.0355976
+low		PLoS One	2026-12-04	PGPpred: A hybrid deep learning framework to aid the prediction of plant growth-promoting and biocontrol potentials of rhizobacteria	https://doi.org/10.1371/journal.pone.0364079
+low		PLoS One	2026-12-04	Trimethylamine N-oxide is elevated in cirrhosis and induces hepatocyte stress responses	https://doi.org/10.1371/journal.pone.0364077
 low		PLoS Pathog	2026-12-01	D-alanine aminotransferase (Dat) promotes Staphylococcus aureus colonization fitness on human nasal respiratory epithelium	https://doi.org/10.1371/journal.ppat.1014332
 low		PLoS Pathog	2026-12-01	Rotavirus NSP1, a Swiss army knife that coordinates host protein degradation and disarms antiviral immunity	https://doi.org/10.1371/journal.ppat.1014832
 low		PLoS Pathog	2026-12-01	Viral protein VP3 induces caspase-3/9-dependent GSDME pyroptosis during pathogenic IBDV infection	https://doi.org/10.1371/journal.ppat.1014842
@@ -380,6 +420,8 @@ low		PLoS Pathog	2026-12-02	Turning Mycobacterium tuberculosis host adaptations 
 low		PLoS Pathog	2026-12-03	A secreted enhancin-like O-glycoprotease promotes anthrax disease	https://doi.org/10.1371/journal.ppat.1014837
 low		PLoS Pathog	2026-12-03	Autolysin interacting with CD44 mediates the internalization of Streptococcus suis into red blood cells	https://doi.org/10.1371/journal.ppat.1014829
 low		PLoS Pathog	2026-12-03	Retraction: The splicing factor kinase, SR protein kinase 1 (SRPK1) is essential for late events in the human papillomavirus life cycle	https://doi.org/10.1371/journal.ppat.1014828
+low		PLoS Pathog	2026-12-04	Broad-spectrum neutralization of C. difficile toxin B via structure-guided engineering of receptor-decoy antibody	https://doi.org/10.1371/journal.ppat.1014848
+low		PLoS Pathog	2026-12-04	Novel pESI-encoded autotransporter adhesin PeaP of epidemic Salmonella strains mediates adhesion, atypical biofilm formation, and poultry colonization	https://doi.org/10.1371/journal.ppat.1014846
 low		Pharmacol Res	2026-12-03	From microbe-centric to ecosystem-centric: A framework of regulatory determinants governing Akkermansia muciniphila function across gut-organ axes.	https://doi.org/10.1016/j.phrs.2026.109803
 low		Pharmacol Res	2026-12-03	Intestinal macrophages as a potential link between the gut microbiota and urate transport in hyperuricemia.	https://doi.org/10.1016/j.phrs.2026.109798
 low		Phytother Res	2026-12-02	Fruit of Eucalyptus globulus Ameliorates Isoproterenol-Induced Myocardial Fibrosis via the Gut-Heart Axis and Nrf2/HO-1 Signaling.	https://doi.org/10.1002/ptr.70544
@@ -391,10 +433,13 @@ low		Proc Natl Acad Sci U S A	2026-12-01	Portfolio protection: Transitive value 
 low		Proc Natl Acad Sci U S A	2026-12-01	The lac operon in uropathogenic Escherichia coli enhances intracellular growth by enabling host glycan utilization	https://doi.org/10.1073/pnas.2533746123
 low		Proc Natl Acad Sci U S A	2026-12-02	Flow–polarity decoupling and overall mobility enhancement in dense bacterial active fluids with mesoscale order	https://doi.org/10.1073/pnas.2615960123
 low		Proc Natl Acad Sci U S A	2026-12-02	Gut microbiota depletion impairs meningeal lymphatic drainage and is associated with neuroimmune and behavioral alterations	https://doi.org/10.1073/pnas.2606283123
+low		Proc Natl Acad Sci U S A	2026-12-04	Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry	https://doi.org/10.1073/pnas.2600085123
+low		Proc Natl Acad Sci U S A	2026-12-04	Structural basis for the coordinated assembly of the F-type pyocin from Pseudomonas aeruginosa	https://doi.org/10.1073/pnas.2607902123
 low		Ren Fail	2026-12-01	Gut microbiota-associated metabolic profiles in recurrent calcium oxalate nephrolithiasis: a cross-sectional classification framework.	https://doi.org/10.1080/0886022x.2026.2759376
 low		Ren Fail	2026-12-03	The gut-kidney axis in IgA nephropathy: mucosal mechanisms and targeted interventions.	https://doi.org/10.1080/0886022x.2026.2763881
 low		Sci Adv	2026-12-04	A multimodal, correlative magnetic tweezers–TIRF platform for high-throughput single-molecule interrogations	https://doi.org/10.1126/sciadv.aej3544
 low		Sci Adv	2026-12-04	Bead-on-string nonmetallic nanoprobes with enhanced magnetic resonance imaging sensitivity for imaging-guided therapy of colitis	https://doi.org/10.1126/sciadv.aej1399
+low		Sci Adv	2026-12-04	Depth-dependent root exudation strategy for bedrock phosphorus acquisition and uplift by sagebrush	https://doi.org/10.1126/sciadv.aei2100
 low		Sci Adv	2026-12-04	Molecular insights into vectorial phosphorylation–coupled sugar transport in the bacterial phosphotransferase system	https://doi.org/10.1126/sciadv.aei2225
 low		Sci Adv	2026-12-04	Prebiotic-microalgal bio-robot capable of precision intestinal braking and retention for targeted therapy of inflammatory bowel disease	https://doi.org/10.1126/sciadv.aee6869
 low		Sci Adv	2026-12-04	Ultrasound-controlled nanohybrid probiotic alleviates T cell exhaustion and metabolic dysfunction for synergistic immunotherapy	https://doi.org/10.1126/sciadv.aej7778
@@ -409,6 +454,7 @@ low		Sci Rep	2026-12-03	Development of the early-life gut microbiota in a random
 low		Sci Rep	2026-12-03	In vivo evaluation of the efficacy and biosafety of potential NBC probiotic strains	https://doi.org/10.1038/s41598-026-83183-1
 low		Sci Rep	2026-12-03	Microbiome and metabolomics identify associations of mesenchymal stem cell-derived exosomes with colonic inflammation repair	https://doi.org/10.1038/s41598-026-83185-z
 low		Sci Rep	2026-12-03	Mixture-design optimization of a ternary eucalyptol–β-pinene–α-terpinene blend with enhanced in vitro antibacterial activity against four bacterial pathogens	https://doi.org/10.1038/s41598-026-78257-z
+low		Sci Rep	2026-12-04	A framework for integrated assessment of micropollutant and microbiological pressures in agricultural catchments affected by intensive livestock production	https://doi.org/10.1038/s41598-026-81337-9
 low		Sci Rep	2026-12-04	Genome-based investigation of high-priority bacterial pathogens using clinical isolates from Vadodara, Gujarat, and publicly available genomes from India	https://doi.org/10.1038/s41598-026-80310-w
 low		Sci Rep	2026-12-04	Physicochemical and rheological properties of fortified cocoa milk containing prebiotic lactulose and stevia for individuals with dysphagia	https://doi.org/10.1038/s41598-026-82126-0
 low		Sci Rep	2026-12-04	Reducing bias in environmental metagenomics: optimization of DNA extraction and library preparation methods for short-read microbial profiling	https://doi.org/10.1038/s41598-026-82911-x
@@ -423,12 +469,15 @@ low		Trends Biotechnol	2026-12-03	A universal CRISPR-associated transposon genom
 low		Trends Ecol Evol	2026-12-03	Resolving the sequence-to-system gap in viral ecology.	https://doi.org/10.1016/j.tree.2026.11.004
 low		Trends Microbiol	2026-12-01	Advisory Board and Contents	https://doi.org/10.1016/s0966-842x(26)00323-9
 low		Trends Microbiol	2026-12-01	Subscription and Copyright Information	https://doi.org/10.1016/s0966-842x(26)00326-4
+low		Trends Microbiol	2026-12-01	Viral pleomorphism: from structural variability to adaptive strategy	https://doi.org/10.1016/j.tim.2026.11.007
 low		Trends Microbiol	2026-12-03	Microbial extracellular electron transfer in host-pathogen interactions and antimicrobial response.	https://doi.org/10.1016/j.tim.2026.11.005
 low		United European Gastroenterol J	2026-12-01	Antibiotics in Digestive Diseases: A Practical Stewardship Guide for Gastroenterologists.	https://doi.org/10.1002/ueg2.70324
+low		Vet Med Int	2026-12-02	Multiomic Baseline Characterization of Host Metabolism and Gut Microbiome in Human-Managed Greater Flamingos and Red-Crowned Cranes Fed Species-Specific Diets.	https://doi.org/10.1155/vmi/7036262
 low		Virol J	2026-12-02	Clinical and molecular epidemiological features of human astrovirus infection among pediatric acute gastroenteritis patients in Beijing, China	https://doi.org/10.1186/s12985-026-03378-w
 low		Virol J	2026-12-02	Dengue virus at the landscape scale in Cambodia: linking climate and land use dynamics with vector ecology in Southeast Asia	https://doi.org/10.1186/s12985-026-03364-2
 low		Virol J	2026-12-03	Correction: Herpesviruses show consistency in their nuclear egress-associated induction of lamina-depleted areas as measured in an autofluorescent reporter cell model	https://doi.org/10.1186/s12985-026-03377-x
 low		Virol J	2026-12-04	Ebola virus disease: a narrative review of current therapeutic and preventive strategies	https://doi.org/10.1186/s12985-026-03381-1
+low		Virol J	2026-12-04	Misdiagnosis of HHV-6 encephalitis in immunocompetent patients with unrecognized chromosomally integrated HHV-6: case series and practical recommendations for timely diagnosis	https://doi.org/10.1186/s12985-026-03382-0
 low		Virulence	2026-12-03	Two-component systems in Gram-negative pathogens: Stress sensing, antimicrobial resistance regulation, and antibiotic adjuvant strategies.	https://doi.org/10.1080/21505594.2026.2771642
 low		World J Microbiol Biotechnol	2026-12-02	Bioprospecting of lactic acid bacteria from the gut microbiota of Apis mellifera and Tetragonisca angustula and their effects on gut integrity and metabolic profiles of stingless bees.	https://doi.org/10.1007/s11274-026-05427-6
 low		World J Pediatr	2026-12-01	Efficacy of taurine in children with autism spectrum disorder: a randomized, double-blind, placebo-controlled exploratory trial.	https://doi.org/10.1007/s12519-026-01099-2
@@ -790,10 +839,45 @@ low		bioRxiv	2026-12-03	Two novel marafiviruses and a divergent waikavirus assoc
 low		bioRxiv	2026-12-03	Variant Perturb-Seq classifies developmental variants by mechanism of action	https://www.biorxiv.org/content/10.64898/2026.12.02.770927
 low		bioRxiv	2026-12-03	Where Pretrained Models Fall Short: Domain-specific Deep Learning for Mitochondria and Cristae Segmentation in Volume EM	https://www.biorxiv.org/content/10.64898/2026.11.27.769664
 low		bioRxiv	2026-12-03	ZNF638 protects long neural genes from passenger retroelements	https://www.biorxiv.org/content/10.64898/2026.12.01.770484
+low		bioRxiv	2026-12-04	A global infant gut metagenomic resource identifies factors shaping the early-life microbiota	https://www.biorxiv.org/content/10.64898/2026.12.03.771094
+low		bioRxiv	2026-12-04	A novel approach to identify aquatic pollutants that could select for antimicrobial resistance: compound prioritisation for environmental risk assessment research	https://www.biorxiv.org/content/10.64898/2026.12.03.771095
+low		bioRxiv	2026-12-04	Adenine is Not Adequate for Anticodon First Position of tRNAs in the Ribosome	https://www.biorxiv.org/content/10.64898/2026.12.01.770650
+low		bioRxiv	2026-12-04	AlphaGenome 2 predicts the direction, but rarely the presence, of allelic regulatory effects at neurodegenerative risk loci: a pre-specified evaluation	https://www.biorxiv.org/content/10.64898/2026.12.03.771044
+low		bioRxiv	2026-12-04	Bias-reduced estimation of contemporary effective population size from sparse sibship data	https://www.biorxiv.org/content/10.64898/2026.12.01.770665
+low		bioRxiv	2026-12-04	Bruges-la-Morte: The second plague pandemic in a medieval metropolis	https://www.biorxiv.org/content/10.64898/2026.12.03.768039
+low		bioRxiv	2026-12-04	Challenges and Alternatives of cel-miR-67-3p Mimic as Reporter of miRNA Delivery Assays. Validation of a Custom Scrambled Oligonucleotide as New Transfection Control	https://www.biorxiv.org/content/10.64898/2026.12.02.770746
+low		bioRxiv	2026-12-04	Chemical fixation enables single-cell proteomics of infectious virus-containing samples	https://www.biorxiv.org/content/10.64898/2026.12.03.770486
+low		bioRxiv	2026-12-04	FoxA/PHA-4 drives nutritional lifespan extension paradigms by modulating neuronal lysosome-related organelles	https://www.biorxiv.org/content/10.64898/2026.12.02.770793
+low		bioRxiv	2026-12-04	Fragment-to-lead expansion of FtsZ-binding hits reveals five druggable pockets and broad-spectrum antibacterial analogues	https://www.biorxiv.org/content/10.64898/2026.12.03.771014
+low		bioRxiv	2026-12-04	Getting the whole earthworm picture: biologically informed evaluation of image classification	https://www.biorxiv.org/content/10.64898/2026.12.02.770209
+low		bioRxiv	2026-12-04	Graph-Level Embedding of Tumor-Specific Networks Groups Mutationally Diverse Tumors	https://www.biorxiv.org/content/10.64898/2026.12.02.770757
+low		bioRxiv	2026-12-04	Hierarchical trait filtering shapes bacterial communities across different strata of the oak phyllosphere	https://www.biorxiv.org/content/10.64898/2026.12.02.769372
+low		bioRxiv	2026-12-04	How much genetic gain is lost by rounding optimum contributions to whole matings? A one-generation upper bound for breeding programs of different size	https://www.biorxiv.org/content/10.64898/2026.12.03.770843
+low		bioRxiv	2026-12-04	Human LINE-1 reverse transcriptase performs microhomology-mediated end joining to integrate diverse insertions	https://www.biorxiv.org/content/10.64898/2026.12.02.770967
+low		bioRxiv	2026-12-04	Human vaginal epithelial organoids for biotherapeutic development against uropathogens	https://www.biorxiv.org/content/10.64898/2026.12.03.771057
+low		bioRxiv	2026-12-04	Human-based and nuclease-free programmable RNA knockdown with reduced transcriptome-wide toxicity	https://www.biorxiv.org/content/10.64898/2026.12.02.770920
+low		bioRxiv	2026-12-04	Inferred gut microbial network topology does not improve infection prediction beyond species richness in Gambian toddlers	https://www.biorxiv.org/content/10.64898/2026.12.02.770947
+low		bioRxiv	2026-12-04	LAG3 couples regulatory T cell synapse mechanics to antigen-specific editing of dendritic cells	https://www.biorxiv.org/content/10.64898/2026.12.03.770976
 low		bioRxiv	2026-12-04	Late germline Cas9 promoters enable efficient sex chromosome shredding in Drosophila melanogaster	https://www.biorxiv.org/content/10.64898/2026.12.03.771003
+low		bioRxiv	2026-12-04	Life History Links Patterns of Biodiversity across Traits, Space and Time	https://www.biorxiv.org/content/10.64898/2026.12.02.770812
+low		bioRxiv	2026-12-04	MaizeSiteTrace V3.3 for transcript-level prioritization of microRNA target sites in maize	https://www.biorxiv.org/content/10.64898/2026.12.03.771111
+low		bioRxiv	2026-12-04	Maternal reproductive age is associated with differences in offspring physiological plasticity	https://www.biorxiv.org/content/10.64898/2026.12.03.771088
 low		bioRxiv	2026-12-04	Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction	https://www.biorxiv.org/content/10.64898/2026.12.03.771076
+low		bioRxiv	2026-12-04	Multi-omics integration reveals a hepatic Fgf21-glucose-lipid axis linking HMGCR inhibition to mitochondrial dysfunction and statin-related side effects	https://www.biorxiv.org/content/10.64898/2026.12.03.771131
+low		bioRxiv	2026-12-04	Nutrient dependency of aging in Escherichia coli bacteria	https://www.biorxiv.org/content/10.64898/2026.12.03.771096
+low		bioRxiv	2026-12-04	Platelet multiomics defines a RUNX1 dysfunction signature that informs variant interpretation in familial platelet disorder	https://www.biorxiv.org/content/10.64898/2026.12.03.770937
+low		bioRxiv	2026-12-04	Pleiotropic coupling governs evolutionary retention across the human dark genome	https://www.biorxiv.org/content/10.64898/2026.12.02.770834
+low		bioRxiv	2026-12-04	Post-transcriptional buffering in human skeletal muscle	https://www.biorxiv.org/content/10.64898/2026.12.03.771027
+low		bioRxiv	2026-12-04	Recoding Explorer: a web-based resource for visualizing cephalopod RNA edit sites across protein orthologs	https://www.biorxiv.org/content/10.64898/2026.12.02.770626
+low		bioRxiv	2026-12-04	Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening	https://www.biorxiv.org/content/10.64898/2026.12.03.770953
+low		bioRxiv	2026-12-04	Technical artifacts cause false signatures of genomic erosion in a biodiversity hotspot	https://www.biorxiv.org/content/10.64898/2026.12.02.770552
+low		bioRxiv	2026-12-04	Temporal restructuring reshapes biodiversity-environment relationships in insects across cities	https://www.biorxiv.org/content/10.64898/2026.12.02.770877
+low		bioRxiv	2026-12-04	The Speed of Immunity: Sub-Second Neurochemical Signaling from CD4+ T Cells	https://www.biorxiv.org/content/10.64898/2026.12.03.771103
+low		bioRxiv	2026-12-04	The demographic cost of dietary specialization	https://www.biorxiv.org/content/10.64898/2026.12.03.771053
 low		bioRxiv	2026-12-04	Three Levels of Language Comprehension in Neurodevelopmental Disorders: Implications for the Evolution of Human Cognition	https://www.biorxiv.org/content/10.64898/2026.11.29.770015
+low		bioRxiv	2026-12-04	TileSig enables rapid atlas-scale heatmap visualization of multi-omics data	https://www.biorxiv.org/content/10.64898/2026.12.03.771100
 low		bioRxiv	2026-12-04	Two Histories in One Herd: Bone Histology Reveals Recent Reassembly of a Dinosaur Group	https://www.biorxiv.org/content/10.64898/2026.12.01.770052
+low		bioRxiv	2026-12-04	XX/XY chimerism of two full-sibling genomes detected by whole-genome and bisulfite sequencing of buccal swabs from a dog	https://www.biorxiv.org/content/10.64898/2026.12.02.770919
 low		iMeta	2026-12-02	Milk tripeptide alleviates colitis through microbiota‐driven aryl hydrocarbon receptor activation	https://doi.org/10.1002/imt2.70201
 low		iMeta	2026-12-03	A gut microbiota–allantoin–ECH1 axis protects against hypertensive intracerebral hemorrhage	https://doi.org/10.1002/imt2.70197
 low		iScience	2026-12-01	Globally constrained microbiomes with minimal evidence of human pathogens in bed bugs	https://doi.org/10.1016/j.isci.2026.118326
@@ -802,6 +886,12 @@ low		iScience	2026-12-01	The 16p11.2 microdeletion exacerbates neurodevelopmenta
 low		iScience	2026-12-01	The gut microbiome in acute leukemia: dysbiosis, host interactions and clinical translations-a narrative review	https://doi.org/10.1016/j.isci.2026.118350
 low		mBio	2026-12-02	A paradox of Burkholderia L-forms: metabolically active cells loaded with intracellular storage granules	https://doi.org/10.1128/mbio.02442-26
 low		mBio	2026-12-02	Defined Parabacteroides species enhance antibody-mediated immunity against bacterial and viral pathogens	https://doi.org/10.1128/mbio.02679-26
+low		mBio	2026-12-04	A common ESBL evolves through a single substitution that enables carbapenemase-independent high-level carbapenem resistance	https://doi.org/10.1128/mbio.01390-26
+low		mBio	2026-12-04	Characterizing the role of Staphylococcus aureus 5- oxoproline metabolism and transport in skin infection	https://doi.org/10.1128/mbio.02582-26
+low		mBio	2026-12-04	Flagellin composition influences Vibrio cholerae motility, biofilm formation, and virulence	https://doi.org/10.1128/mbio.02712-26
+low		mBio	2026-12-04	Metabolic status shapes outer membrane vesicle production and cargo in Bacteroides thetaiotaomicron	https://doi.org/10.1128/mbio.02376-26
+low		mBio	2026-12-04	Temporal, genome-scale analysis of Myxococcus xanthus developmental fate in a mixed population	https://doi.org/10.1128/mbio.02095-26
+low		mLife	2026-12-03	Diel dynamics of pentadecane in Prochlorococcus are coupled to the cell cycle and redirected to extracellular pools by cyanophage infection.	https://doi.org/10.1002/mlf2.70120
 low		mSphere	2026-12-01	A genome-wide overexpression screen identifies Tb FOP, whose overexpression disrupts transcription termination in Trypanosoma brucei	https://doi.org/10.1128/msphere.00621-26
 low		mSphere	2026-12-02	Anaerobic fluorescent reporters enable in vivo tracking of VRE dynamics in Enterococcus faecium	https://doi.org/10.1128/msphere.00303-26
 low		mSphere	2026-12-02	Diploidy alters the path of fluconazole adaptation in Candida glabrata	https://doi.org/10.1128/msphere.00535-26
@@ -815,8 +905,10 @@ low		mSystems	2026-12-03	Correction for Langsiri et al., “Optimizing fungal DN
 low		mSystems	2026-12-03	Correction for Prokofeva et al., “Polysaccharide-degrading archaea dominate acidic hot springs: genomic and cultivation insights into a novel Thermoproteota lineage”	https://doi.org/10.1128/msystems.01568-26
 low		mSystems	2026-12-03	Integrated gut microbiome analyses prioritize candidate microbial processes associated with longitudinal PFAS elimination in a highly exposed human cohort	https://doi.org/10.1128/msystems.01151-26
 low		mSystems	2026-12-03	PhoPQ regulates quorum sensing in small colony variant subpopulations of Pseudomonas aeruginosa	https://doi.org/10.1128/msystems.01437-26
+low		mSystems	2026-12-04	Four ordered gut microbiome trophotypes recur across cohorts in predicted functional-contributor-richness space	https://doi.org/10.1128/msystems.01220-26
 low		medRxiv	2026-12-01	Gut microbiota composition and social-emotional and behavioural symptoms across childhood: The FinnBrain Birth Cohort Study	https://www.medrxiv.org/content/10.64898/2026.11.30.26369059
 maybe	high	medRxiv	2026-12-03	Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery	https://www.medrxiv.org/content/10.64898/2026.12.02.26369364
+maybe	low	Access Microbiol	2026-12-03	Plasmid-mediated cephalosporin resistance in CMY-2-producing Escherichia coli isolated from ready-to-eat cilantro.	https://doi.org/10.1099/acmi.0.001259.v3
 maybe	low	BMC Microbiol	2026-12-02	Long-read metagenomics reveals a high burden of antimicrobial resistance, mobile genetic elements and bacterial diversity in hospital and community wastewater from Conakry, Guinea	https://doi.org/10.1186/s12866-026-05924-6
 maybe	low	Genome Biol	2026-12-02	Spatiotemporal microbial assembly and microevolution during early-life dietary transition in the dairy calf gut microbiome	https://doi.org/10.1186/s13059-026-04370-x
 maybe	low	Genome Biol	2026-12-04	Advances in spatially resolved profiling of the microbiome and host environment in situ	https://doi.org/10.1186/s13059-026-04376-5
