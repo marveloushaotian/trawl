@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-05"
+   "2026-12-06"
   ]
  ],
  "items": [
@@ -96,6 +96,46 @@
    "takeaway": "309 个土壤宏基因组中，IS 和质粒主导 mobilome，ARG 多样性与跨站点传播潜力均高于其他 MGE。",
    "reason": "跨 MGE 类型比较 ARG 载体贡献，可迁移到肠道 mobilome/resistome 分析；但样本为土壤、描述性较强。",
    "run_date": "2026-12-03"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.03.770804",
+   "title": "High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.",
+   "authors": "Nenninger, A.; Kikodze, E.; Johnston, P. R.; Matthews, A. C.; Pulavan, N.; Lehtinen, S.; Dimitriu, T.",
+   "date": "2026-12-04",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770804",
+   "grade": "high",
+   "takeaway": "防御质粒的 RM 系统会阻碍 entry exclusion 建立，引发 lethal zygosis，成本高且可变，解释防御系统的稀疏分布。",
+   "reason": "质粒–防御系统互作与接合代价的实验加模型研究，可迁移到质粒维持与宿主约束；非宏基因组，故判 High。",
+   "run_date": "2026-12-06"
+  },
+  {
+   "source": "Biotechnol Adv",
+   "pmid": "43139080",
+   "doi": "10.1016/j.biotechadv.2026.109127",
+   "title": "Prophage-membrane vesicle interactions in bacteria: Mechanisms, genetic transfer, biological consequences, and translational opportunities.",
+   "authors": "Tabassum N, Kim YM, Khan F",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1016/j.biotechadv.2026.109127",
+   "grade": "high",
+   "takeaway": "综述 prophage 与膜囊泡的交叉：prophage 裂解因子可驱动囊泡形成但非普遍，囊泡介导的遗传转移仅在个别系统被证实。",
+   "reason": "属 prophage/MGE 介导 HGT 机制的综述，可为质粒与噬菌体联合生态中囊泡转移途径提供背景。",
+   "run_date": "2026-12-06"
+  },
+  {
+   "source": "Nat Commun",
+   "doi": "10.1038/s41467-026-80070-1",
+   "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction",
+   "authors": "Liu H, Pradhan B, Roisné-Hamelin F, Oldenkamp R, Hope R, Deshayes A",
+   "date": "2026-12-05",
+   "url": "https://doi.org/10.1038/s41467-026-80070-1",
+   "grade": "high",
+   "takeaway": "Wadjet 的 DNA residence time 决定其可限制的质粒大小上限；超活性变体可切除 >150 kb 质粒。",
+   "reason": "防御系统与质粒大小、维持（TA 系统）相互作用，涉及质粒逃逸限制；属质粒–宿主防御互作，可借鉴解释大质粒分布。",
+   "run_date": "2026-12-06"
   }
  ]
 }

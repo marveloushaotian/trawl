@@ -1,18 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "candidates": 534,
-  "screened": 534,
-  "picked": 6,
-  "by_source": {
-   "bioRxiv": 184,
-   "medRxiv": 1,
-   "Crossref": 70,
-   "PubMed": 389,
-   "after_dedupe": 534
-  }
- },
- {
   "date": "2026-11-23",
   "candidates": 353,
   "screened": 270,
@@ -187,6 +174,20 @@
    "Crossref": 261,
    "PubMed": 534,
    "after_dedupe": 877
+  }
+ },
+ {
+  "date": "2026-12-06",
+  "at": "2026-12-05T22:13:09Z",
+  "candidates": 572,
+  "screened": 69,
+  "picked": 3,
+  "by_source": {
+   "bioRxiv": 164,
+   "medRxiv": 2,
+   "Crossref": 178,
+   "PubMed": 366,
+   "after_dedupe": 572
   }
  }
 ]

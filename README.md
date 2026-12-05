@@ -1,6 +1,16 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-05 00:22. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-06 00:11. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-06 (Sun)
+
+Screened 69 · selected 3
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Prophage-membrane vesicle interactions in bacteria: Mechanisms, genetic transfer, biological consequences, and translational opportunities.](https://doi.org/10.1016/j.biotechadv.2026.109127) — Tabassum N et al. | Biotechnol Adv | 2026-12-04 | 综述 prophage 与膜囊泡的交叉：prophage 裂解因子可驱动囊泡形成但非普遍，囊泡介导的遗传转移仅在个别系统被证实。 | 属 prophage/MGE 介导 HGT 机制的综述，可为质粒与噬菌体联合生态中囊泡转移途径提供背景。 |
+| High | [DNA residence time sets an upper size limit for Wadjet plasmid restriction](https://doi.org/10.1038/s41467-026-80070-1) — Liu H et al. | Nat Commun | 2026-12-05 | Wadjet 的 DNA residence time 决定其可限制的质粒大小上限；超活性变体可切除 >150 kb 质粒。 | 防御系统与质粒大小、维持（TA 系统）相互作用，涉及质粒逃逸限制；属质粒–宿主防御互作，可借鉴解释大质粒分布。 |
+| High | [High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.](https://www.biorxiv.org/content/10.64898/2026.12.03.770804) — Nenninger, A. et al. | bioRxiv | 2026-12-04 | 防御质粒的 RM 系统会阻碍 entry exclusion 建立，引发 lethal zygosis，成本高且可变，解释防御系统的稀疏分布。 | 质粒–防御系统互作与接合代价的实验加模型研究，可迁移到质粒维持与宿主约束；非宏基因组，故判 High。 |
 
 ## 2026-12-05 (Sat)
 
@@ -113,16 +123,3 @@ Screened 270 · selected 4
 | High | [Eco-evolutionary dynamics of active virus-host interactions in a freshwater lake revealed through metaHi-C](https://doi.org/10.1038/s41467-026-79680-6) — Nadal-Molero F et al. | Nat Commun | 2026-11-23 | metaHi-C 在淡水湖群落中解析出 100 个高置信 phage–host 关联，并结合纵向 metagenomic recruitment 揭示感染模式与选择信号。 | 非人类肠道，但 Hi-C 宿主连接方法可迁移到质粒–宿主预测（主线3），按其他环境噬菌体生态入选 High。 |
 | High | [PhageScope 2.0: a million-scale resource for integrated exploration of phage genomic, functional, and structural diversity.](https://doi.org/10.1093/nar/gkag1226) — Wang Y et al. | Nucleic Acids Res | 2026-11-23 | PhageScope 2.0 整合 2,576,925 条噬菌体序列及 58,314,540 个蛋白的结构，并提供 Foldseek 与 TM-Vec 检索。 | 属于大规模噬菌体资源，可用于肠道 virome 注释和宿主、生活方式预测；但不涉及质粒，也不是纵向研究。 |
 | High | [Cross-species dissemination of diverse plasmid lineages and mobile resistance modules shapes carbapenemase co-production in Chilean Enterobacterales](https://www.biorxiv.org/content/10.64898/2026.11.22.768343) — Guerra-Leal, N. et al. | bioRxiv | 2026-11-23 | 30 株碳青霉烯酶共产生菌的 149 个完整质粒：3 个质粒谱系跨 11 个物种传播，耐药区和整合子/转座子平台在不相关骨架间重新分布。 | 骨架与货物模块重组的直接证据，对应质粒模块化与模块更替的思路；基于临床分离株。 |
-
-## 2026-11-22 (Sun)
-
-Screened 534 · selected 6
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| **Core** | [Identification and genetic characterization of megabase-scale plasmids of Enterobacteriaceae.](https://doi.org/10.1038/s41467-026-78742-z) — Guitor AK et al. | Nat Commun | 2026-10-20 | 发现21个最长1.58 Mbp的肠杆菌科巨型质粒，并在至少400个婴儿/成人肠道等宏基因组中检出相关质粒。 | 命中主线1和3：巨型质粒在婴儿肠道中出现，可能影响参考目录与read归属，值得纳入检出流程。 |
-| High | [A Droplet PCR-Based Single-Cell Screening Method Revealed the Diverse Potential Natural Hosts of PromAγ Plasmids.](https://doi.org/10.1111/1751-7915.70485) — Masumoto M et al. | Microb Biotechnol | 2026-11-01 | 液滴 digital PCR 单细胞筛选，在湖泊沉积物中发现 PromAγ 质粒（repA）关联的多样潜在天然宿主。 | 属质粒–宿主关联的新实验方法，环境样本且为湿实验；思路可迁移，但不涉及肠道或宏基因组计算。 |
-| High | [Linear plasmids mediate antimicrobial resistance gene transfer between environmental bacteria and hospital-adapted enterococci](https://doi.org/10.1073/pnas.2619331123) — Hashimoto Y et al. | Proc Natl Acad Sci U S A | 2026-11-19 | pELF 型线性质粒携带 qrtA，经 IS1216E 相关 MGE 在 Vagococcus 与肠球菌间接合转移，且无明显适应性代价。 | 基于分离株，但涉及 MGE 跨宿主转移与 IS 介导的 ARG 动员，属可迁移的 HGT/MGE 进化证据。 |
-| High | [Persistence of commensal Escherichia coli strains and plasmid transfer in a healthy adult](https://www.biorxiv.org/content/10.64898/2026.11.09.765220) — Moran, R. A. et al. | bioRxiv | 2026-11-19 | 单个健康成人700天内5个持续性E. coli菌株，期间发生质粒获得/丢失及耐药质粒在菌株间转移。 | 人类肠道质粒纵向证据，但仅一人且基于分离株，可作质粒动态参照，不够Core。 |
-| High | [Tracking the trajectory of individual conjugative plasmids in bacterial communities using CRISPR acquisition-based recording](https://www.biorxiv.org/content/10.64898/2026.11.17.767295) — Fernandez-Gomez, A. et al. | bioRxiv | 2026-11-19 | SPI 质粒携带 CRISPR 适应模块，转移后将新宿主与共存质粒的 spacer 记录下来，可在废水群落中绘制宿主范围 | 湿实验方法，但提供质粒宿主范围的新思路，可作为宏基因组宿主预测的独立验证；不直接涉及肠道或计算。 |
-| High | [Beyond the tripartite genome: a widespread, mobile and gene-rich accessory plasmidome expands the genomic landscape of the model symbiont Sinorhizobium meliloti](https://www.biorxiv.org/content/10.64898/2026.11.19.767906) — Picon-Cossio, J. J. et al. | bioRxiv | 2026-11-20 | 346 株 S. meliloti 长读长测序回收 386 个辅助质粒（76% 菌株携带），多数可移动，并有融合共整合证据。 | 非人类肠道，但属质粒分类、replicon 分型与模块化进化的可推广案例，也说明短读长组装会漏掉大质粒。 |
