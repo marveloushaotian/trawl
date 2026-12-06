@@ -100,6 +100,25 @@ rules.
   name infant gut because that is the cohort he has, not because other samples are
   out of scope.
 
+## First session on this machine
+
+The clone at `~/GitHub/trawl` was placed there by the handover, not by him. Do
+these yourself at the start of the first session; none of them is his to do.
+
+- `rm -f .git/stale-config-lock` if it is there: the handover clone ran where it
+  could not delete its own lock file, and left that one behind. Nothing reads it.
+- `gh auth status` needs the `workflow` scope before `gh workflow run` works. If
+  it is missing, either run the workflows from the repository's Actions tab,
+  which needs no scope, or run `gh auth refresh -s workflow` — that one opens a
+  browser page he has to approve, so say why before starting it.
+- `ANTHROPIC_API_KEY` is only needed to screen papers locally. Every scheduled
+  run uses the repository secret instead. The value is in Notion under
+  Keys & Tokens → "Anthropic API · trawl".
+- Confirm the feed is still current before anything else: the date on the first
+  line of `README.md` and the last entry of `data/runs.json` should both be
+  today or yesterday. If they are not, read the "When a run is due" section
+  before concluding anything is broken — GitHub's delays look like failures.
+
 ## Running it locally
 
 - Everything but the Anthropic calls works offline of the runner. `export
