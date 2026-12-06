@@ -1,10 +1,10 @@
 # Profile evaluation
 
-300 cases re-screened with `config/profile.md`; abstract recovered for 291. Nothing in `data/` or `archive/` was touched.
+300 cases re-screened with `config/profile.md`; abstract recovered for 293. Nothing in `data/` or `archive/` was touched.
 
 ## in-zotero-but-dropped — should now be selected
 
-**19 of 100 selected** (19%)
+**21 of 100 selected** (21%)
 
 | new | old | abstract | paper |
 |---|---|---|---|
@@ -12,6 +12,8 @@
 | core | high | yes | [The infant gut resistome is associated with E. coli and early-life exposures](https://doi.org/10.1186/s12866-021-02129-x) |
 | core | maybe | yes | [A cohort study in family triads: impact of gut microbiota composition and early life exposures ](https://doi.org/10.1080/19490976.2024.2383746) |
 | core | low | yes | [Temporal dynamics and microbial interactions shaping the gut resistome in early infancy](https://doi.org/10.1038/s41467-025-63401-6) |
+| core | low | yes | [Contribution of maternal gut carriage to neonatal acquisition of extended-spectrum beta-lactama](https://doi.org/10.1038/s41467-025-65352-4) |
+| core | high | yes | [Chlorinated drinking water exposure enriches antimicrobial resistance pathways in the infant gu](https://doi.org/10.1038/s43856-026-01626-2) |
 | low | low | yes | [The arms race between bacteria and their phage foes.](https://doi.org/10.1038/s41586-019-1894-8) |
 | low | low | yes | [The Role of Gut Microbiota and Environmental Factors in Type 1 Diabetes Pathogenesis.](https://doi.org/10.3389/fendo.2020.00078) |
 | low | high | yes | [Ecological succession in the vaginal microbiota during pregnancy and birth](https://doi.org/10.1038/s41396-020-0686-3) |
@@ -22,7 +24,7 @@
 | low | low | yes | [Connecting structure to function with the recovery of over 1000 high-quality metagenome-assembl](https://doi.org/10.1038/s41467-021-22203-2) |
 | high | maybe | NO | [Phages in the infant gut: a framework for virome development during early life](https://doi.org/10.1038/s41396-021-01090-x) |
 | low | high | yes | [Defining nosocomial transmission of Escherichia coli and antimicrobial resistance genes: a geno](https://doi.org/10.1016/s2666-5247(21)00117-8) |
-| low | high | yes | [Horizontal gene transfer and adaptive evolution in bacteria.](https://doi.org/10.1038/s41579-021-00650-4) |
+| high | high | yes | [Horizontal gene transfer and adaptive evolution in bacteria.](https://doi.org/10.1038/s41579-021-00650-4) |
 | low | high | yes | [Long-read metagenomic sequencing reveals shifts in associations of antibiotic resistance genes ](https://doi.org/10.1186/s40168-021-01216-5) |
 | low | low | yes | [Mendelian randomization analyses support causal relationships between blood metabolites and the](https://doi.org/10.1038/s41588-021-00968-y) |
 | low | high | yes | [Effects of early-life antibiotics on the developing infant gut microbiome and resistome: a rand](https://doi.org/10.1038/s41467-022-28525-z) |
@@ -47,10 +49,10 @@
 | low | low | yes | [Function-based selection of synthetic communities enables mechanistic microbiome studies.](https://doi.org/10.1093/ismejo/wraf209) |
 | low | low | yes | [Protein and genomic language models chart a vast landscape of antiphage defenses](https://www.biorxiv.org/content/10.1101/2025.01.08.631966) |
 | low | low | yes | [From Microbes to Metabolites: Advances in Gut Microbiome Research in Type 1 Diabetes](https://doi.org/10.3390/metabo15020138) |
-| low | low | yes | [Conjugative Transfer from Escherichia coli to Gram-positive Bacteria: A Systematic Review and M](https://www.biorxiv.org/content/10.1101/2025.03.11.642732) |
+| high | low | yes | [Conjugative Transfer from Escherichia coli to Gram-positive Bacteria: A Systematic Review and M](https://www.biorxiv.org/content/10.1101/2025.03.11.642732) |
 | low | low | yes | [The intestinal microbiome in type 1 diabetes: bridging early childhood exposures with translati](https://doi.org/10.1016/j.coi.2025.102553) |
 | low | low | yes | [Gut microbiota development across the lifespan: Disease links and health‐promoting intervention](https://doi.org/10.1111/joim.20089) |
-| low | low | yes | [Effects of Different Feeding Patterns on the Gut Virome of 6-Month-Old Infants.](https://doi.org/10.1002/jmv.70344) |
+| high | low | yes | [Effects of Different Feeding Patterns on the Gut Virome of 6-Month-Old Infants.](https://doi.org/10.1002/jmv.70344) |
 | low | low | yes | [Advancing RNA phage biology through meta-omics](https://doi.org/10.1093/nar/gkaf314) |
 | low | high | yes | [Contaminated drinking water facilitates Escherichia coli strain-sharing within households in ur](https://doi.org/10.1038/s41564-025-01986-w) |
 | low | high | yes | [Investigation of associations between the neonatal gut microbiota and severe viral lower respir](https://doi.org/10.1016/j.lanmic.2024.101072) |
@@ -61,7 +63,6 @@
 | low | maybe | yes | [The arms race in bacteria-phage interaction: deciphering bacteria defense and phage anti-defens](https://doi.org/10.3389/fmicb.2025.1687307) |
 | low | low | yes | [Early-life gut and oral microbiota development: a multi-niche study including mother-partner-in](https://doi.org/10.1186/s12866-025-04521-3) |
 | low | low | yes | [Exploring functional insights into the human gut microbiome via the structural proteome.](https://doi.org/10.1016/j.chom.2025.11.001) |
-| high | low | yes | [Contribution of maternal gut carriage to neonatal acquisition of extended-spectrum beta-lactama](https://doi.org/10.1038/s41467-025-65352-4) |
 | low | low | yes | [Discarded diversity: novel megaphages, auxiliary metabolic genes, and virally encoded CRISPR-Ca](https://doi.org/10.1186/s12985-025-02990-6) |
 | low | maybe | NO | [Hydrogen sulfide drives horizontal transfer of plasmid-borne antibiotic resistance genes in was](https://doi.org/10.1038/s44221-025-00523-7) |
 | low | maybe | yes | [Strain-Level Adaptation of Pyrophilous Bacteria through Gene Fragmentation and Horizontal Gene ](https://www.biorxiv.org/content/10.1101/2025.11.11.687939) |
@@ -87,22 +88,21 @@
 | low | low | yes | [Large-scale recovery of integron cassettes for gene discovery screens](https://www.biorxiv.org/content/10.64898/2026.03.17.712381) |
 | low | low | yes | [Gut microbiota within-host evolution enforces colonization resistance against enteric infection](https://www.biorxiv.org/content/10.64898/2026.03.27.714693) |
 | high | high | yes | [Phage host range: determinants, dynamics and applications.](https://doi.org/10.1038/s41579-026-01306-x) |
-| high | high | yes | [Dynamic co-existence of bacteriophages and their hosts in the Arabidopsis thaliana phyllosphere](https://www.biorxiv.org/content/10.64898/2026.04.14.718382) |
+| low | high | yes | [Dynamic co-existence of bacteriophages and their hosts in the Arabidopsis thaliana phyllosphere](https://www.biorxiv.org/content/10.64898/2026.04.14.718382) |
 | low | low | yes | [Unbinned contigs expand known diversity in the global microbiome](https://doi.org/10.1038/s41564-026-02314-6) |
 | high | low | yes | [Decade-long warming accelerates antibiotic resistance in grassland soils.](https://doi.org/10.1038/s41586-026-10413-x) |
 | low | low | yes | [Synergy and antagonism in a genome-scale model of metabolic hijacking by bacteriophages](https://doi.org/10.1126/sciadv.aeb7646) |
 | low | low | yes | [Predicting Phage Host Interactions Across Taxonomic Levels: A Systematic Review and Meta-Analys](https://www.biorxiv.org/content/10.64898/2026.04.28.721508) |
 | low | maybe | yes | [A widespread gut bacterial lineage distinguished by redox metabolism and phage defense](https://www.biorxiv.org/content/10.64898/2026.03.31.715625) |
-| high | high | yes | [Chlorinated drinking water exposure enriches antimicrobial resistance pathways in the infant gu](https://doi.org/10.1038/s43856-026-01626-2) |
 | low | high | yes | [Co-migration of hundreds of microbial species over metres drives selection and promotes non-mot](https://doi.org/10.1038/s41467-026-72998-1) |
 | low | high | yes | [Bacteria-phage coevolution drives variation in bacterial wilt disease incidence via resistance-](https://doi.org/10.1038/s41564-026-02373-9) |
 | high | high | yes | [Multihospital expansion of vancomycin-resistant Enterococcus faecium ST117-CT7799 and transmiss](https://www.biorxiv.org/content/10.64898/2026.06.01.729239) |
 | low | low | yes | [Beyond resistance and tolerance: rethinking evolutionary responses to antibiotics from the pers](https://doi.org/10.1038/s41467-026-74829-9) |
 | low | maybe | NO | [Ten quick tips for classifying unknown bacteriophage.](https://doi.org/10.1371/journal.pcbi.1014403) |
 | low | high | yes | [Predictable shifts in microbial species composition lead to community-wide robustness to enviro](https://doi.org/10.1038/s41564-026-02422-3) |
-| low | high | yes | [Mutualisms as engines for rapid adaptation: Rhizobium evolution facilitates plant drought resis](https://www.biorxiv.org/content/10.64898/2026.07.14.738479) |
+| high | high | yes | [Mutualisms as engines for rapid adaptation: Rhizobium evolution facilitates plant drought resis](https://www.biorxiv.org/content/10.64898/2026.07.14.738479) |
 | high | high | yes | [Bacteriostatic antibiotics drive bacterial death by reshaping competitive interactions](https://www.biorxiv.org/content/10.64898/2026.07.22.739985) |
-| high | low | yes | [Age-associated gut microbiome succession, colonization resistance, and relative resistome patte](https://doi.org/10.3389/fmicb.2026.1862116) |
+| low | low | yes | [Age-associated gut microbiome succession, colonization resistance, and relative resistome patte](https://doi.org/10.3389/fmicb.2026.1862116) |
 | low | low | yes | [Evolutionary history and microbial cross-feeding shape lifestyle-stratified dominance of Bifido](https://www.biorxiv.org/content/10.64898/2026.07.13.737801) |
 | low | low | yes | [Within-host succession from an OXA-48-like to an NDM-type carbapenemase in clonal ST361 Escheri](https://www.biorxiv.org/content/10.64898/2026.07.27.741121) |
 | low | high | yes | [A comprehensive phage-bacteria interaction atlas links phage lineage and capsule serotype to ge](https://doi.org/10.64898/2026.08.12.744533) |
@@ -111,23 +111,20 @@
 
 ## previously-selected — should stay selected
 
-**73 of 100 selected** (73%)
+**78 of 100 selected** (78%)
 
 | new | old | abstract | paper |
 |---|---|---|---|
 | core | core | yes | [The evolution of antibiotic resistance islands occurs within the framework of plasmid lineages](https://www.biorxiv.org/content/10.1101/2024.02.20.581145) |
 | core | core | yes | [Giant extrachromosomal element "Inocle" potentially expands the adaptive capacity of the human ](https://www.biorxiv.org/content/10.1101/2024.09.30.615745) |
-| core | high | yes | [Longitudinal gut microbiota tracking reveals the dynamics of horizontal gene transfer.](https://doi.org/10.1038/s41467-025-66612-z) |
-| core | core | yes | [Animal-associated jumbo phages as widespread and active modulators of gut microbiome ecology an](https://doi.org/10.1126/sciadv.aeb6265) |
 | core | high | yes | [Maternal secretor status and human milk oligosaccharides influence the infant gut resistome.](https://doi.org/10.1016/j.xcrm.2026.103007) |
 | core | core | yes | [A genomic atlas of the human gut virome elucidates genetic factors shaping host interactions](https://www.biorxiv.org/content/10.1101/2025.11.01.686033) |
 | core | core | yes | [SegMantX: a novel tool for detecting DNA duplications uncovers prevalent duplications in plasmi](https://www.biorxiv.org/content/10.1101/2025.03.14.643293) |
 | core | core | yes | [Conjugative Plasmids Rarely Confer Antibiotic Resistance or Virulence](https://www.biorxiv.org/content/10.1101/2025.01.30.635773) |
-| core | high | yes | [PlasmidEC and gplas2: an optimized short-read approach to predict and reconstruct antibiotic re](https://doi.org/10.1099/mgen.0.001193) |
 | core | high | yes | [PlasRAG: comprehensive plasmid characterization and retrieval through sequence-text alignment](https://www.biorxiv.org/content/10.1101/2025.06.22.660968) |
 | core | high | yes | [Giants within: a new class of microbial mobile elements.](https://doi.org/10.1016/j.tig.2026.05.004) |
-| high | high | yes | [Carbapenem-resistant Citrobacter freundii harboring blaKPC−2 and blaNDM−1: a study on their tra](https://doi.org/10.3389/fmicb.2023.1239538) |
-| low | high | yes | [PAM-repeat associations and spacer selection preferences in single and co-occurring CRISPR-Cas ](https://doi.org/10.1186/s13059-021-02495-9) |
+| low | high | yes | [Carbapenem-resistant Citrobacter freundii harboring blaKPC−2 and blaNDM−1: a study on their tra](https://doi.org/10.3389/fmicb.2023.1239538) |
+| high | high | yes | [PAM-repeat associations and spacer selection preferences in single and co-occurring CRISPR-Cas ](https://doi.org/10.1186/s13059-021-02495-9) |
 | high | high | yes | [Phage predation accelerates the spread of plasmid-encoded antibiotic resistance](https://doi.org/10.1038/s41467-024-49840-7) |
 | high | high | yes | [Schistosoma mansoni infection enhances insertion sequence activity in the host gut microbiome](https://www.biorxiv.org/content/10.64898/2026.09.23.753824) |
 | high | high | yes | [Simulating the Influence of Conjugative-Plasmid Kinetic Values on the Multilevel Dynamics of An](https://doi.org/10.1128/aac.00593-20) |
@@ -141,30 +138,32 @@
 | high | high | yes | [Host dependent maintenance of a blaNDM-1-encoding plasmid in clinical Escherichia coli isolates](https://doi.org/10.1038/s41598-020-66239-8) |
 | low | high | yes | [Phageome Analysis of Bifidobacteria-Rich Samples.](https://doi.org/10.1007/978-1-0716-1274-3_7) |
 | low | high | yes | [NDM-5-plasmid diversity in multiple international high-risk Escherichia coli clones associated ](https://doi.org/10.1016/j.vetmic.2024.110338) |
-| high | high | yes | [Gut microbiota wellbeing index predicts overall health in a cohort of 1000 infants.](https://doi.org/10.1038/s41467-024-52561-6) |
-| high | high | yes | [Ecological Structuring of Temperate Bacteriophages in the Inflammatory Bowel Disease-Affected G](https://doi.org/10.3390/microorganisms8111663) |
+| low | high | yes | [Gut microbiota wellbeing index predicts overall health in a cohort of 1000 infants.](https://doi.org/10.1038/s41467-024-52561-6) |
+| low | high | yes | [Ecological Structuring of Temperate Bacteriophages in the Inflammatory Bowel Disease-Affected G](https://doi.org/10.3390/microorganisms8111663) |
 | high | high | yes | [Identification and characterization of thousands of bacteriophage satellites across bacteria](https://www.biorxiv.org/content/10.1101/2022.09.14.508007) |
 | high | high | yes | [Genome-Based Analyses of Fitness Effects and Compensatory Changes Associated with Acquisition o](https://doi.org/10.3390/antibiotics10010090) |
 | high | high | yes | [Bacterial conjugation can restructure biofilms and increase their resilience while constraining](https://doi.org/10.1016/j.cub.2025.11.022) |
 | high | high | yes | [Towards a unifying phylogenomic framework for tailed phages](https://www.biorxiv.org/content/10.1101/2024.10.21.619452) |
 | high | high | yes | [Metagenomics Strain Resolution on Assembly Graphs](https://www.biorxiv.org/content/10.1101/2020.09.06.284828) |
 | low | high | yes | [Phage-meropenem synergy against OXA-48-producing Klebsiella pneumoniae clinical isolates](https://www.biorxiv.org/content/10.64898/2026.01.21.700822) |
-| low | high | yes | [Genomic analysis and phylogenetic position of the complex IncC plasmid found in the Spanish mon](https://doi.org/10.1038/s41598-021-90299-z) |
+| high | high | yes | [Genomic analysis and phylogenetic position of the complex IncC plasmid found in the Spanish mon](https://doi.org/10.1038/s41598-021-90299-z) |
 | high | high | yes | [Vast human gut virus diversity uncovered by combined short- and long-read sequencing](https://www.biorxiv.org/content/10.1101/2022.07.03.498593) |
 | high | high | NO | [Temporal correlations in antibiotic selection and community structure shape the stability of co](https://doi.org/10.1016/j.biosystems.2026.105920) |
 | high | high | yes | [Prophage induction stimulates ribosomal RNA operon recombination and facilitates genome mobilit](https://doi.org/10.1093/nar/gkag760) |
-| low | high | yes | [Evolution of IS26-bounded pseudo-compound transposons carrying the tet(C) tetracycline resistan](https://doi.org/10.1016/j.plasmid.2020.102541) |
+| high | high | yes | [Evolution of IS26-bounded pseudo-compound transposons carrying the tet(C) tetracycline resistan](https://doi.org/10.1016/j.plasmid.2020.102541) |
 | high | high | yes | [Rapid modular evolution of antiviral repertoires in P2 phages and their P4 satellites: shuttlin](https://www.biorxiv.org/content/10.64898/2026.02.27.708500) |
 | high | high | yes | [Horizontal transfer of chromosomal DNA mediated by an integrative and conjugative element gener](https://www.biorxiv.org/content/10.64898/2026.03.24.713927) |
 | high | high | yes | [Mobile Integrons Encode Phage Defence Systems](https://www.biorxiv.org/content/10.1101/2024.07.02.601719) |
-| low | high | yes | [New insights regarding Acinetobacter genomic island-related elements.](https://doi.org/10.1016/j.ijantimicag.2020.106117) |
-| low | high | yes | [Accurate identification of bacteriophages from metagenomic data using Transformer](https://doi.org/10.1093/bib/bbac258) |
+| high | high | yes | [New insights regarding Acinetobacter genomic island-related elements.](https://doi.org/10.1016/j.ijantimicag.2020.106117) |
+| high | high | yes | [Accurate identification of bacteriophages from metagenomic data using Transformer](https://doi.org/10.1093/bib/bbac258) |
 | low | high | yes | [What do we know about plasmids carried by members of the Acinetobacter genus?](https://doi.org/10.1007/s11274-020-02890-7) |
-| low | high | yes | [Proof-of-concept of host attribution of antimicrobial resistance genes using wastewater Hi-C me](https://doi.org/10.2166/wh.2025.162) |
+| high | high | yes | [Proof-of-concept of host attribution of antimicrobial resistance genes using wastewater Hi-C me](https://doi.org/10.2166/wh.2025.162) |
 | high | high | yes | [REPINs are facultative genomic symbionts of bacterial genomes](https://www.biorxiv.org/content/10.1101/2021.07.10.451892) |
 | high | high | yes | [Phables: from fragmented assemblies to high-quality bacteriophage genomes](https://www.biorxiv.org/content/10.1101/2023.04.04.535632) |
 | low | high | yes | [Stop codon recoding is widespread in diverse phage lineages and has the potential to regulate t](https://www.biorxiv.org/content/10.1101/2021.08.26.457843) |
+| high | high | yes | [Longitudinal gut microbiota tracking reveals the dynamics of horizontal gene transfer.](https://doi.org/10.1038/s41467-025-66612-z) |
 | high | high | yes | [Variability of plasmid fitness effects contributes to plasmid persistence in bacterial communit](https://doi.org/10.1038/s41467-021-22849-y) |
+| high | core | yes | [Animal-associated jumbo phages as widespread and active modulators of gut microbiome ecology an](https://doi.org/10.1126/sciadv.aeb6265) |
 | low | high | yes | [Pulsed antibiotic treatments of gnotobiotic mice manifest in complex bacterial community dynami](https://doi.org/10.1016/j.chom.2023.05.013) |
 | high | high | yes | [Giant linear plasmids in Mycobacterium avium harbour a tRNA array unit.](https://doi.org/10.1093/dnares/dsaf039) |
 | low | high | yes | [A role for ColV plasmids in the evolution of pathogenic Escherichia coli ST58](https://doi.org/10.1038/s41467-022-28342-4) |
@@ -183,6 +182,7 @@
 | high | high | yes | [Phage-mediated peripheral kill-the-winner facilitates the maintenance of costly antibiotic resi](https://doi.org/10.1038/s41467-025-61055-y) |
 | high | high | yes | [The evolutionary landscape of prokaryotic chromosome/plasmid balance.](https://doi.org/10.1038/s42003-024-07167-5) |
 | low | high | yes | [The fitness cost of horizontally transferred and mutational antimicrobial resistance in Escheri](https://doi.org/10.3389/fmicb.2023.1186920) |
+| high | high | yes | [PlasmidEC and gplas2: an optimized short-read approach to predict and reconstruct antibiotic re](https://doi.org/10.1099/mgen.0.001193) |
 | high | high | yes | [Leaky barriers to gene sharing between locally co-existing coagulase-negative Staphylococcus sp](https://doi.org/10.1038/s42003-023-04877-0) |
 | low | high | yes | [Persistence of plasmid and tet(X4) in an Escherichia coli isolate coharboring blaNDM-5 and mcr-](https://doi.org/10.3389/fmicb.2022.1010387) |
 | high | high | yes | [An exactly valid and distribution-free statistical significance test for correlations between t](https://www.biorxiv.org/content/10.1101/2022.01.25.477698) |
@@ -202,10 +202,10 @@
 | high | high | yes | [Biofilms can act as plasmid reserves in the absence of plasmid specific selection](https://doi.org/10.1038/s41522-021-00249-w) |
 | high | high | yes | [Dynamics of IS1071 and Its Accessory Gene Functions During Start-Up of an On-Farm Biopurificati](https://doi.org/10.1111/1462-2920.70120) |
 | high | high | yes | [Small amounts of misassembly can have disproportionate effects on pangenome-based metagenomic a](https://www.biorxiv.org/content/10.1101/2024.10.11.617902) |
-| low | high | yes | [Combinatorial Algorithms for Strain Level Metagenomic Microbial Detection and Quantification](https://www.biorxiv.org/content/10.1101/2020.06.12.149245) |
-| high | high | yes | [Linear scaling reveals low-dimensional structure in observable microbial dynamics](https://doi.org/10.1073/pnas.2536565123) |
+| high | high | yes | [Combinatorial Algorithms for Strain Level Metagenomic Microbial Detection and Quantification](https://www.biorxiv.org/content/10.1101/2020.06.12.149245) |
+| high | high | yes | [Lineage-aware evaluation of machine learning for observed cross-genus occurrence of IncC plasmi](https://doi.org/10.3389/fmicb.2026.1991208) |
 | high | high | yes | [Genetic Architecture and Fitness of Bacterial Interspecies Hybrids](https://doi.org/10.1093/molbev/msaa307) |
-| low | high | yes | [Troubleshooting common errors in assemblies of long-read metagenomes](https://doi.org/10.1038/s41587-025-02971-8) |
+| high | high | yes | [Troubleshooting common errors in assemblies of long-read metagenomes](https://doi.org/10.1038/s41587-025-02971-8) |
 | high | high | yes | [ICESag08: A new composite integrative and conjugative element from Streptococcus agalactiae med](https://doi.org/10.1016/j.jgar.2026.02.004) |
 | high | high | yes | [PlasBin-flow: a flow-based MILP algorithm for plasmid contigs binning](https://doi.org/10.1093/bioinformatics/btad250) |
 | high | high | yes | [Importance of mobile genetic elements for dissemination of antimicrobial resistance in metageno](https://doi.org/10.1371/journal.pone.0293169) |
@@ -218,107 +218,107 @@
 
 ## rejected-and-not-saved — should stay rejected: this arm measures how much a looser rule inflates the daily list
 
-**1 of 100 selected** (1%)
+**0 of 100 selected** (0%)
 
 | new | old | abstract | paper |
 |---|---|---|---|
-| low | low | yes | [Antibiotic-associated neutropenia is marked by depletion of intestinal Lachnospiraceae in pedia](https://www.medrxiv.org/content/10.1101/2024.04.25.24306386) |
-| low | low | yes | [Mung Bean Peptides Alleviate Dextran-Sulfate-Sodium-Induced Colitis Symptoms in Mice by Protect](https://doi.org/10.3390/foods14081363) |
-| low | low | yes | [Oral Dosage Forms of Catalase Associated with Probiotics Using Carboxymethylcellulose and Carbo](https://doi.org/10.3390/ijms272210358) |
-| low | low | yes | [Molecular plasticity of herpesvirus nuclear egress analysed in situ.](https://doi.org/10.1038/s41564-024-01716-8) |
-| low | low | yes | [Premature thymic involution in young Foxn1lacz mutant mice causes peripheral T cell phenotypes ](https://www.biorxiv.org/content/10.1101/2024.04.23.590170) |
-| low | low | yes | [Antigenic imprinting dominates humoral responses to new variants of SARS-CoV-2 in a hamster mod](https://www.biorxiv.org/content/10.1101/2024.10.30.621174) |
-| low | low | yes | [Tre-DST: A new drug susceptibility test for Mycobacterium tuberculosis using solvatochromic tre](https://www.biorxiv.org/content/10.1101/2025.06.23.661142) |
-| low | low | yes | [Genetic Diversity and Natural Selection of Plasmodium vivax Duffy Binding Protein-II From China](https://doi.org/10.3389/fmicb.2021.758061) |
-| low | low | yes | [Characterizing Genetic Mechanisms Involved in Measuring Day-length in Drosophila melanogaster](https://www.biorxiv.org/content/10.1101/2021.09.29.462474) |
-| low | low | yes | [Possible Missing Sources of Atmospheric Glyoxal Part II: Oxidation of Toluene Derived from the ](https://doi.org/10.3390/metabo14110631) |
-| low | low | yes | [Calcium deposition in chicken eggshells: role of host genetics and gut microbiota.](https://doi.org/10.1016/j.psj.2024.104073) |
-| low | low | yes | [Comparative analysis of the chloroplast genome of Paeonia suffruticosa 'Cun Song Ying reveals p](https://www.biorxiv.org/content/10.1101/2025.10.10.681658) |
-| low | low | yes | [Immunomodulatory Activity of Pecan-Derived Peptides: Targeting Cyclophosphamide-Mediated Immune](https://doi.org/10.1021/acs.jafc.5c07793) |
-| low | low | yes | [Does timing of birth affect juvenile and mare survival in wild plains zebra?](https://www.biorxiv.org/content/10.1101/2021.10.18.464846) |
-| low | low | yes | [Evaluation of MALDI-TOF Mass Spectrometry in Diagnostic and Environmental Surveillance of Legio](https://doi.org/10.3389/fmicb.2020.589369) |
-| low | low | yes | [Nutritional Support: The Use of Antioxidants in Inflammatory Bowel Disease.](https://doi.org/10.3390/ijms25084390) |
-| low | low | yes | [Performance evaluation and clinical validation of optimized nucleotide MALDI-TOF-MS for mycobac](https://doi.org/10.3389/fcimb.2022.1079184) |
-| low | low | yes | [Integration of chemosensing and carbon catabolite repression impacts fungal enzyme regulation a](https://www.biorxiv.org/content/10.1101/2021.05.06.442915) |
-| low | low | yes | [Mayaro Virus Infection Elicits an Innate Immune Response and Represses Autophagy in Anopheles s](https://www.biorxiv.org/content/10.1101/2020.11.15.383596) |
-| low | high | yes | [Pilin regions that select for the small RNA phages in Pseudomonas aeruginosa type IV pilus.](https://doi.org/10.1128/jvi.01949-24) |
-| low | low | yes | [Multi‐Omics Analysis of Gut Microecological Variations in Colorectal Cancer](https://doi.org/10.1111/1462-2920.70292) |
-| low | low | yes | [Acute nickel exposure alters the gut microbiota-metabolite-immune axis in a route-dependent man](https://doi.org/10.1016/j.ecoenv.2025.119347) |
-| low | low | yes | [Who's in control? Regulation of metabolism and pathogenesis in space and time.](https://doi.org/10.1016/j.mib.2020.05.009) |
-| low | low | yes | [Exploring temperature-dependent transcriptomic adaptations in Yersinia pestis using direct cDNA](https://doi.org/10.1038/s41598-025-05662-1) |
-| low | low | yes | [T-cell commitment inheritance - an agent-based multi-scale model](https://www.biorxiv.org/content/10.1101/2023.10.18.562905) |
-| low | low | NO | [Potential impact of gut microbiota on pemphigus: a two-sample Mendelian randomization study.](https://doi.org/10.1007/s00403-024-02934-0) |
-| low | low | yes | [Universal-Bac3Gel: a 3D Biofilm-Relevant Matrix that Supports In Vitro Growth and Biofilm Forma](https://www.biorxiv.org/content/10.64898/2025.12.16.694620) |
-| low | low | yes | [Statistical Inconsistency of Error-correction Objectives for Perfect Phylogenies](https://www.biorxiv.org/content/10.64898/2026.07.20.739615) |
-| low | low | yes | [Microbiota Gut-Brain Axis and Autism Spectrum Disorder: Mechanisms and Therapeutic Perspectives](https://doi.org/10.3390/nu17182984) |
-| low | low | yes | [Bibliometric analysis of trends and research hotspot shift in the relationship between Mediterr](https://doi.org/10.1016/j.nut.2025.113050) |
-| low | low | yes | [The role of membrane destabilisation and protein dynamics in BAM catalysed OMP folding](https://doi.org/10.1038/s41467-021-24432-x) |
-| low | low | yes | [Novel bacteriophages effectively target multidrug-resistant clinical isolates of Klebsiella pne](https://doi.org/10.1007/s10096-025-05300-8) |
-| low | low | yes | [Sampling bias and model choice in continuous phylogeography: getting lost on a random walk](https://www.biorxiv.org/content/10.1101/2020.02.18.954057) |
-| low | low | yes | [Effect of microbial community on the formation of flavor components in cigar tobacco leaves dur](https://doi.org/10.1186/s12866-025-03774-2) |
-| low | low | yes | [Evaluation of Achyranthes japonica Nakai extract on growth performance, nutrient utilization, c](https://doi.org/10.1016/j.psj.2020.07.023) |
-| low | low | yes | [Persistence of Bacteriophage Phi 6 on Porous and Nonporous Surfaces and the Potential for Its U](https://doi.org/10.1128/aem.01482-20) |
-| low | low | yes | [Duodenal bile acids as determinants of intestinal mucosal homeostasis and disease.](https://doi.org/10.1111/nmo.13854) |
-| low | low | yes | [Altered metabolome and microbiome features provide clues in understanding irritable bowel syndr](https://doi.org/10.1038/s41396-021-01123-5) |
-| low | low | yes | [Tumor Microbiome in Nasopharyngeal Carcinoma and Its Association With Prognosis.](https://doi.org/10.3389/fonc.2022.859721) |
-| low | low | yes | [Functionally Diverse Coral-Associated Bacteria from an Urban Reef Exhibit Antioxidant and Antib](https://www.biorxiv.org/content/10.1101/2025.07.29.666964) |
-| low | low | yes | [Divergence in photoperiod responses of a classical biological control agent Galerucella calmari](https://www.biorxiv.org/content/10.1101/2020.04.13.039974) |
-| low | low | yes | [A New Peptide-Lipid Formulation Capable of Achieving Transfection Efficiency with Low Toxicity.](https://doi.org/10.1021/acsomega.6c04896) |
-| low | low | yes | [Zn(II)-curcumin prevents cadmium-aggravated diabetic nephropathy by regulating gut microbiota a](https://doi.org/10.3389/fphar.2024.1411230) |
-| low | low | yes | [Virus-host dynamics in archaeal groundwater biofilms and the associated bacterial community com](https://www.biorxiv.org/content/10.1101/2023.02.03.526798) |
-| low | low | yes | [Beta Cells Deficient for Renalase Counteract Autoimmunity by Shaping Natural Killer Cell Activi](https://www.biorxiv.org/content/10.1101/2024.02.29.582816) |
-| low | low | yes | [Impact of free provision of disinfectant wipes combined with bundle management on the preventio](https://doi.org/10.3389/fcimb.2025.1581545) |
-| low | low | yes | [Safety, Immunogenicity and Efficacy of a Recombinant Vesicular Stomatitis Virus Vectored Vaccin](https://www.biorxiv.org/content/10.1101/2021.11.29.470508) |
-| low | low | yes | [The promise of CRISPR-associated transposons for bacterial functional genomics.](https://doi.org/10.1016/j.mib.2024.102563) |
-| low | low | yes | [Excess DHA Induces Liver Injury via Lipid Peroxidation and Gut Microbiota-Derived Lipopolysacch](https://doi.org/10.3389/fnut.2022.870343) |
-| low | low | yes | [Unsupervised classification of influenza virus surface spikes from cryo-EM reconstructions usin](https://doi.org/10.1186/s12985-025-02969-3) |
-| low | low | yes | [Functional microbial ecology in arctic soils: the need for a year-round perspective](https://doi.org/10.1093/femsec/fiac134) |
-| low | low | yes | [Impact of Food Intake and Sleep Disturbances on Gut Microbiota.](https://doi.org/10.7759/cureus.70846) |
-| low | low | yes | [An internal deletion of ADAR rescued by MAVS deficiency leads to a minute phenotype](https://doi.org/10.1093/nar/gkaa025) |
-| low | low | yes | [Oral GAD65-L. lactis Vaccine Halts Diabetes Progression in NOD Mice by Orchestrating Gut Microb](https://doi.org/10.3390/microorganisms14010176) |
-| low | low | yes | [Antibiotic-induced microbiome depletion in adult mice disrupts blood-brain barrier and facilita](https://doi.org/10.1016/j.bbi.2020.11.032) |
-| low | low | yes | [Zebrafish mylipb attenuates antiviral innate immunity through two synergistic mechanisms target](https://doi.org/10.1371/journal.ppat.1012227) |
-| low | low | yes | [LAP Drives Monocyte-Mediated and Extracellular Translocation of Listeria monocytogenes Across t](https://www.biorxiv.org/content/10.64898/2025.12.22.696054) |
-| low | low | yes | [In Vitro Rescue of the Bile Acid Transport Function of ABCB11 Variants by CFTR Potentiators.](https://doi.org/10.3390/ijms231810758) |
-| low | low | yes | [Physical exercise plays a role in rebalancing the bile acids of enterohepatic axis in non-alcoh](https://doi.org/10.1111/apha.14065) |
-| low | low | yes | [Effects of Prebiotic Phytocompound Administration in Gestational Diabetic Dams and Its Influenc](https://doi.org/10.3390/ijms26073140) |
-| low | low | yes | [Identification bioactive compounds from marine microorganism and exploration of structure activ](https://www.biorxiv.org/content/10.1101/2020.10.23.353169) |
-| low | low | yes | [Antidiabetic Kidney Disease Benefits of Feeding Rice Starch/Inulin-Enriched Extruded Rice to Di](https://doi.org/10.1016/j.tjnut.2026.101579) |
-| low | low | yes | [Development of clustered regularly interspaced short palindromic repeats/CRISPR-associated tech](https://doi.org/10.12998/wjcc.v10.i18.5934) |
-| low | low | yes | [Evolution of phage display libraries for therapeutic antibody discovery.](https://doi.org/10.1080/19420862.2023.2213793) |
-| low | low | yes | [Bacterial growth under confinement requires transcriptional adaptation to resist turgor pressur](https://doi.org/10.1038/s41467-026-76492-6) |
-| low | low | yes | [Peptidome Surveillance Across Evolving SARS-CoV-2 Lineages Reveals HLA Binding Conservation in ](https://www.biorxiv.org/content/10.1101/2022.03.18.484954) |
-| low | low | yes | [Effect of Postbiotic Bifidobacterium longum CECT 7347 on Gastrointestinal Symptoms, Serum Bioch](https://doi.org/10.3390/nu16223952) |
-| low | low | yes | [Immediate protein expression from exogenous mRNAs in embryonic brain](https://doi.org/10.1038/s41598-022-21668-5) |
-| low | low | yes | [NUDT21 links mitochondrial IPS-1 to RLR-containing stress granules and activates host antiviral](https://www.biorxiv.org/content/10.1101/2020.04.09.033597) |
-| low | low | yes | [Effect of probiotics, Bifidobacterium bifidum G9-1, on gastrointestinal symptoms in patients wi](https://doi.org/10.3164/jcbn.20-100) |
-| low | low | yes | [TENS improves CFL injury rat and regulates the intestinal microbiota](https://doi.org/10.1371/journal.pone.0319592) |
-| low | low | yes | [Impaired intestinal riboflavin transport induces systemic and medullary metabolic remodeling ac](https://doi.org/10.1016/j.clnu.2026.106837) |
-| low | low | yes | [Alterations in gut microbiota linked to provenance, sex, and chronic wasting disease in white-t](https://www.biorxiv.org/content/10.1101/2021.01.11.426270) |
-| low | low | yes | [Effect of RpoS on the survival, induction, resuscitation, morphology, and gene expression of vi](https://doi.org/10.1016/j.ijfoodmicro.2023.110463) |
-| low | low | yes | [Topoisomerase 2b induces DNA breaks to regulate human papillomavirus replication](https://www.biorxiv.org/content/10.1101/2021.01.07.425831) |
-| low | low | yes | [Cellular and environmental dynamics influence species-specific extents of organelle gene retent](https://www.biorxiv.org/content/10.1101/2022.10.17.512581) |
-| low | low | yes | [Less neutralization evasion of SARS-CoV-2 BA.2.86 than XBB sublineages and CH.1.1](https://www.biorxiv.org/content/10.1101/2023.09.10.557047) |
-| low | low | yes | [Streptavidin Promotes DNA Binding and Activation of cGAS to Enhance Innate Immunity.](https://doi.org/10.1016/j.isci.2020.101463) |
-| low | low | yes | [Reductions in anti-inflammatory gut bacteria are associated with depression in a sample of youn](https://doi.org/10.1016/j.bbi.2020.03.026) |
-| low | low | yes | [Hungatella hathewayi: A Tumor-Derived Bacterium Enriched in Colorectal Cancer Tissues and a Pot](https://doi.org/10.3390/microorganisms14030707) |
-| low | low | yes | [MicroRNA Tough Decoy Knockdowns miR-195 and Represses Hypertrophy in Chondrocytes.](https://doi.org/10.1007/s12010-020-03229-6) |
-| low | low | yes | [(Mis) Communicating The Gut Microbiome: A Cross-Sectional Assessment of Social Media Video Cont](https://www.medrxiv.org/content/10.1101/2022.01.16.22269387) |
-| low | low | yes | [Microscopic and spectroscopic bioassociation study of uranium(VI) with an archaeal Halobacteriu](https://doi.org/10.1371/journal.pone.0262275) |
-| low | low | yes | [Activating Transcription Factor 6 Mediates Inflammatory Signals in Intestinal Epithelial Cells ](https://doi.org/10.1053/j.gastro.2020.06.088) |
-| low | low | yes | [Molecular evolution of the mammalian kinetochore complex](https://www.biorxiv.org/content/10.1101/2024.06.27.600994) |
-| low | low | yes | [The Maternal Microbiome and Gestational Diabetes Mellitus: Cause and Effect.](https://doi.org/10.3390/microorganisms11092217) |
-| low | low | NO | [Author Correction: Streptomyces produce a diphtheria toxin-like exotoxin that targets insects](https://doi.org/10.1038/s41564-026-02379-3) |
-| high | high | yes | [Predicting phage-bacteria interactions at the strain level from genomes](https://www.biorxiv.org/content/10.1101/2023.11.22.567924) |
-| low | low | yes | [Worldwide productivity and research trend of publications concerning intestinal polyps: A bibli](https://doi.org/10.1097/md.0000000000036507) |
-| low | low | yes | [Cis-Regulatory Differences Explaining Evolved Levels of Endometrial Invasibility in Eutherian M](https://www.biorxiv.org/content/10.1101/2020.09.04.283366) |
-| low | low | yes | [Scaling unlocks broader generation and deeper functional understanding of proteins](https://www.biorxiv.org/content/10.1101/2025.04.15.649055) |
-| low | low | yes | [Pseudomonas putida JM37 as a novel bacterial chassis for ethylene glycol upcycling](https://www.biorxiv.org/content/10.1101/2025.10.07.680640) |
-| low | low | yes | [Preparation of the ubiquitination-triggered active form of SETDB1 in Escherichia coli for bioch](https://doi.org/10.1093/jb/mvab087) |
-| low | low | yes | [A conserved CusR-dependent regulatory pathway couples copper homeostasis with oxidative stress ](https://doi.org/10.1128/aem.01702-26) |
-| low | low | yes | [Gut Microbiota Mediate the Metabolism of Colonic Prostaglandins.](https://doi.org/10.21203/rs.3.rs-8856024/v1) |
-| low | low | yes | [Multi-Omics Analysis Reveals the Protection of Gasdermin D in Concanavalin A-Induced Autoimmune](https://doi.org/10.1128/spectrum.01717-22) |
-| low | low | yes | [FLONE: fully Lorentz network embedding for inferring novel drug targets](https://www.biorxiv.org/content/10.1101/2023.03.20.533432) |
-| low | low | yes | [MIC profiling of ceftazidime/avibactam against two carbapenemase-producing Klebsiella pneumonia](https://doi.org/10.1016/j.jgar.2020.10.014) |
-| low | low | yes | [Targeting Multidrug-Recalcitrant Pseudomonas aeruginosa Biofilms: Combined-Enzyme Treatment Enh](https://doi.org/10.1128/aac.01358-22) |
-| low | low | yes | [Altered microbiota caused by disordered gut motility leads to an overactivation of intestinal i](https://doi.org/10.1007/s00795-023-00352-1) |
+| low | low | yes | [Environmental fluctuations and their effects on microbial communities, populations and individu](https://doi.org/10.1093/femsre/fuaa068) |
+| low | low | yes | [Effect of Climate on Bacterial and Archaeal Diversity of Moroccan Marine Microbiota.](https://doi.org/10.3390/microorganisms10081622) |
+| low | low | yes | [Comprehensive multi-omics investigation of sub-chronic toxicity induced by Cadmium and Triazoph](https://doi.org/10.1016/j.jhazmat.2024.135104) |
+| low | low | yes | [Multiomics-guided discovery of protective microbiome signatures in lupus-prone mice treated wit](https://doi.org/10.1038/s41467-026-71718-z) |
+| low | low | yes | [Dietary supplementation with Enterococcus faecium Ef026 elicits a systemic improvement in Hy-Li](https://doi.org/10.1016/j.psj.2026.106453) |
+| low | low | yes | [Molecular signatures of sexual communication in the phlebotomine sand flies](https://www.biorxiv.org/content/10.1101/2020.08.11.247155) |
+| low | low | yes | [Perils and Promises of Pathogenic Protozoan Extracellular Vesicles.](https://doi.org/10.3389/fcimb.2020.00371) |
+| low | low | yes | [Synthetic toehold biosensors for detecting Listeria monocytogenes in raw milk](https://doi.org/10.3389/fmicb.2026.1891217) |
+| low | low | yes | [diagFDR: Verifiable False Discovery Rate Reporting in Proteomics via Scope, Calibration, and St](https://www.biorxiv.org/content/10.64898/2026.04.16.718468) |
+| low | low | yes | [Chromatin accessibility is a two-tier process regulated by transcription factor pioneering and ](https://www.biorxiv.org/content/10.1101/2022.12.20.520743) |
+| low | low | yes | [Scymicrosin7–26, a Scylla paramamosain-derived novel antimicrobial peptide, exhibits efficacy a](https://doi.org/10.3389/fmicb.2025.1732053) |
+| low | low | yes | [Plant litter decomposition in global drylands is better predicted by precipitation seasonality ](https://www.biorxiv.org/content/10.1101/2025.05.28.655532) |
+| low | low | yes | [The gut-tumor metabolic axis: A comprehensive exploration of bidirectional crosstalk in cancer ](https://doi.org/10.1016/j.critrevonc.2026.105280) |
+| low | low | yes | [Regulation of quorum sensing activities by the stringent response gene rsh in sphingomonads is ](https://doi.org/10.3389/fmicb.2024.1368499) |
+| low | low | yes | [Cyclin-dependent kinase subunit2 (CKS2) promotes malignant phenotypes and epithelial-mesenchyma](https://doi.org/10.1002/cam4.5381) |
+| low | low | yes | [Gut Microbiota Modulation as a Therapeutic Strategy for Insomnia: A Systematic Review of Nutrit](https://doi.org/10.3390/biom16070933) |
+| low | low | yes | [Advances in genomic characterization of Urochloa humidicola: exploring polyploid inheritance an](https://www.biorxiv.org/content/10.1101/2023.08.31.555743) |
+| low | high | yes | [Emergence of blaNDM-5 and international dissemination of an ST26 Salmonella Thompson resistance](https://doi.org/10.1186/s12866-026-04841-y) |
+| low | low | yes | [A critical review of novel antibiotic resistance prevention approaches with a focus on postbiot](https://doi.org/10.1080/10408398.2023.2214818) |
+| low | low | yes | [CDK8 fine-tunes IL-6 transcriptional activities by limiting STAT3 resident time at the gene loc](https://www.biorxiv.org/content/10.1101/2020.03.19.998351) |
+| low | low | yes | [CRISPR/Pepper‐tDeg: A Live Imaging System Enables Non‐Repetitive Genomic Locus Analysis with On](https://doi.org/10.1002/advs.202402534) |
+| low | low | yes | [Tumorigenesis in Inflammatory Bowel Disease: Microbiota-Environment Interconnections.](https://doi.org/10.3390/cancers15123200) |
+| low | low | yes | [Activity budget and gut microbiome structure across reproductive states in wild, female capuchi](https://www.biorxiv.org/content/10.1101/2021.08.09.455561) |
+| low | low | yes | [The potential of probiotic derivatives of Bacillus coagulans Hammer on induction of apoptosis i](https://doi.org/10.1186/s12906-025-05075-7) |
+| low | low | yes | [Stony Coral Tissue Loss Disease biomarker bacteria identified in corals and overlying waters us](https://www.biorxiv.org/content/10.1101/2021.02.17.431614) |
+| low | low | yes | [Cover crop species influences soil fungal species richness and community structure](https://doi.org/10.1371/journal.pone.0308668) |
+| low | high | yes | [Concomitant carriage of KPC-producing and non-KPC-producing Klebsiella pneumoniae ST512 within ](https://doi.org/10.1093/jac/dkaa137) |
+| low | low | yes | [Host-microbial interactions between PTGR2 and Bifidobacterium in the early life gut of atopic d](https://doi.org/10.1111/pai.13724) |
+| low | low | yes | [Microbial CO2 bioconversion: integrating carbon fixation pathways and sustainable biomanufactur](https://doi.org/10.3389/fmicb.2026.1961758) |
+| low | low | yes | [Sarcopenia-related gut microbial changes are associated with the risk of complications in peopl](https://doi.org/10.1016/j.jhepr.2022.100619) |
+| low | low | yes | [TolCV1 Has Multifaceted Roles During Vibrio vulnificus Infection](https://doi.org/10.3389/fcimb.2021.673222) |
+| low | low | yes | [Metagenomic profiling of bacterial endosymbionts in wild mutant and permethrin-susceptible head](https://www.biorxiv.org/content/10.64898/2026.07.14.738380) |
+| low | low | yes | [Specificity and overlap in the genetic architectures of functional and structural connectivity ](https://www.biorxiv.org/content/10.1101/2022.05.31.494125) |
+| low | low | yes | [T7 phage display reveals NOLC1 as a GM3 binding partner in human breast cancer MCF-7 cells.](https://doi.org/10.1016/j.abb.2023.109810) |
+| low | low | yes | [Comparative transcriptome analysis reveals key pathways and regulatory networks in early resist](https://doi.org/10.3389/fmicb.2023.1241076) |
+| low | low | yes | [Mapping the combinatorial coding between olfactory receptors and perception with deep learning](https://www.biorxiv.org/content/10.1101/2024.09.16.613334) |
+| low | low | yes | [Vaginal microbiota evaluation and prevalence of key pathogens in ecuadorian women: an epidemiol](https://doi.org/10.1038/s41598-020-74655-z) |
+| low | low | yes | [Rapid generation of mouse model for emerging infectious disease with the case of severe COVID-1](https://doi.org/10.1371/journal.ppat.1009758) |
+| low | low | yes | [Prophage terminase with tRNase activity sensitizes Salmonella enterica to oxidative stress](https://doi.org/10.1126/science.adl3222) |
+| low | low | yes | [COLOCdb: a comprehensive resource for multi-model colocalization of complex traits](https://doi.org/10.1093/nar/gkad939) |
+| low | low | yes | [The Influence of Symbiont Identity on the Proteomic and Metabolomic Responses of the Model Cnid](https://doi.org/10.1111/1462-2920.70073) |
+| low | low | yes | [Gut microbiota development in the growing dog: A dynamic process influenced by maternal, enviro](https://doi.org/10.3389/fvets.2022.964649) |
+| low | low | yes | [Multifaceted modes of action of the anticancer probiotic Enterococcus hirae.](https://doi.org/10.1038/s41418-021-00753-8) |
+| low | low | yes | [Engineering transcriptional regulation for cell-based therapies.](https://doi.org/10.1016/j.slast.2024.100121) |
+| low | low | yes | [Differences and correlation analysis of feeding habits and intestinal microbiome in Schizopygop](https://doi.org/10.3389/fmicb.2025.1513401) |
+| low | low | yes | [Removal of antibiotic resistance genes and mobile genetic elements in a three-stage pig manure ](https://doi.org/10.1016/j.jenvman.2022.116185) |
+| low | low | yes | [Application of unconventional microorganisms for the production of non-alcoholic beer](https://doi.org/10.3389/fmicb.2026.1830878) |
+| low | low | yes | [Diet patterns and cognitive performance in a UK Female Twin Registry (TwinsUK).](https://doi.org/10.1186/s13195-024-01387-x) |
+| low | low | yes | [Evolutionary mining and functional characterization of TnpB nucleases identify efficient miniat](https://doi.org/10.1038/s41587-023-01857-x) |
+| low | low | yes | [Multi-omics insights into triticale silage as a sustainable alternative to corn silage in heife](https://doi.org/10.3389/fmicb.2026.1761287) |
+| low | low | yes | [High prevalence of Mucosa-Associated extended-spectrum β-Lactamase-producing Escherichia coli a](https://doi.org/10.1186/s12941-023-00630-x) |
+| low | high | yes | [Functional Analysis of the Endopeptidase and Holin From Planktothrix agardhii Cyanophage PaV-LD](https://doi.org/10.3389/fmicb.2022.849492) |
+| low | low | yes | [Repurposing diphenylbutylpiperidine-class antipsychotic drugs for host-directed therapy of Myco](https://www.biorxiv.org/content/10.1101/2021.06.05.447191) |
+| low | low | yes | [High dimensionality of the stability of a marine benthic ecosystem](https://www.biorxiv.org/content/10.1101/2020.10.21.349035) |
+| low | low | yes | [Unraveling gene content variation across eukaryotic giant viruses based on network analyses and](https://doi.org/10.1093/ve/veab081) |
+| low | low | yes | [Biosynthesis of cannabinoid precursor olivetolic acid by overcoming rate-limiting steps in gene](https://www.biorxiv.org/content/10.1101/2021.06.10.447928) |
+| low | low | yes | [Active assimilators of soluble microbial products produced by wastewater anammox bacteria and t](https://doi.org/10.1016/j.envint.2022.107265) |
+| low | low | yes | [Lacto-N-triose II alleviates metabolic dysfunction-associated Steatotic liver disease via micro](https://doi.org/10.1016/j.foodres.2026.118448) |
+| low | low | yes | [The Enterococcus faecalis FabT Transcription Factor Regulates Fatty Acid Biosynthesis in Respon](https://doi.org/10.3389/fmicb.2022.877582) |
+| low | low | yes | [Food matrix and the microbiome: considerations for preclinical chronic disease studies.](https://doi.org/10.1016/j.nutres.2020.02.012) |
+| low | low | yes | [Mosquito Gut Microbiota: A Review.](https://doi.org/10.3390/pathogens13080691) |
+| low | low | yes | [Source-tracking Klebsiella outbreaks in premature infants using a novel amplicon fingerprinting](https://doi.org/10.1186/s13756-025-01609-3) |
+| low | low | yes | [Assessment of the Antibacterial Mechanism of Pterostilbene against Bacillus cereus through Apop](https://doi.org/10.1021/acs.jafc.1c04898) |
+| low | low | yes | [COVID-19 in Iran: clinical presentations and outcomes in three different surges of COVID-19 inf](https://doi.org/10.1186/s12985-022-01846-7) |
+| low | low | yes | [Modeling cell size regulation under complex and dynamic environments](https://www.biorxiv.org/content/10.1101/2022.09.09.507356) |
+| low | low | yes | [Diffusion and capture permits dynamic coupling between treadmilling FtsZ filaments and cell div](https://doi.org/10.1038/s41564-019-0657-5) |
+| low | low | yes | [The interface between COVID-19 and bacterial healthcare-associated infections.](https://doi.org/10.1016/j.cmi.2021.06.001) |
+| low | low | yes | [One-step knock-in of two antimicrobial peptide transgenes at multiple loci of catfish by CRISPR](https://doi.org/10.1016/j.ijbiomac.2024.129384) |
+| low | low | yes | [Ketogenic diet and cancer: multidimensional exploration and research.](https://doi.org/10.1007/s11427-023-2637-2) |
+| low | low | yes | [Multi-view integration of microbiome data for predicting host disease and identifying disease-a](https://www.biorxiv.org/content/10.1101/2023.07.03.547607) |
+| low | low | yes | [P53 supresses transcription of the p300-E2F1-dependent gene subset by maintaining KDM5B associa](https://www.biorxiv.org/content/10.1101/2025.08.25.672089) |
+| low | low | yes | [Mammarenavirus Z protein myristoylation and oligomerization are not required for its dose-depen](https://www.biorxiv.org/content/10.1101/2025.04.17.649453) |
+| low | low | yes | [MARCH5-dependent NLRP3 ubiquitination is an essential step for NEK7 docking on the mitochondria](https://www.biorxiv.org/content/10.1101/2023.01.12.523764) |
+| low | low | yes | [DNA Preparation In Vitis vinifera L. For Third Generation Sequencing](https://www.biorxiv.org/content/10.1101/2021.03.11.435003) |
+| low | low | yes | [Spatio-temporal shifts driven by climate change threaten persistence and resilience of honey be](https://www.biorxiv.org/content/10.64898/2026.03.25.713998) |
+| low | low | yes | [Language model generates cis-regulatory elements across prokaryotes](https://www.biorxiv.org/content/10.1101/2024.11.07.622410) |
+| low | low | yes | [Immune cell de novo steroidogenesis regulates inflammation resolution and recovery in acute lun](https://www.biorxiv.org/content/10.1101/2025.08.29.673039) |
+| low | low | yes | [Vibrio cholerae serotype impacts pathogenicity](https://www.biorxiv.org/content/10.64898/2025.12.23.696279) |
+| low | low | yes | [Enemy mitigation in farmlands: Agricultural intensification negatively impacts avian nesting an](https://www.biorxiv.org/content/10.64898/2026.02.02.703377) |
+| low | low | yes | [What colour are Actinomycetes? We have a tool for that! PhylaChrome - A systematic and determin](https://www.biorxiv.org/content/10.64898/2026.07.29.741550) |
+| low | low | yes | [Iron Supplementation Influence on the Gut Microbiota and Probiotic Intake Effect in Iron Defici](https://doi.org/10.3390/nu12071993) |
+| low | low | yes | [Dual-mode harvest solar energy for photothermal Cu2-xSe biomineralization and seawater desalina](https://doi.org/10.1038/s41467-024-48660-z) |
+| low | low | yes | [Dietary patterns, food matrices and bone health: a Pattern-Matrix-Host-Bone framework.](https://doi.org/10.1039/d6fo04659b) |
+| low | low | yes | [Sleep deprivation exacerbates hepatic steatosis by promoting hepatic inflammation and oxidative](https://doi.org/10.1016/j.bbrc.2026.153588) |
+| low | low | yes | [Comparative anatomy of siphophage tails before and after interaction with their receptor.](https://doi.org/10.1016/j.sbi.2025.103045) |
+| low | low | yes | [Influence of Brown or Germinated Brown Rice Supplementation on Fecal Short-Chain Fatty Acids an](https://doi.org/10.3390/microorganisms11112629) |
+| low | low | yes | [Metabolomic and microbiome analysis of the protective effects of Puerarin against Salmonella En](https://doi.org/10.1186/s12917-023-03806-x) |
+| low | low | yes | [Protective Effects of Lacticaseibacillus rhamnosus IDCC3201 on Motor Functions and Anxiety Leve](https://doi.org/10.5851/kosfa.2023.e54) |
+| low | low | yes | [Histological and electroencephalographic demonstration of probiotic effect for reduce of oxidat](https://doi.org/10.14744/tjtes.2023.80743) |
+| low | low | yes | [COVID-19 and Gut Microbiota: A Potential Connection.](https://doi.org/10.1007/s12291-020-00948-9) |
+| low | low | yes | [Prenatal ozone exposure and variations of the gut microbiome: Evidence from a Chinese mother-in](https://doi.org/10.1016/j.ecoenv.2024.116861) |
+| low | low | yes | [Mechanisms of Innate Immune Modulation by High-Fat Diet: Implications for Obesity and Asthma.](https://doi.org/10.1007/s11882-025-01232-7) |
+| low | low | yes | [Gut Microbiota and Bacterial Translocation in the Pathogenesis of Liver Fibrosis.](https://doi.org/10.3390/ijms242216502) |
+| low | low | yes | [Refining the Galleria mellonella Model by Using Stress Marker Genes to Assess Clostridioides di](https://doi.org/10.3390/microorganisms8091306) |
+| low | low | yes | [In situ analysis of variations of arsenicals, microbiome and transcriptome profiles along murin](https://doi.org/10.1016/j.jhazmat.2021.127899) |
+| low | low | yes | [Sex Differences in Intestinal Microbial Composition and Function of Hainan Special Wild Boar.](https://doi.org/10.3390/ani10091553) |
+| low | low | yes | [Substantial overlap between symptomatic and asymptomatic genitourinary microbiota states](https://doi.org/10.1186/s40168-021-01204-9) |
+| low | low | yes | [The Role of the Co-Chaperone DNAJB11 in Polycystic Kidney Disease: Molecular Mechanisms and Cel](https://www.biorxiv.org/content/10.1101/2024.03.04.582938) |
+| low | low | yes | [Pharmacokinetic Behaviour of Enrofloxacin after Single Intramuscular Dosage in American Black V](https://doi.org/10.3390/antibiotics10080957) |
+| low | high | yes | [Taxonomic, functional and expression analysis of viral communities associated with marine spong](https://doi.org/10.7717/peerj.10715) |
