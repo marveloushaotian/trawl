@@ -105,8 +105,10 @@ rules.
 The clone at `~/GitHub/trawl` was placed there by the handover, not by him. Do
 these yourself at the start of the first session; none of them is his to do.
 
-- `rm -f .git/stale-config-lock` if it is there: the handover clone ran where it
-  could not delete its own lock file, and left that one behind. Nothing reads it.
+- `rm -f .git/stale-*` and then `git pull`. The handover put this clone here
+  from an environment that could not delete files in the folder, so git's own
+  lock files were renamed aside rather than removed, and the clone stopped one
+  commit short. Nothing reads the renamed files; git itself is in working order.
 - `gh auth status` needs the `workflow` scope before `gh workflow run` works. If
   it is missing, either run the workflows from the repository's Actions tab,
   which needs no scope, or run `gh auth refresh -s workflow` — that one opens a
