@@ -41,10 +41,3 @@ with different DOIs and titles too different for `norm_title` to match. Correct
 for an archive keyed by publication date, wrong if a work should appear once.
 Needs a decision, then a cross-month fuzzy-title merge at render time that marks
 the journal version as the preprint's successor.
-
-## The Zotero mark is a frozen snapshot
-
-`data/zotero_dois.sha1` was generated from `zotero.sqlite` on 2026-11-22 and has
-no refresh path. Anything he has saved since does not get the mark, and the
-recall figures above drift. Regenerating needs his laptop, since the library is
-local.

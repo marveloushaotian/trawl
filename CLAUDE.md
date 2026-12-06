@@ -23,6 +23,9 @@ rules.
     src/render.py            README table rows and the Zotero mark
     src/evaluate.py          re-score a fixed case set against any profile version
     src/months.py            expand "2025-11..2026-08" into a month list
+    src/zotero.py            read his Zotero library: refresh the marks, or measure
+                             what trawl missed (runs on his Mac, not on the runner)
+    src/make_cases.py        rebuild eval/cases.tsv, the three evaluation arms
     data/archive/months/     ONE FILE PER MONTH — the only thing a run writes
     data/archive/screened/   full audit, one TSV per month: every paper ever graded
     data/items.json          rolling 60-day working set for the README and dedupe
@@ -96,6 +99,22 @@ rules.
 - Judge a paper by its finding, not its sample. The profile says so; the mainlines
   name infant gut because that is the cohort he has, not because other samples are
   out of scope.
+
+## Running it locally
+
+- Everything but the Anthropic calls works offline of the runner. `export
+  ANTHROPIC_API_KEY=...` (the value is in Notion under Keys & Tokens) and
+  `python src/run.py --window-days 3` does a real run; `--render-only` rebuilds
+  `README.md` from `data/` and spends nothing.
+- A local run commits nothing. Check `git status` and push deliberately, or
+  `git checkout -- .` to throw the run away.
+- `python src/zotero.py --refresh` rewrites `data/zotero_dois.sha1` from
+  `~/Zotero/zotero.sqlite`; `--overlap` prints how much of the library trawl
+  selected, graded low, or never fetched, per work and not per DOI. It opens the
+  database `immutable=1`, so Zotero can stay open.
+- `python src/make_cases.py` rebuilds the evaluation arms. Regenerating changes
+  what a score means: do it in its own commit, never with a profile change, and
+  re-run `evaluate.yml` afterwards so the reports match the new cases.
 
 ## Costs and limits
 
