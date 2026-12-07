@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-07"
+   "2026-12-08"
   ]
  ],
  "items": [
@@ -113,6 +113,19 @@
    "run_date": "2026-12-06"
   },
   {
+   "source": "Water Res",
+   "pmid": "43144617",
+   "doi": "10.1016/j.watres.2026.127498",
+   "title": "Host physiological permissiveness governs cyanobacteria-enhanced plasmid-mediated transfer of antibiotic resistance gene.",
+   "authors": "Xu J, Song C, Lin S, Zhang S",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1016/j.watres.2026.127498",
+   "grade": "high",
+   "takeaway": "蓝藻 Microcystis 增强 RP4 质粒接合转移，E. coli 最高 8.7 倍，P. putida ≤1.3 倍，差异由宿主生理 permissiveness 决定。",
+   "reason": "属群落中接合转移动力学与宿主约束，结论可推广；可借鉴宿主生理状态影响质粒转移的思路，但为湿实验。",
+   "run_date": "2026-12-08"
+  },
+  {
    "source": "Biotechnol Adv",
    "pmid": "43139080",
    "doi": "10.1016/j.biotechadv.2026.109127",
@@ -136,6 +149,18 @@
    "takeaway": "Wadjet 的 DNA residence time 决定其可限制的质粒大小上限；超活性变体可切除 >150 kb 质粒。",
    "reason": "防御系统与质粒大小、维持（TA 系统）相互作用，涉及质粒逃逸限制；属质粒–宿主防御互作，可借鉴解释大质粒分布。",
    "run_date": "2026-12-06"
+  },
+  {
+   "source": "Commun Biol",
+   "doi": "10.1038/s42003-026-11399-y",
+   "title": "Phylogeographic diversity and impact on genome architecture of two integrating conjugative elements in Helicobacter pylori",
+   "authors": "Gutiérrez-Escobar A, Thorell K, Srinivasan M, Muñoz-Ramirez Z, Wang D, Luo W",
+   "date": "2026-12-07",
+   "url": "https://doi.org/10.1038/s42003-026-11399-y",
+   "grade": "high",
+   "takeaway": "1011 株 H. pylori 基因组中两类 ICE 普遍存在，货物基因随群体而异，易截短，ICE 间重组可致基因组重排。",
+   "reason": "属于一般 MGE/ICE 的进化与模块化研究（群体层面的货物、截短、重组），其分析思路可迁移，但对象是单一病原菌。",
+   "run_date": "2026-12-08"
   }
  ]
 }

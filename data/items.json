@@ -456,5 +456,43 @@
   "takeaway": "防御质粒的 RM 系统会阻碍 entry exclusion 建立，引发 lethal zygosis，成本高且可变，解释防御系统的稀疏分布。",
   "reason": "质粒–防御系统互作与接合代价的实验加模型研究，可迁移到质粒维持与宿主约束；非宏基因组，故判 High。",
   "run_date": "2026-12-06"
+ },
+ {
+  "source": "Commun Biol",
+  "doi": "10.1038/s42003-026-11399-y",
+  "title": "Phylogeographic diversity and impact on genome architecture of two integrating conjugative elements in Helicobacter pylori",
+  "authors": "Gutiérrez-Escobar A, Thorell K, Srinivasan M, Muñoz-Ramirez Z, Wang D, Luo W",
+  "date": "2026-12-07",
+  "url": "https://doi.org/10.1038/s42003-026-11399-y",
+  "grade": "high",
+  "takeaway": "1011 株 H. pylori 基因组中两类 ICE 普遍存在，货物基因随群体而异，易截短，ICE 间重组可致基因组重排。",
+  "reason": "属于一般 MGE/ICE 的进化与模块化研究（群体层面的货物、截短、重组），其分析思路可迁移，但对象是单一病原菌。",
+  "run_date": "2026-12-08"
+ },
+ {
+  "source": "Water Res",
+  "pmid": "43144617",
+  "doi": "10.1016/j.watres.2026.127498",
+  "title": "Host physiological permissiveness governs cyanobacteria-enhanced plasmid-mediated transfer of antibiotic resistance gene.",
+  "authors": "Xu J, Song C, Lin S, Zhang S",
+  "date": "2026-12-04",
+  "url": "https://doi.org/10.1016/j.watres.2026.127498",
+  "grade": "high",
+  "takeaway": "蓝藻 Microcystis 增强 RP4 质粒接合转移，E. coli 最高 8.7 倍，P. putida ≤1.3 倍，差异由宿主生理 permissiveness 决定。",
+  "reason": "属群落中接合转移动力学与宿主约束，结论可推广；可借鉴宿主生理状态影响质粒转移的思路，但为湿实验。",
+  "run_date": "2026-12-08"
+ },
+ {
+  "source": "Mol Biol Evol",
+  "pmid": "43144978",
+  "doi": "10.1093/molbev/msag245",
+  "title": "Synteny and linkage decay in actinobacteriophage pangenomes.",
+  "authors": "Fendley JM, Molari M, Neher RA, Shraiman BI",
+  "date": "2026-11-03",
+  "url": "https://doi.org/10.1093/molbev/msag245",
+  "grade": "high",
+  "takeaway": "3,425 个 actinobacteriophage 基因组中 synteny 高度保守，附属基因集中于少数位点，同源重组受基因顺序限制。",
+  "reason": "噬菌体 pangenome 的模块化与重组进化，其 LD 衰减分析可借鉴到质粒骨架/货物模块研究。",
+  "run_date": "2026-12-08"
  }
 ]

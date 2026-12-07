@@ -57,6 +57,19 @@
    "run_date": "2026-11-26"
   },
   {
+   "source": "Mol Biol Evol",
+   "pmid": "43144978",
+   "doi": "10.1093/molbev/msag245",
+   "title": "Synteny and linkage decay in actinobacteriophage pangenomes.",
+   "authors": "Fendley JM, Molari M, Neher RA, Shraiman BI",
+   "date": "2026-11-03",
+   "url": "https://doi.org/10.1093/molbev/msag245",
+   "grade": "high",
+   "takeaway": "3,425 个 actinobacteriophage 基因组中 synteny 高度保守，附属基因集中于少数位点，同源重组受基因顺序限制。",
+   "reason": "噬菌体 pangenome 的模块化与重组进化，其 LD 衰减分析可借鉴到质粒骨架/货物模块研究。",
+   "run_date": "2026-12-08"
+  },
+  {
    "source": "Genome Biol",
    "doi": "10.1186/s13059-026-04325-2",
    "title": "UniqSketch: sensitive and resource-efficient strain-level detection in metagenomes",

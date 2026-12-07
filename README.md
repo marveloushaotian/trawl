@@ -1,6 +1,16 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-07 00:16. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-08 00:35. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-08 (Tue)
+
+Screened 123 · selected 3
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Phylogeographic diversity and impact on genome architecture of two integrating conjugative elements in Helicobacter pylori](https://doi.org/10.1038/s42003-026-11399-y) — Gutiérrez-Escobar A et al. | Commun Biol | 2026-12-07 | 1011 株 H. pylori 基因组中两类 ICE 普遍存在，货物基因随群体而异，易截短，ICE 间重组可致基因组重排。 | 属于一般 MGE/ICE 的进化与模块化研究（群体层面的货物、截短、重组），其分析思路可迁移，但对象是单一病原菌。 |
+| High | [Synteny and linkage decay in actinobacteriophage pangenomes.](https://doi.org/10.1093/molbev/msag245) — Fendley JM et al. | Mol Biol Evol | 2026-11-03 | 3,425 个 actinobacteriophage 基因组中 synteny 高度保守，附属基因集中于少数位点，同源重组受基因顺序限制。 | 噬菌体 pangenome 的模块化与重组进化，其 LD 衰减分析可借鉴到质粒骨架/货物模块研究。 |
+| High | [Host physiological permissiveness governs cyanobacteria-enhanced plasmid-mediated transfer of antibiotic resistance gene.](https://doi.org/10.1016/j.watres.2026.127498) — Xu J et al. | Water Res | 2026-12-04 | 蓝藻 Microcystis 增强 RP4 质粒接合转移，E. coli 最高 8.7 倍，P. putida ≤1.3 倍，差异由宿主生理 permissiveness 决定。 | 属群落中接合转移动力学与宿主约束，结论可推广；可借鉴宿主生理状态影响质粒转移的思路，但为湿实验。 |
 
 ## 2026-12-07 (Mon)
 
@@ -112,9 +122,3 @@ Screened 519 · selected 3
 | High | [Active temperate phages linked to core bacterial taxa dominate the wheat phyllosphere virome.](https://doi.org/10.1093/ismeco/ycag312) — Forero-Junco L et al. | ISME Commun | 2026-10-29 | 小麦叶际 virome 以活跃温和噬菌体为主，其流行度和丰度高于烈性噬菌体，并与核心细菌类群相关。 | 属其他环境噬菌体生态；温和噬菌体持续存在、prophage 诱导与宿主耦合的思路可借鉴到肠道 virome。 |
 | High | [Phage integrons are vaults of privatized counterdefense genes](https://www.biorxiv.org/content/10.64898/2026.11.24.768926) — Ono, R. et al. | bioRxiv | 2026-11-25 | 噬菌体携带反向排列的 integron cassette，富含 counterdefense 基因，与细菌/质粒 integron 的交换受方向性限制 | 涉及 phage 与 integron 这类 MGE 的边界与跨 MGE 基因盒流动，属 MGE 模块化进化；可借鉴到质粒货物模块分析。 |
 | High | [HGCF/LGCF classification from (Mavrich and Hatfull, 2017) is explained by heterogeneity in pairwise ANI rather than by intrinsic evolutionary modes](https://www.biorxiv.org/content/10.64898/2026.11.23.768377) — Boulay, A. et al. | bioRxiv | 2026-11-24 | HGCF/LGCF 噬菌体分类源于成对 ANI 与比对覆盖度的异质性，Mash 偏向短高相似区，并非内在进化模式。 | 涉及噬菌体马赛克基因组与 Mash 相似度偏差，可借鉴到质粒聚类（PTU/MobMess）与嵌套参考集的相似度度量。 |
-
-## 2026-11-24 (Tue)
-
-Screened 159 · selected 0
-
-No matching papers.
