@@ -1,6 +1,17 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-08 00:35. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-09 03:12. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-09 (Wed)
+
+Screened 303 · selected 4
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Cophylogenetic inference of virus-host interactions using CoEvoLink](https://doi.org/10.1101/gr.282195.126) — Chowdhury M et al. | Genome Res | 2026-12-08 | CoEvoLink 用病毒–宿主 cophylogeny 的 parsimony 框架整合序列特征，在宏基因组 benchmark 上提升 phage-host 预测。 | 非质粒专属但方法可迁移：可借鉴其 cophylogeny 思路做质粒–宿主预测，属宿主范围预测的新方法。 |
+| High | [Conjugation promotes allele segregation in multicopy plasmids](https://doi.org/10.1038/s41467-026-79454-0) — Hartmann L et al. | Nat Commun | 2026-12-08 | Conjugation 通过产生 homoplasmic 受体加速多拷贝质粒 allele segregation，效应随 copy number 与转移频率增大。 | 质粒拷贝数与维持/进化的理论加实验，属 High；可借鉴 heteroplasmy 概念理解宏基因组中质粒变异。 |
+| High | [Multi-Omics Processing Pipeline (MOPP): coverage-guided denoising of microbial metagenomic, metatranscriptomic, and metatranslatomic profiles](https://doi.org/10.1128/msystems.00584-26) — Weng Y et al. | mSystems | 2026-12-08 | MOPP 用匹配宏基因组的 coverage breadth 构建样本特异参考库，减少短 read 的假阳性比对（F1 从 0.02 升至 0.61）。 | 非质粒方法，但 breadth 过滤冗余参考、抑制 read 误归属的思路可迁移到质粒检出与丰度估计。 |
+| High | [Modular organization of anti-defense islands across phages and plasmids](https://doi.org/10.1128/msystems.01435-26) — Yao J et al. | mSystems | 2026-12-08 | 在 87 万 phage 与 70 万 plasmid 基因组中，anti-defense 基因呈多尺度模块化岛结构，两类 MGE 用不同家族。 | 属 MGE 载体上的防御/反防御与模块化进化，可借鉴其基因邻域比较和 guilt-by-embedding 分析质粒货物模块。 |
 
 ## 2026-12-08 (Tue)
 
@@ -112,13 +123,3 @@ Screened 462 · selected 4
 | High | [VirMake: a flexible and user-friendly pipeline for viral taxonomic and functional characterization from shotgun metagenomic sequencing data](https://doi.org/10.1186/s40168-026-02582-8) — Birkeland E et al. | Microbiome | 2026-11-26 | VirMake 是模块化 Snakemake 式流程，可从短读长宏基因组端到端识别噬菌体并做分类与功能注释，含整合状态判断。 | 可迁移到肠道 phage/prophage 的宏基因组识别；摘要未显示质粒内容或新算法，可作 virome 流程参考。 |
 | High | [Sampling Design and Temporal Variation Constrain Inference of Human Gut Microbiome Recovery.](https://doi.org/10.3390/microorganisms14112516) — Zhang M et al. | Microorganisms | 2026-11-02 | 肠道菌群恢复推断取决于采样时间、参照和距离度量；稀疏个体采样无法识别全部恢复参数，重分配随访点可提高估计精度。 | 不涉及质粒，但采样间隔对稳定性/更替估计的影响及采样设计模拟可借鉴到质粒纵向队列。 |
 | High | [Archetypal analysis provides interpretable mixture representations of microbiome community structure](https://www.biorxiv.org/content/10.64898/2026.11.18.767757) — Verma, R. et al. | bioRxiv | 2026-11-25 | Archetypal analysis 把菌群表示为极端群落谱的凸组合，可将早期生命菌群演替描述为各 archetype 贡献随年龄变化。 | 不涉及质粒；可借鉴到质粒组成的纵向轨迹，用 archetype 混合描述演替而无需硬聚类。 |
-
-## 2026-11-25 (Wed)
-
-Screened 519 · selected 3
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Active temperate phages linked to core bacterial taxa dominate the wheat phyllosphere virome.](https://doi.org/10.1093/ismeco/ycag312) — Forero-Junco L et al. | ISME Commun | 2026-10-29 | 小麦叶际 virome 以活跃温和噬菌体为主，其流行度和丰度高于烈性噬菌体，并与核心细菌类群相关。 | 属其他环境噬菌体生态；温和噬菌体持续存在、prophage 诱导与宿主耦合的思路可借鉴到肠道 virome。 |
-| High | [Phage integrons are vaults of privatized counterdefense genes](https://www.biorxiv.org/content/10.64898/2026.11.24.768926) — Ono, R. et al. | bioRxiv | 2026-11-25 | 噬菌体携带反向排列的 integron cassette，富含 counterdefense 基因，与细菌/质粒 integron 的交换受方向性限制 | 涉及 phage 与 integron 这类 MGE 的边界与跨 MGE 基因盒流动，属 MGE 模块化进化；可借鉴到质粒货物模块分析。 |
-| High | [HGCF/LGCF classification from (Mavrich and Hatfull, 2017) is explained by heterogeneity in pairwise ANI rather than by intrinsic evolutionary modes](https://www.biorxiv.org/content/10.64898/2026.11.23.768377) — Boulay, A. et al. | bioRxiv | 2026-11-24 | HGCF/LGCF 噬菌体分类源于成对 ANI 与比对覆盖度的异质性，Mash 偏向短高相似区，并非内在进化模式。 | 涉及噬菌体马赛克基因组与 Mash 相似度偏差，可借鉴到质粒聚类（PTU/MobMess）与嵌套参考集的相似度度量。 |
