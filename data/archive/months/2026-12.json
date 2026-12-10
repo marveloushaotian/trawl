@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-09"
+   "2026-12-10"
   ]
  ],
  "items": [
@@ -163,6 +163,34 @@
    "run_date": "2026-12-08"
   },
   {
+   "source": "Plasmid",
+   "pmid": "43154440",
+   "doi": "10.1016/j.plasmid.2026.102785",
+   "title": "A conserved IS26-associated deletion breakpoint in the fosA3 genetic module across diverse plasmids and Gram-negative hosts.",
+   "authors": "Tozluyurt A",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1016/j.plasmid.2026.102785",
+   "grade": "high",
+   "takeaway": "fosA3 的 IS26 模块在 18+ 种 replicon 质粒中有保守缺失断点，支持单一起源后随大片段水平移动。",
+   "reason": "分析 IS26 耐药模块跨质粒骨架的重组与流动，属模块化进化；可借鉴其模块比对思路，非纯监测。",
+   "run_date": "2026-12-10"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.04.771490",
+   "title": "An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA",
+   "authors": "Sevillia, V.; Sonani, R. R.; Mochizuki, T.; Egelman, E. H.; Krupovic, M.; Cvirkaite-Krupovic, V.",
+   "date": "2026-12-08",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771490",
+   "grade": "high",
+   "takeaway": "古菌病毒 SoV 与卫星 SoS 构成新系统，SoS 劫持 SoV 结构蛋白，互作随 SoS/SoV 比例在共生与寄生间切换。",
+   "reason": "属于共感染 MGE 间互作与边界的实验证据，可为质粒–噬菌体联合生态提供概念参考；湿实验、非肠道。",
+   "run_date": "2026-12-10"
+  },
+  {
    "source": "Nat Commun",
    "doi": "10.1038/s41467-026-79454-0",
    "title": "Conjugation promotes allele segregation in multicopy plasmids",
@@ -209,6 +237,61 @@
    "takeaway": "MOPP 用匹配宏基因组的 coverage breadth 构建样本特异参考库，减少短 read 的假阳性比对（F1 从 0.02 升至 0.61）。",
    "reason": "非质粒方法，但 breadth 过滤冗余参考、抑制 read 误归属的思路可迁移到质粒检出与丰度估计。",
    "run_date": "2026-12-09"
+  },
+  {
+   "source": "Environ Microbiol",
+   "doi": "10.1111/1462-2920.70520",
+   "title": "Oyster Gut as a Potential Ecological Hub: Threshold‐Like Increase in Plasmid Conjugation Under Low‐Dose Tetracycline and Involvement of the Rare Biosphere",
+   "authors": "Long X, Feng X, Chen L, Wang X, Li X, Mao D",
+   "date": "2026-12-08",
+   "url": "https://doi.org/10.1111/1462-2920.70520",
+   "grade": "high",
+   "takeaway": "牡蛎肠道在低剂量四环素下 RP4 接合转移频率出现阈值样上升，转接合子多来自稀有生物圈类群。",
+   "reason": "环境中接合转移动力学与宿主范围的实验证据，属一般 HGT 生态；可借鉴稀有类群作为质粒受体的思路。",
+   "run_date": "2026-12-10"
+  },
+  {
+   "source": "Arch Microbiol",
+   "pmid": "43158836",
+   "doi": "10.1007/s00203-026-05368-6",
+   "title": "Co-occurrence of optrA, poxtA, and cfr(D) in Enterococcus plasmids: structured clustering and assembly-predicted multi-copy configurations of poxtA.",
+   "authors": "Dos Santos LDR, Domingues CPF, Rebelo JS, da Silva Rosa R, Stehling EG, Nogueira T",
+   "date": "2026-12-09",
+   "url": "https://doi.org/10.1007/s00203-026-05368-6",
+   "grade": "high",
+   "takeaway": "PLSDB 中 3,157 个 Enterococcus 质粒里，optrA/poxtA/cfr(D) 与其他 ARG 非随机共现；poxtA 多拷贝处于 IS1216 侧翼。",
+   "reason": "质粒群体层面的货物基因共现及 IS 介导的模块结构，可借鉴于 ARG 货物关联分析；仅限单一属，深度有限。",
+   "run_date": "2026-12-10"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.08.772219",
+   "title": "Micro-evolution of phage-bacteria interactions in natural populations",
+   "authors": "Bernard, C.; Labbe, C.; Daszkowski, P.; Lamarche, M.; Diarra, C.; Cahier, K.; Touchon, M.; Le Roux, F.; Rocha, E. P. C.",
+   "date": "2026-12-09",
+   "version": "1",
+   "category": "evolutionary biology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772219",
+   "grade": "high",
+   "takeaway": "自然 Vibrio crassostreae 与裂解性噬菌体的 26,713 对互作显示，感染谱变异关联 MGE 整合、噬菌体重组及受体/防御系统替换。",
+   "reason": "属噬菌体–宿主微进化生态，涉及 MGE 整合与防御系统；其互作矩阵嵌套/模块分析可借鉴到质粒–宿主关联，非核心主线。",
+   "run_date": "2026-12-10"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.06.769917",
+   "title": "Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins",
+   "authors": "Fremin, B. J.; Wu, R. S.; Guerra, N. I.; Ronda, C.",
+   "date": "2026-12-09",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.769917",
+   "grade": "high",
+   "takeaway": "MiniProt Suite 仅凭氨基酸序列分类 phage 小蛋白，在 IMG/VR 4.0 中发现 34,811 个候选 AMP 和 818 个 entericidin，并应用于 1,013 份婴儿肠道 virome 样本。",
+   "reason": "主体是小蛋白功能注释，与质粒无关；婴儿肠道 virome 的应用部分可参考，可借鉴其注释 phage 未知蛋白的思路。",
+   "run_date": "2026-12-10"
   }
  ]
 }

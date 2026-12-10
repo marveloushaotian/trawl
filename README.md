@@ -1,6 +1,19 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-09 03:12. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-10 01:56. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-10 (Thu)
+
+Screened 384 · selected 6
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Co-occurrence of optrA, poxtA, and cfr(D) in Enterococcus plasmids: structured clustering and assembly-predicted multi-copy configurations of poxtA.](https://doi.org/10.1007/s00203-026-05368-6) — Dos Santos LDR et al. | Arch Microbiol | 2026-12-09 | PLSDB 中 3,157 个 Enterococcus 质粒里，optrA/poxtA/cfr(D) 与其他 ARG 非随机共现；poxtA 多拷贝处于 IS1216 侧翼。 | 质粒群体层面的货物基因共现及 IS 介导的模块结构，可借鉴于 ARG 货物关联分析；仅限单一属，深度有限。 |
+| High | [Oyster Gut as a Potential Ecological Hub: Threshold‐Like Increase in Plasmid Conjugation Under Low‐Dose Tetracycline and Involvement of the Rare Biosphere](https://doi.org/10.1111/1462-2920.70520) — Long X et al. | Environ Microbiol | 2026-12-08 | 牡蛎肠道在低剂量四环素下 RP4 接合转移频率出现阈值样上升，转接合子多来自稀有生物圈类群。 | 环境中接合转移动力学与宿主范围的实验证据，属一般 HGT 生态；可借鉴稀有类群作为质粒受体的思路。 |
+| High | [A conserved IS26-associated deletion breakpoint in the fosA3 genetic module across diverse plasmids and Gram-negative hosts.](https://doi.org/10.1016/j.plasmid.2026.102785) — Tozluyurt A | Plasmid | 2026-12-08 | fosA3 的 IS26 模块在 18+ 种 replicon 质粒中有保守缺失断点，支持单一起源后随大片段水平移动。 | 分析 IS26 耐药模块跨质粒骨架的重组与流动，属模块化进化；可借鉴其模块比对思路，非纯监测。 |
+| High | [An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA](https://www.biorxiv.org/content/10.64898/2026.12.04.771490) — Sevillia, V. et al. | bioRxiv | 2026-12-08 | 古菌病毒 SoV 与卫星 SoS 构成新系统，SoS 劫持 SoV 结构蛋白，互作随 SoS/SoV 比例在共生与寄生间切换。 | 属于共感染 MGE 间互作与边界的实验证据，可为质粒–噬菌体联合生态提供概念参考；湿实验、非肠道。 |
+| High | [Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins](https://www.biorxiv.org/content/10.64898/2026.12.06.769917) — Fremin, B. J. et al. | bioRxiv | 2026-12-09 | MiniProt Suite 仅凭氨基酸序列分类 phage 小蛋白，在 IMG/VR 4.0 中发现 34,811 个候选 AMP 和 818 个 entericidin，并应用于 1,013 份婴儿肠道 virome 样本。 | 主体是小蛋白功能注释，与质粒无关；婴儿肠道 virome 的应用部分可参考，可借鉴其注释 phage 未知蛋白的思路。 |
+| High | [Micro-evolution of phage-bacteria interactions in natural populations](https://www.biorxiv.org/content/10.64898/2026.12.08.772219) — Bernard, C. et al. | bioRxiv | 2026-12-09 | 自然 Vibrio crassostreae 与裂解性噬菌体的 26,713 对互作显示，感染谱变异关联 MGE 整合、噬菌体重组及受体/防御系统替换。 | 属噬菌体–宿主微进化生态，涉及 MGE 整合与防御系统；其互作矩阵嵌套/模块分析可借鉴到质粒–宿主关联，非核心主线。 |
 
 ## 2026-12-09 (Wed)
 
@@ -112,14 +125,3 @@ Screened 345 · selected 1
 Screened 241 · selected 0
 
 No matching papers.
-
-## 2026-11-26 (Thu)
-
-Screened 462 · selected 4
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Long-read metagenomic characterization of the resistome and mobilome in heavy-metal-contaminated soils.](https://doi.org/10.3389/fmicb.2026.1994598) — Isgandarov I et al. | Front Microbiol | 2026-11-11 | 土壤长读长宏基因组中，ARG与金属抗性基因物理共载极少（4 vs 期望28.9），但质粒富集金属抗性基因。 | 环境质粒/mobilome研究，可借鉴degree-preserving null model检验共载，而非依赖共现；非人类肠道，故High。 |
-| High | [VirMake: a flexible and user-friendly pipeline for viral taxonomic and functional characterization from shotgun metagenomic sequencing data](https://doi.org/10.1186/s40168-026-02582-8) — Birkeland E et al. | Microbiome | 2026-11-26 | VirMake 是模块化 Snakemake 式流程，可从短读长宏基因组端到端识别噬菌体并做分类与功能注释，含整合状态判断。 | 可迁移到肠道 phage/prophage 的宏基因组识别；摘要未显示质粒内容或新算法，可作 virome 流程参考。 |
-| High | [Sampling Design and Temporal Variation Constrain Inference of Human Gut Microbiome Recovery.](https://doi.org/10.3390/microorganisms14112516) — Zhang M et al. | Microorganisms | 2026-11-02 | 肠道菌群恢复推断取决于采样时间、参照和距离度量；稀疏个体采样无法识别全部恢复参数，重分配随访点可提高估计精度。 | 不涉及质粒，但采样间隔对稳定性/更替估计的影响及采样设计模拟可借鉴到质粒纵向队列。 |
-| High | [Archetypal analysis provides interpretable mixture representations of microbiome community structure](https://www.biorxiv.org/content/10.64898/2026.11.18.767757) — Verma, R. et al. | bioRxiv | 2026-11-25 | Archetypal analysis 把菌群表示为极端群落谱的凸组合，可将早期生命菌群演替描述为各 archetype 贡献随年龄变化。 | 不涉及质粒；可借鉴到质粒组成的纵向轨迹，用 archetype 混合描述演替而无需硬聚类。 |
