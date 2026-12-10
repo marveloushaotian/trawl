@@ -1,6 +1,15 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-10 01:56. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-11 00:32. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-11 (Fri)
+
+Screened 232 · selected 2
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Plasmid adaptation drives mcr-1 persistence in Escherichia coli in the absence of colistin selection.](https://doi.org/10.1016/j.bioflm.2026.100410) — Wu J et al. | Biofilm | 2026-11-12 | 长期生物膜实验中，mcr-1 质粒丢失 28.2-kb MDR 区以降低代价，在无黏菌素选择下隐性持续。 | 属质粒维持/适应性代价与补偿进化，结合理论模型；质粒模块丢失机制可迁移，但非宏基因组研究。 |
+| High | [Plasmid clustering slows redistribution driving a trade-off between growth and plasmid stability](https://www.biorxiv.org/content/10.64898/2026.12.07.771820) — Cortez, M. J. et al. | bioRxiv | 2026-12-10 | ColE1 质粒在细胞极点聚集会减缓再分配，快速生长的宿主反而质粒丢失率更高，生长速率是稳定性的关键。 | 属质粒维持的理论加实验（拷贝数、丢失），可为质粒稳定性与宿主共进化提供机制背景；非宏基因组方法。 |
 
 ## 2026-12-10 (Thu)
 
@@ -119,9 +128,3 @@ Screened 345 · selected 1
 | Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
 |---|---|---|---|---|---|
 | High | [Adult gut microbiomes single out individuals at population scale](https://www.biorxiv.org/content/10.64898/2026.11.25.769306) — Gautreau, G. et al. | bioRxiv | 2026-11-27 | 用一份粪便宏基因组在全部公开宏基因组中检索，94% 的 483 名成人可找回同一人的另一份样本。 | 不涉及质粒，但个体特异的菌株指纹可迁移到纵向队列的个体内追踪；同时提示婴儿数据公开的隐私风险。 |
-
-## 2026-11-27 (Fri)
-
-Screened 241 · selected 0
-
-No matching papers.

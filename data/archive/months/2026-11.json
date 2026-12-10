@@ -218,6 +218,19 @@
    "reason": "与质粒无关，是 16S 数据。但队列规模大，其成熟度建模和暴露因素的时间效应分析，可借鉴到质粒纵向队列。"
   },
   {
+   "source": "Biofilm",
+   "pmid": "43162505",
+   "doi": "10.1016/j.bioflm.2026.100410",
+   "title": "Plasmid adaptation drives mcr-1 persistence in Escherichia coli in the absence of colistin selection.",
+   "authors": "Wu J, Adams JYM, Li M, Boardman F, Boostrom I, Mathias J",
+   "date": "2026-11-12",
+   "url": "https://doi.org/10.1016/j.bioflm.2026.100410",
+   "grade": "high",
+   "takeaway": "长期生物膜实验中，mcr-1 质粒丢失 28.2-kb MDR 区以降低代价，在无黏菌素选择下隐性持续。",
+   "reason": "属质粒维持/适应性代价与补偿进化，结合理论模型；质粒模块丢失机制可迁移，但非宏基因组研究。",
+   "run_date": "2026-12-11"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.64898/2026.11.10.765748",
    "title": "Single-cell imaging links antibiotic resistance gene copy number and bacterial host identity",

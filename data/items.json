@@ -625,5 +625,33 @@
   "takeaway": "自然 Vibrio crassostreae 与裂解性噬菌体的 26,713 对互作显示，感染谱变异关联 MGE 整合、噬菌体重组及受体/防御系统替换。",
   "reason": "属噬菌体–宿主微进化生态，涉及 MGE 整合与防御系统；其互作矩阵嵌套/模块分析可借鉴到质粒–宿主关联，非核心主线。",
   "run_date": "2026-12-10"
+ },
+ {
+  "source": "Biofilm",
+  "pmid": "43162505",
+  "doi": "10.1016/j.bioflm.2026.100410",
+  "title": "Plasmid adaptation drives mcr-1 persistence in Escherichia coli in the absence of colistin selection.",
+  "authors": "Wu J, Adams JYM, Li M, Boardman F, Boostrom I, Mathias J",
+  "date": "2026-11-12",
+  "url": "https://doi.org/10.1016/j.bioflm.2026.100410",
+  "grade": "high",
+  "takeaway": "长期生物膜实验中，mcr-1 质粒丢失 28.2-kb MDR 区以降低代价，在无黏菌素选择下隐性持续。",
+  "reason": "属质粒维持/适应性代价与补偿进化，结合理论模型；质粒模块丢失机制可迁移，但非宏基因组研究。",
+  "run_date": "2026-12-11"
+ },
+ {
+  "source": "bioRxiv",
+  "doi": "10.64898/2026.12.07.771820",
+  "title": "Plasmid clustering slows redistribution driving a trade-off between growth and plasmid stability",
+  "authors": "Cortez, M. J.; Giannitsis, C.; Alexander, A. M.; Bennett, M. R.; Igoshin, O. A.; Josic, K.",
+  "date": "2026-12-10",
+  "version": "1",
+  "category": "systems biology",
+  "published_doi": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771820",
+  "grade": "high",
+  "takeaway": "ColE1 质粒在细胞极点聚集会减缓再分配，快速生长的宿主反而质粒丢失率更高，生长速率是稳定性的关键。",
+  "reason": "属质粒维持的理论加实验（拷贝数、丢失），可为质粒稳定性与宿主共进化提供机制背景；非宏基因组方法。",
+  "run_date": "2026-12-11"
  }
 ]
