@@ -71,7 +71,9 @@ rules.
   queried by DOI registration (`created`), so its records are dated the earlier
   of `published-online` and `created`, never the print or issue date: ASM
   journals deposit no online date, and their issue date falls a month or two
-  later, outside the window the paper was fetched in.
+  later, outside the window the paper was fetched in. The issue date wins only
+  when it is more than 180 days earlier than that: ASM deposited its whole
+  back catalogue again on 2020-01-01, and those DOIs are old papers.
 
 ## When a run is due
 
