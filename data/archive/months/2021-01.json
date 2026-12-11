@@ -409,6 +409,17 @@
    "reason": "命中主线 3 的质粒–宿主连接新方法（单细胞），可作为 Hi-C 等之外的宿主关联验证思路；湿实验且仅靶向 ARG。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03188-20",
+   "title": "Genomic Drivers of Multidrug-Resistant Shigella Affecting Vulnerable Patient Populations in the United States and Abroad",
+   "authors": "Worley J, Javkar K, Hoffmann M, Hysell K, Garcia-Williams A, Tagg K",
+   "date": "2021-01-25",
+   "url": "https://doi.org/10.1128/mbio.03188-20",
+   "grade": "high",
+   "takeaway": "定义了耐大环内酯类 Shigella 的质粒/病原体复合体，发现美国多起暴发及跨洲传播证据。",
+   "reason": "涉及质粒谱系与宿主克隆背景及传播路线，勉强达到 High；摘要简略，细节需看全文。"
+  },
+  {
    "source": "Nucleic Acids Res",
    "pmid": "33406256",
    "doi": "10.1093/nar/gkaa1257",
@@ -433,6 +444,15 @@
    "grade": "high",
    "takeaway": "206 份婴儿/母亲宏基因组的 strain-resolved 分析：约 11% 早期定植株持续一年，母源株更易持续。",
    "reason": "早期生命肠道菌株传递与持续存在；持续性与功能基因关联的思路可借鉴到质粒的个体内稳定性分析，但不涉及质粒。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.01321-20",
+   "title": "Targeted Conservative Cointegrate Formation Mediated by IS 26 Family Members Requires Sequence Identity at the Reacting End",
+   "authors": "Harmer C, Hall R",
+   "date": "2021-01-27",
+   "url": "https://doi.org/10.1128/msphere.01321-20",
+   "grade": "high"
   },
   {
    "source": "J Antimicrob Chemother",
