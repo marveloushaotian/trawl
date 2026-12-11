@@ -86,5 +86,5 @@ Every selected paper, one file per calendar month, by publication date. The dail
 | [2020-05](2020-05.md) | 4531 | 24 | 2 | complete |
 | [2020-04](2020-04.md) | 4408 | 28 | 5 | complete |
 | [2020-03](2020-03.md) | 4082 | 27 | 2 | complete |
-| [2020-02](2020-02.md) | 4057 | 24 | 1 | complete |
+| [2020-02](2020-02.md) | 4102 | 24 | 1 | complete |
 | [2020-01](2020-01.md) | 4618 | 39 | 3 | complete |
