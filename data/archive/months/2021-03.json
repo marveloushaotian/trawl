@@ -349,6 +349,17 @@
    "reason": "属噬菌体–质粒联合生态与接合动力学模型，可迁移；非肠道宏基因组，故标 High 而非 Core。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01105-20",
+   "title": "Dynamic Bayesian Networks for Integrating Multi-omics Time Series Microbiome Data",
+   "authors": "Ruiz-Perez D, Lugo-Martinez J, Bourguignon N, Mathee K, Lerner B, Bar-Joseph Z",
+   "date": "2021-03-30",
+   "url": "https://doi.org/10.1128/msystems.01105-20",
+   "grade": "high",
+   "takeaway": "PALM：用 dynamic Bayesian networks 整合纵向微生物组多组学时间序列的新计算流程。",
+   "reason": "不涉及质粒，但 DBN 可借鉴于纵向队列中质粒/ARG 与宿主、多组学元数据的共变建模。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2021.03.30.437493",
    "title": "To catch a hijacker: abundance, evolution and genetic diversity of P4-like bacteriophage satellites",

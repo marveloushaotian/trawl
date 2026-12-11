@@ -1,4 +1,7 @@
 stage1	final	source	date	title	url
+  
+  κ
+B/JNK pathway by endoplasmic reticulum stress.	https://doi.org/10.1186/s12967-021-02769-7
 core	high	bioRxiv	2021-03-08	A Peek into the Plasmidome of Global Sewage	https://www.biorxiv.org/content/10.1101/2021.03.08.434362
 core	low	Microbiome	2021-03-03	Accurate and sensitive detection of microbial eukaryotes from whole metagenome shotgun sequencing	https://doi.org/10.1186/s40168-021-01015-y
 high	high	Antimicrob Agents Chemother	2021-03-18	A Novel Transferable Resistance-Nodulation-Division Pump Gene Cluster, tmexCD2-toprJ2, Confers Tigecycline Resistance in Raoultella ornithinolytica.	https://doi.org/10.1128/aac.02229-20
@@ -25,6 +28,7 @@ high	high	bioRxiv	2021-03-26	Gene-gene relationships in an Escherichia coli acce
 high	high	bioRxiv	2021-03-28	Rapid evolutionary turnover of mobile genetic elements drives microbial resistance to viruses	https://www.biorxiv.org/content/10.1101/2021.03.26.437281
 high	high	bioRxiv	2021-03-30	Conjugative plasmid transfer is limited by prophages but can be overcome by high conjugation rates	https://www.biorxiv.org/content/10.1101/2021.03.29.437513
 high	high	bioRxiv	2021-03-30	To catch a hijacker: abundance, evolution and genetic diversity of P4-like bacteriophage satellites	https://www.biorxiv.org/content/10.1101/2021.03.30.437493
+high	high	mSystems	2021-03-30	Dynamic Bayesian Networks for Integrating Multi-omics Time Series Microbiome Data	https://doi.org/10.1128/msystems.01105-20
 high	low	ACS Synth Biol	2021-03-22	Refactoring the Conjugation Machinery of Promiscuous Plasmid RP4 into a Device for Conversion of Gram-Negative Isolates to Hfr Strains.	https://doi.org/10.1021/acssynbio.0c00611
 high	low	Antimicrob Agents Chemother	2021-03-18	Epidemic Territorial Spread of IncP-2-Type VIM-2 Carbapenemase-Encoding Megaplasmids in Nosocomial Pseudomonas aeruginosa Populations.	https://doi.org/10.1128/aac.02122-20
 high	low	Arch Microbiol	2021-03-27	Colistin-resistant Klebsiella pneumoniae bloodstream infection: old drug, bad bug.	https://doi.org/10.1007/s00203-021-02289-4
@@ -93,6 +97,8 @@ high	low	bioRxiv	2021-03-26	HIGH VIRULENCE SELECTS FOR FAST HOST RESISTANCE EVOL
 high	low	bioRxiv	2021-03-28	Sexual antagonism in haplodiploids	https://www.biorxiv.org/content/10.1101/2021.03.26.437233
 high	low	bioRxiv	2021-03-30	Members of a highly widespread bacteriophage family are hallmarks of metabolic syndrome gut microbiomes	https://www.biorxiv.org/content/10.1101/2021.03.30.437683
 high	low	iScience	2021-03-09	Bacteriophage uptake by mammalian cell layers represents a potential sink that may impact phage therapy.	https://doi.org/10.1016/j.isci.2021.102287
+high	low	mBio	2021-03-15	A Conserved Class II Type Thioester Domain-Containing Adhesin Is Required for Efficient Conjugation in Bacillus subtilis	https://doi.org/10.1128/mbio.00104-21
+high	low	mBio	2021-03-30	Shared Environment and Genetics Shape the Gut Microbiome after Infant Adoption	https://doi.org/10.1128/mbio.00548-21
 high	low	mSystems	2021-03-16	Integrative Transkingdom Analysis of the Gut Microbiome in Antibiotic Perturbation and Critical Illness.	https://doi.org/10.1128/msystems.01148-20
 low		3 Biotech	2021-03-23	Research on the role of LuxS/AI-2 quorum sensing in biofilm of Leuconostoc citreum 37 based on complete genome sequencing.	https://doi.org/10.1007/s13205-021-02747-2
 low		AAPS J	2021-03-02	Insights on Droplet Digital PCR-Based Cellular Kinetics and Biodistribution Assay Support for CAR-T Cell Therapy.	https://doi.org/10.1208/s12248-021-00560-6
@@ -149,6 +155,7 @@ low		Am J Clin Nutr	2021-03-11	Long-term diet quality is associated with gut mic
 low		Am J Clin Nutr	2021-03-11	Long-term dietary intake from infancy to late adolescence is associated with gut microbiota composition in young adulthood.	https://doi.org/10.1093/ajcn/nqaa340
 low		Am J Clin Nutr	2021-03-11	Maternal gut microbiota reflecting poor diet quality is associated with spontaneous preterm birth in a prospective cohort study.	https://doi.org/10.1093/ajcn/nqaa361
 low		Am J Clin Nutr	2021-03-11	Nutrigenomics: lessons learned and future perspectives.	https://doi.org/10.1093/ajcn/nqaa366
+low		Am J Clin Nutr	2021-03-12	Trimethylamine N-oxide variation in humans: the product of a diet–microbiota interaction?	https://doi.org/10.1093/ajcn/nqab108
 low		Am J Hum Biol	2021-03-01	Comparing different sample collection and storage methods for field-based skin microbiome research.	https://doi.org/10.1002/ajhb.23584
 low		Am J Pathol	2021-03-09	Gut-Lung Dysbiosis Accompanied by Diabetes Mellitus Leads to Pulmonary Fibrotic Change through the NF-κB Signaling Pathway.	https://doi.org/10.1016/j.ajpath.2021.02.019
 low		Am J Pathol	2021-03-10	Exploring the Potential of Breast Microbiota as Biomarker for Breast Cancer and Therapeutic Response.	https://doi.org/10.1016/j.ajpath.2021.02.020
@@ -287,7 +294,26 @@ low		Antimicrob Agents Chemother	2021-03-01	Long Dissociation of Bictegravir fro
 low		Antimicrob Agents Chemother	2021-03-01	Perillyl alcohol reduces parasite sequestration and cerebrovascular dysfunction during experimental cerebral malaria.	https://doi.org/10.1128/aac.00004-21
 low		Antimicrob Agents Chemother	2021-03-01	Population pharmacokinetics of dalbavancin and dosing consideration for optimal treatment of adult patients with staphylococcal osteoarticular infections.	https://doi.org/10.1128/aac.02260-20
 low		Antimicrob Agents Chemother	2021-03-01	The anti-influenza virus drug favipiravir has little effect on replication of SARS-CoV-2 in cultured cells.	https://doi.org/10.1128/aac.00020-21
+low		Antimicrob Agents Chemother	2021-03-03	Human Safety, Tolerability, and Pharmacokinetics of Molnupiravir, a Novel Broad-Spectrum Oral Antiviral Agent with Activity against SARS-CoV-2	https://doi.org/10.1128/aac.02428-20
+low		Antimicrob Agents Chemother	2021-03-03	Impact of Bicarbonate on PBP2a Production, Maturation, and Functionality in Methicillin-Resistant Staphylococcus aureus	https://doi.org/10.1128/aac.02621-20
+low		Antimicrob Agents Chemother	2021-03-03	In Vitro Antibacterial Activity of Hydrogen Peroxide and Hypochlorous Acid, Including That Generated by Electrochemical Scaffolds	https://doi.org/10.1128/aac.01966-20
+low		Antimicrob Agents Chemother	2021-03-03	Omadacycline Compared to Vancomycin When Combined with Germinants To Disrupt the Life Cycle of Clostridioides difficile	https://doi.org/10.1128/aac.01431-20
+low		Antimicrob Agents Chemother	2021-03-03	SpoT-Mediated NapA Upregulation Promotes Oxidative Stress-Induced Helicobacter pylori Biofilm Formation and Confers Multidrug Resistance	https://doi.org/10.1128/aac.00152-21
+low		Antimicrob Agents Chemother	2021-03-03	Synchrotron-Based X-Ray Fluorescence Microscopy Reveals Accumulation of Polymyxins in Single Human Alveolar Epithelial Cells	https://doi.org/10.1128/aac.02314-20
 low		Antimicrob Agents Chemother	2021-03-08	In Vitro Activity of Vancapticin MCC5145 against Methicillin-Resistant Staphylococcus aureus from Periprosthetic Joint Infection.	https://doi.org/10.1128/aac.02443-20
+low		Antimicrob Agents Chemother	2021-03-09	Activity of Fosfomycin and Amikacin against Fosfomycin-Heteroresistant Escherichia coli Strains in a Hollow-Fiber Infection Model	https://doi.org/10.1128/aac.02213-20
+low		Antimicrob Agents Chemother	2021-03-09	Amine-Linked Flavonoids as Agents against Cutaneous Leishmaniasis	https://doi.org/10.1128/aac.02165-20
+low		Antimicrob Agents Chemother	2021-03-09	Analysis of the Contribution of cyp51 Genes to Azole Resistance in Aspergillus Section Nigri with the CRISPR-Cas9 Technique	https://doi.org/10.1128/aac.01996-20
+low		Antimicrob Agents Chemother	2021-03-09	Design of Proxy Indicators Estimating the Appropriateness of Antibiotics Prescribed by French Dentists: a Cross-Sectional Study Based on Reimbursement Data	https://doi.org/10.1128/aac.02630-20
+low		Antimicrob Agents Chemother	2021-03-09	Emergence of Two AcrB Substitutions Conferring Multidrug Resistance to Salmonella spp.	https://doi.org/10.1128/aac.01589-20
+low		Antimicrob Agents Chemother	2021-03-09	In Vitro Activity of Rifamycin Derivatives against Nontuberculous Mycobacteria, Including Macrolide- and Amikacin-Resistant Clinical Isolates	https://doi.org/10.1128/aac.02611-20
+low		Antimicrob Agents Chemother	2021-03-09	In Vitro Susceptibility of Plasmodium falciparum Isolates from the China-Myanmar Border Area to Piperaquine and Association with Candidate Markers	https://doi.org/10.1128/aac.02305-20
+low		Antimicrob Agents Chemother	2021-03-09	Inhibitory Effect of Host Ocular Microenvironmental Factors on Chlorhexidine Digluconate Activity	https://doi.org/10.1128/aac.02066-20
+low		Antimicrob Agents Chemother	2021-03-09	Missense Mutations in the CrrB Protein Mediate Odilorhabdin Derivative Resistance in Klebsiella pneumoniae	https://doi.org/10.1128/aac.00139-21
+low		Antimicrob Agents Chemother	2021-03-09	Phase 1 Study of the Safety, Tolerability, and Pharmacokinetics of Biapenem in Healthy Adult Subjects	https://doi.org/10.1128/aac.02612-20
+low		Antimicrob Agents Chemother	2021-03-09	Potency of Olorofim (F901318) Compared to Contemporary Antifungal Agents against Clinical Aspergillus fumigatus Isolates and Review of Azole Resistance Phenotype and Genotype Epidemiology in China	https://doi.org/10.1128/aac.02546-20
+low		Antimicrob Agents Chemother	2021-03-09	Semimechanistic Pharmacokinetic/Pharmacodynamic Modeling of Fosfomycin and Sulbactam Combination against Carbapenem-Resistant Acinetobacter baumannii	https://doi.org/10.1128/aac.02472-20
+low		Antimicrob Agents Chemother	2021-03-09	The Plasmid-Mediated Kluyvera -Like arnBCADTEF Operon Confers Colistin (Hetero)Resistance to Escherichia coli	https://doi.org/10.1128/aac.00091-21
 low		Antimicrob Agents Chemother	2021-03-18	A Concept Evaluation Study of a New Combination Bictegravir plus Tenofovir Alafenamide Nanoformulation with Prolonged Sustained-Drug-Release Potency for HIV-1 Preexposure Prophylaxis.	https://doi.org/10.1128/aac.02320-20
 low		Antimicrob Agents Chemother	2021-03-18	A Hyaluronic Acid Hydrogel Loaded with Gentamicin and Vancomycin Successfully Eradicates Chronic Methicillin-Resistant Staphylococcus aureus Orthopedic Infection in a Sheep Model.	https://doi.org/10.1128/aac.01840-20
 low		Antimicrob Agents Chemother	2021-03-18	AT-527, a Double Prodrug of a Guanosine Nucleotide Analog, Is a Potent Inhibitor of SARS-CoV-2 In Vitro and a Promising Oral Antiviral for Treatment of COVID-19.	https://doi.org/10.1128/aac.02479-20
@@ -359,6 +385,10 @@ low		Antimicrob Agents Chemother	2021-03-18	The Role of New Posaconazole Formula
 low		Antimicrob Agents Chemother	2021-03-18	Therapeutic Potential of Fosmanogepix (APX001) for Intra-abdominal Candidiasis: from Lesion Penetration to Efficacy in a Mouse Model.	https://doi.org/10.1128/aac.02476-20
 low		Antimicrob Agents Chemother	2021-03-18	Variability of Hydroxy-Itraconazole in Relation to Itraconazole Bloodstream Concentrations.	https://doi.org/10.1128/aac.02353-20
 low		Antimicrob Agents Chemother	2021-03-18	β-Lactam Combinations That Exhibit Synergy against Mycobacteroides abscessus Clinical Isolates	https://doi.org/10.1128/aac.02545-20
+low		Antimicrob Agents Chemother	2021-03-19	Reply to Rasmussen and Ringwald, “Continued Low Efficacy of Artemether-Lumefantrine in Angola?”	https://doi.org/10.1128/aac.00338-21
+low		Antimicrob Agents Chemother	2021-03-23	Continued Low Efficacy of Artemether-Lumefantrine in Angola?	https://doi.org/10.1128/aac.00220-21
+low		Antimicrob Agents Chemother	2021-03-30	Fluconazole Underexposure in Critically Ill Patients: a Matter of Using the Right Targets?	https://doi.org/10.1128/aac.00430-21
+low		Antimicrob Agents Chemother	2021-03-30	Reply to Van Daele et al., “Fluconazole Underexposure in Critically Ill Patients: a Matter of Using the Right Targets?”	https://doi.org/10.1128/aac.00465-21
 low		Antimicrob Resist Infect Control	2021-03-01	The epidemiology of carbapenem resistance in Acinetobacter baumannii complex in Germany (2014–2018): an analysis of data from the national Antimicrobial Resistance Surveillance system	https://doi.org/10.1186/s13756-021-00909-8
 low		Antimicrob Resist Infect Control	2021-03-05	Correction to: Impact of environmental cleaning on the colonization and infection rates of multidrug-resistant Acinetobacter baumannii in patients within the intensive care unit in a tertiary hospital	https://doi.org/10.1186/s13756-021-00904-z
 low		Antimicrob Resist Infect Control	2021-03-06	A nationwide assessment of the burden of healthcare-associated infections and antimicrobial use among surgical patients: results from Serbian point prevalence survey, 2017	https://doi.org/10.1186/s13756-021-00889-9
@@ -604,6 +634,7 @@ low		Cell Host Microbe	2021-03-10	Virus vaccines: proteins prefer prolines.	http
 low		Cell Host Microbe	2021-03-11	TGFβ restricts expansion, survival, and function of T cells within the tuberculous granuloma.	https://doi.org/10.1016/j.chom.2021.02.005
 low		Cell Host Microbe	2021-03-12	A complex immune response to flagellin epitope variation in commensal communities.	https://doi.org/10.1016/j.chom.2021.02.006
 low		Cell Host Microbe	2021-03-12	Potent SARS-CoV-2 neutralizing antibodies directed against spike N-terminal domain target a single supersite.	https://doi.org/10.1016/j.chom.2021.03.005
+low		Cell Host Microbe	2021-03-14	Signatures of antagonistic pleiotropy in a bacterial flagellin epitope	https://doi.org/10.1016/j.chom.2021.02.008
 low		Cell Host Microbe	2021-03-16	Structural insights into viral RNA capping and plasma membrane targeting by Chikungunya virus nonstructural protein 1.	https://doi.org/10.1016/j.chom.2021.02.018
 low		Cell Host Microbe	2021-03-20	Infection- and vaccine-induced antibody binding and neutralization of the B.1.351 SARS-CoV-2 variant.	https://doi.org/10.1016/j.chom.2021.03.009
 low		Cell Host Microbe	2021-03-20	SARS-CoV-2 spike variants exhibit differential infectivity and neutralization resistance to convalescent or post-vaccination sera.	https://doi.org/10.1016/j.chom.2021.03.008
@@ -648,8 +679,12 @@ low		Clin Microbiol Infect	2021-03-02	SARS CoV-2 infections in healthcare worker
 low		Clin Microbiol Infect	2021-03-04	Performances of NeuMoDx™, a random-access system for hepatitis B virus DNA and hepatitis C virus RNA quantification.	https://doi.org/10.1016/j.cmi.2021.02.023
 low		Clin Microbiol Infect	2021-03-04	Seroprevalence of SARS-CoV-2 in blood donors from the Lodi Red Zone and adjacent Lodi metropolitan and suburban area.	https://doi.org/10.1016/j.cmi.2021.01.030
 low		Clin Microbiol Infect	2021-03-09	A real-life setting evaluation of the effect of remdesivir on viral load in COVID-19 patients admitted to a large tertiary centre in Israel.	https://doi.org/10.1016/j.cmi.2021.02.029
+low		Clin Microbiol Infect	2021-03-09	Efficacy and safety of tocilizumab in COVID-19 patients: a living systematic review and meta-analysis – Author’s reply	https://doi.org/10.1016/j.cmi.2021.02.024
+low		Clin Microbiol Infect	2021-03-09	Fighting fire with fire: oral antibiotics for the suppression of colonization with multidrug-resistant Enterobacterales	https://doi.org/10.1016/j.cmi.2021.02.025
 low		Clin Microbiol Infect	2021-03-09	Sputum proteomic analysis for distinguishing between pulmonary tuberculosis and non-tuberculosis using matrix-assisted laser desorption ionization time-of-flight mass spectrometry (MALDI-TOF MS): prel	https://doi.org/10.1016/j.cmi.2021.02.031
 low		Clin Microbiol Infect	2021-03-26	Molecular analysis of clinical isolates of ceftazidime-avibactam-resistant Klebsiella pneumoniae.	https://doi.org/10.1016/j.cmi.2021.03.001
+low		Clin Microbiol Infect	2021-03-29	Severe acute respiratory syndrome coronavirus 2 escape mutants and protective immunity from natural infections or immunizations	https://doi.org/10.1016/j.cmi.2021.03.011
+low		Clin Microbiol Infect	2021-03-31	Acceptance of coronavirus disease 2019 vaccine among health-care personnel in India: a cross-sectional survey during the initial phase of vaccination	https://doi.org/10.1016/j.cmi.2021.03.008
 low		Clin Microbiol Rev	2021-03-10	Pathogenesis of Gram-Negative Bacteremia.	https://doi.org/10.1128/cmr.00234-20
 low		Clin Microbiol Rev	2021-03-31	Viral Respiratory Pathogens and Lung Injury.	https://doi.org/10.1128/cmr.00103-20
 low		Clin Nutr	2021-03-10	From the distinctive smell to therapeutic effects: Garlic for cardiovascular, hepatic, gut, diabetes and chronic kidney disease.	https://doi.org/10.1016/j.clnu.2021.03.005
@@ -743,6 +778,7 @@ low		EBioMedicine	2021-03-01	Phage display for targeting PCSK9	https://doi.org/1
 low		EBioMedicine	2021-03-12	Efficacy of linezolid on Treponema pallidum, the syphilis agent: A preclinical study.	https://doi.org/10.1016/j.ebiom.2021.103281
 low		EBioMedicine	2021-03-12	Molecular diagnostic assays for the detection of common bacterial meningitis pathogens: A narrative review.	https://doi.org/10.1016/j.ebiom.2021.103274
 low		EBioMedicine	2021-03-19	Multi-omics analyses reveal relationships among dairy consumption, gut microbiota and cardiometabolic health.	https://doi.org/10.1016/j.ebiom.2021.103284
+low		EBioMedicine	2021-03-20	Conjugated secondary 12α-hydroxylated bile acids promote liver fibrogenesis	https://doi.org/10.1016/j.ebiom.2021.103290
 low		EClinicalMedicine	2021-03-19	A randomised, placebo-controlled phase 3 study to evaluate the efficacy and safety of ASP0113, a DNA-based CMV vaccine, in seropositive allogeneic haematopoietic cell transplant recipients.	https://doi.org/10.1016/j.eclinm.2021.100787
 low		EMBO Mol Med	2021-03-10	The NFIB-ERO1A axis promotes breast cancer metastatic colonization of disseminated tumour cells.	https://doi.org/10.15252/emmm.202013162
 low		ESC Heart Fail	2021-03-18	Trimethylamine N-oxide and outcomes in patients hospitalized with acute heart failure and preserved ejection fraction.	https://doi.org/10.1002/ehf2.13290
@@ -770,6 +806,7 @@ low		Elife	2021-03-30	Early postmortem mapping of SARS-CoV-2 RNA in patients wit
 low		Elife	2021-03-30	Functional insights from a surface antigen mRNA-bound proteome.	https://doi.org/10.7554/elife.68136
 low		Emerg Infect Dis	2021-03-01	Foodborne Origin and Local and Global Spread of Staphylococcus saprophyticus Causing Human Urinary Tract Infections.	https://doi.org/10.3201/eid2703.200852
 low		Emerg Infect Dis	2021-03-01	Genomic Characterization of hlyF-positive Shiga Toxin-Producing Escherichia coli, Italy and the Netherlands, 2000-2019.	https://doi.org/10.3201/eid2703.203110
+low		Environ Int	2021-03-12	Chemical conjugation of FITC to track silica nanoparticles in vivo and in vitro: An emerging method to assess the reproductive toxicity of industrial nanomaterials	https://doi.org/10.1016/j.envint.2021.106497
 low		Environ Int	2021-03-12	Vertical distribution of antibiotic resistance genes in an urban green facade.	https://doi.org/10.1016/j.envint.2021.106502
 low		Environ Int	2021-03-16	The new PFAS C6O4 and its effects on marine invertebrates: First evidence of transcriptional and microbiota changes in the Manila clam Ruditapes philippinarum.	https://doi.org/10.1016/j.envint.2021.106484
 low		Environ Int	2021-03-25	Cometabolism of 17α-ethynylestradiol by nitrifying bacteria depends on reducing power availability and leads to elevated nitric oxide formation.	https://doi.org/10.1016/j.envint.2021.106528
@@ -800,6 +837,7 @@ low		Environ Microbiol	2021-03-24	Modelling spatial patterns in host‐associate
 low		Environ Microbiol	2021-03-24	Tremella macrobasidiata and Tremella variae have abundant and widespread yeast stages in Lecanora lichens	https://doi.org/10.1111/1462-2920.15455
 low		Environ Microbiol	2021-03-24	‘Viable but non‐culturable cells’ are dead	https://doi.org/10.1111/1462-2920.15463
 low		Environ Microbiol	2021-03-26	Identification of novel catabolic genes involved in 17 β ‐estradiol degradation by Novosphingobium sp. ES2 ‐1	https://doi.org/10.1111/1462-2920.15475
+low		Environ Microbiol	2021-03-26	SARS‐CoV ‐2 biology and variants: anticipation of viral evolution and what needs to be done	https://doi.org/10.1111/1462-2920.15487
 low		Environ Microbiol	2021-03-26	Spatial factors and plant attributes influence soil fungal community distribution patterns in the lower reaches of the Heihe River Basin, Northwest China	https://doi.org/10.1111/1462-2920.15466
 low		Environ Microbiol	2021-03-26	Transcriptional control of 2,4‐dinitrotoluene degradation in Burkholderia sp . R34 bears a regulatory patch that eases pathway evolution	https://doi.org/10.1111/1462-2920.15472
 low		Environ Microbiol	2021-03-29	Manipulation of host ecdysteroid hormone levels facilitates infection by the fungal insect pathogen, Metarhizium rileyi	https://doi.org/10.1111/1462-2920.15454
@@ -857,6 +895,7 @@ low		FEMS Microbiol Ecol	2021-03-17	Importance of environmental factors over hab
 low		FEMS Microbiol Ecol	2021-03-19	Effects of the prey landscape on the fitness of the bacterial predators Bdellovibrio and like organisms	https://doi.org/10.1093/femsec/fiab047
 low		FEMS Microbiol Ecol	2021-03-22	Composition and structure of the skin microbiota of rorquals off the Eastern South Pacific	https://doi.org/10.1093/femsec/fiab050
 low		FEMS Microbiol Ecol	2021-03-22	Factors influencing the biodiversity of three microbial groups within and among islands of the Baltic Sea	https://doi.org/10.1093/femsec/fiab049
+low		FEMS Microbiol Ecol	2021-03-29	Editorial: microbes vs. metals: harvest and recycle	https://doi.org/10.1093/femsec/fiab056
 low		FEMS Microbiol Ecol	2021-03-30	Relative contributions of egg-associated and substrate-associated microorganisms to black soldier fly larval performance and microbiota	https://doi.org/10.1093/femsec/fiab054
 low		FEMS Microbiol Ecol	2021-03-30	The association between initial adhesion and cyanobacterial biofilm development	https://doi.org/10.1093/femsec/fiab052
 low		FEMS Microbiol Ecol	2021-03-30	The dynamics of picocyanobacteria from a hypereutrophic shallow lake is affected by light-climate and small-bodied zooplankton: a 10-year cytometric time-series analysis	https://doi.org/10.1093/femsec/fiab055
@@ -1610,12 +1649,17 @@ low		Int J Antimicrob Agents	2021-03-01	Balanced evaluation of preliminary data 
 low		Int J Antimicrob Agents	2021-03-11	Cefepime/tazobactam compared with other tazobactam combinations against problem Gram-negative bacteria.	https://doi.org/10.1016/j.ijantimicag.2021.106318
 low		Int J Antimicrob Agents	2021-03-11	Plasma medicine and wound management: Evaluation of the antibacterial efficacy of a medically certified cold atmospheric argon plasma jet.	https://doi.org/10.1016/j.ijantimicag.2021.106319
 low		Int J Antimicrob Agents	2021-03-11	Quality of care indicators in the MAnageMent of BlOOdstream infections caused by Enterobacteriaceae (MAMBOO-E study): state of the art and research agenda.	https://doi.org/10.1016/j.ijantimicag.2021.106320
+low		Int J Antimicrob Agents	2021-03-12	Antimicrobial activity of the new FabI inhibitor afabicin desphosphono against intraosteoblastic Staphylococcus aureus	https://doi.org/10.1016/j.ijantimicag.2021.106321
+low		Int J Antimicrob Agents	2021-03-12	Hydroxychloroquine + azithromycin treatment in elderly patients	https://doi.org/10.1016/j.ijantimicag.2021.106313
+low		Int J Antimicrob Agents	2021-03-18	Timing and dosage may be the key in the realisation of hydroxychloroquine + azithromycin treatment benefit in Covid-19 elderly patients	https://doi.org/10.1016/j.ijantimicag.2021.106314
 low		Int J Antimicrob Agents	2021-03-19	In vitro synergistic activity of NCL195 in combination with colistin against Gram-negative bacterial pathogens.	https://doi.org/10.1016/j.ijantimicag.2021.106323
 low		Int J Antimicrob Agents	2021-03-19	Increased antimicrobial resistance during the COVID-19 pandemic.	https://doi.org/10.1016/j.ijantimicag.2021.106324
 low		Int J Antimicrob Agents	2021-03-27	Comparison of linezolid step-down therapy to standard parenteral therapy in methicillin-resistant Staphylococcus aureus bloodstream infections.	https://doi.org/10.1016/j.ijantimicag.2021.106329
+low		Int J Antimicrob Agents	2021-03-27	Letter to the Editor regarding: Ceftriaxone exposure in patients undergoing extracorporeal membrane oxygenation	https://doi.org/10.1016/j.ijantimicag.2021.106326
 low		Int J Antimicrob Agents	2021-03-27	Polymyxins for the treatment of lower respiratory tract infections: lessons learned from the integration of clinical pharmacokinetic studies and clinical outcomes.	https://doi.org/10.1016/j.ijantimicag.2021.106328
 low		Int J Antimicrob Agents	2021-03-28	Pharmacodynamic evaluation of meropenem, cefepime, or aztreonam combined with a novel β-lactamase inhibitor, nacubactam, against carbapenem-resistant and/or carbapenemase-producing Klebsiella pneumoni	https://doi.org/10.1016/j.ijantimicag.2021.106330
 low		Int J Antimicrob Agents	2021-03-30	Molecular genetic characteristics of mcr-9-harbouring Salmonella enterica serotype Typhimurium isolated from raw milk.	https://doi.org/10.1016/j.ijantimicag.2021.106332
+low		Int J Antimicrob Agents	2021-03-30	Short-cycle therapy is short on ethics	https://doi.org/10.1016/j.ijantimicag.2021.106331
 low		Int J Biochem Cell Biol	2021-03-13	HDAC3 increases HMGB3 expression to facilitate the immune escape of breast cancer cells via down-regulating microRNA-130a-3p.	https://doi.org/10.1016/j.biocel.2021.105967
 low		Int J Biol Macromol	2021-03-09	Potato resistant starch inhibits diet-induced obesity by modifying the composition of intestinal microbiota and their metabolites in obese mice.	https://doi.org/10.1016/j.ijbiomac.2021.02.209
 low		Int J Biol Macromol	2021-03-24	Crataegus pinnatifida polysaccharide alleviates colitis via modulation of gut microbiota and SCFAs metabolism.	https://doi.org/10.1016/j.ijbiomac.2021.03.137
@@ -1723,6 +1767,7 @@ low		J Antimicrob Chemother	2021-03-12	Impact of long-term quorum sensing inhibi
 low		J Antimicrob Chemother	2021-03-12	In vivo activity of WCK 4282 (high-dose cefepime/tazobactam) against serine β-lactamase-producing Enterobacterales and Pseudomonas aeruginosa in the neutropenic murine thigh infection model.	https://doi.org/10.1093/jac/dkaa551
 low		J Antimicrob Chemother	2021-03-12	Whole-genome sequencing of strains of Vibrio spp. from China reveals different genetic contexts of blaCTX-M-14 among diverse lineages.	https://doi.org/10.1093/jac/dkaa545
 low		J Antimicrob Chemother	2021-03-13	A pulmonary mucus surrogate for investigating antibiotic permeation and activity against Pseudomonas aeruginosa biofilms	https://doi.org/10.1093/jac/dkab068
+low		J Antimicrob Chemother	2021-03-23	Molecular characterization of Neisseria gonorrhoeae isolates collected through a national surveillance programme in Japan, 2013: evidence of the emergence of a ceftriaxone-resistant strain from a ceft	https://doi.org/10.1093/jac/dkab104
 low		J Appl Genet	2021-03-10	Clustered and dispersed chromosomal distribution of the two classes of Revolver transposon family in rye (Secale cereale).	https://doi.org/10.1007/s13353-021-00617-4
 low		J Appl Microbiol	2021-03-03	Significance of lysogeny for the metabolism of Desulfovibrio spp. strains isolated from aquatic environments of Georgia.	https://doi.org/10.1111/jam.15030
 low		J Appl Microbiol	2021-03-06	Impact of the factors shaping gut microbiota on obesity.	https://doi.org/10.1111/jam.15036
@@ -1796,6 +1841,7 @@ low		J Glob Antimicrob Resist	2021-03-02	Risk factors for development of initial
 low		J Glob Antimicrob Resist	2021-03-05	Bedaquiline: Current status and future perspectives.	https://doi.org/10.1016/j.jgar.2021.02.017
 low		J Glob Antimicrob Resist	2021-03-06	Antimicrobial susceptibility profiles of Mycobacterium abscessus complex isolates from respiratory specimens in Shanghai, China.	https://doi.org/10.1016/j.jgar.2021.02.024
 low		J Glob Antimicrob Resist	2021-03-08	Linezolid-resistant Enterococcus faecalis ST16 harbouring optrA on a Tn6674-like element isolated from surface water.	https://doi.org/10.1016/j.jgar.2021.02.029
+low		J Glob Antimicrob Resist	2021-03-14	Update on bacterial and antibiotic susceptibility profiles among patients attending a tertiary referral hospital in Tanzania	https://doi.org/10.1016/j.jgar.2021.02.030
 low		J Glob Antimicrob Resist	2021-03-18	Third-generation cephalosporin resistance in clinical isolates of Enterobacterales collected between 2016-2018 from USA and Europe: genotypic analysis of β-lactamases and comparative in vitro activity	https://doi.org/10.1016/j.jgar.2021.02.031
 low		J Glob Antimicrob Resist	2021-03-20	Characterisation of mcr-4.3 in a colistin-resistant Acinetobacter nosocomialis clinical isolate from Cape Town, South Africa.	https://doi.org/10.1016/j.jgar.2021.03.002
 low		J Glob Antimicrob Resist	2021-03-21	Detection of a new tet(X6)-encoding plasmid in Acinetobacter towneri.	https://doi.org/10.1016/j.jgar.2021.03.004
@@ -1803,10 +1849,12 @@ low		J Glob Antimicrob Resist	2021-03-21	Draft genome sequences and resistome an
 low		J Glob Antimicrob Resist	2021-03-21	Epidemiological typing of ST80 vancomycin-resistant Enterococcus faecium: core genome multilocus sequence typing versus single nucleotide polymorphism-based typing.	https://doi.org/10.1016/j.jgar.2021.03.005
 low		J Glob Antimicrob Resist	2021-03-21	Five-year resistance trends in pathogens causing healthcare-associated infections at a multi-hospital healthcare system in Saudi Arabia, 2015-2019.	https://doi.org/10.1016/j.jgar.2021.03.009
 low		J Glob Antimicrob Resist	2021-03-21	Genomic characterisation and epidemiology of nosocomial Serratia marcescens isolates resistant to ceftazidime and their plasmids mediating rare blaTEM-61.	https://doi.org/10.1016/j.jgar.2021.03.010
+low		J Glob Antimicrob Resist	2021-03-21	Prediction of 1-year treatment outcome using early sputum culture conversion status in Mycobacterium abscessus pulmonary disease	https://doi.org/10.1016/j.jgar.2021.03.006
 low		J Glob Antimicrob Resist	2021-03-21	Prevalence, detection and characterisation of fosfomycin-resistant Escherichia coli strains carrying fosA genes in Community of Madrid, Spain.	https://doi.org/10.1016/j.jgar.2021.02.032
 low		J Glob Antimicrob Resist	2021-03-22	Genomic and phylogenetic analysis of multidrug-resistant Achromobacter xylosoxidans ST273 strain MTYH1 co-carrying blaOXA-114g and blaCARB-2 recovered from a wound infection in China.	https://doi.org/10.1016/j.jgar.2021.03.008
 low		J Glob Antimicrob Resist	2021-03-24	High prevalence of genotypes associated with sulfadoxine/pyrimethamine resistance in the rural area of Fougamou, Gabon.	https://doi.org/10.1016/j.jgar.2021.03.003
 low		J Glob Antimicrob Resist	2021-03-24	In vitro antimicrobial activity of daptomycin alone and in adjunction with either amoxicillin, cefotaxime or rifampicin against the main pathogens responsible for bacterial meningitis in adults.	https://doi.org/10.1016/j.jgar.2021.03.007
+low		J Glob Antimicrob Resist	2021-03-28	Detection of mcr-1 gene in a clinical Escherichia coli strain in North Carolina: first report	https://doi.org/10.1016/j.jgar.2021.03.014
 low		J Glob Antimicrob Resist	2021-03-28	Genomic analysis of an extensively drug-resistant Pseudomonas aeruginosa ST312 harbouring IncU plasmid-mediated blaKPC-2 isolated from ascitic fluid.	https://doi.org/10.1016/j.jgar.2021.03.012
 low		J Glob Antimicrob Resist	2021-03-28	In vitro potency of 2-(((2-hydroxyphenyl)amino)methylene)-5,5-dimethylcyclohexane-1,3-dione against drug-resistant and non-replicating persisters of Mycobacterium tuberculosis.	https://doi.org/10.1016/j.jgar.2021.03.015
 low		J Glob Antimicrob Resist	2021-03-28	Perception and practices of community pharmacists towards antimicrobial stewardship in Lahore, Pakistan.	https://doi.org/10.1016/j.jgar.2021.03.013
@@ -1876,10 +1924,6 @@ low		J Sci Food Agric	2021-03-13	Lactulose significantly increased the relative 
 low		J Sci Food Agric	2021-03-18	Metabolic regulation mechanism of fucoidan via intestinal microecology in diseases.	https://doi.org/10.1002/jsfa.11202
 low		J Sep Sci	2021-03-31	In vitro human intestinal microbiota biotransformation of nobiletin using liquid chromatography-mass spectrometry analysis and background subtraction strategy.	https://doi.org/10.1002/jssc.202001150
 low		J Transl Med	2021-03-09	LncRNA-Gm9795 promotes inflammation in non-alcoholic steatohepatitis via NF-
-  κ
-  
-  
-B/JNK pathway by endoplasmic reticulum stress.	https://doi.org/10.1186/s12967-021-02769-7
 low		J Venom Anim Toxins Incl Trop Dis	2021-03-12	Identification and recombinant expression of an antimicrobial peptide (cecropin B-like) from soybean pest Anticarsia gemmatalis.	https://doi.org/10.1590/1678-9199-jvatitd-2020-0127
 low		J Vet Intern Med	2021-03-03	Effects of phenylbutazone alone or in combination with a nutritional therapeutic on gastric ulcers, intestinal permeability, and fecal microbiota in horses.	https://doi.org/10.1111/jvim.16093
 low		J Vet Intern Med	2021-03-10	Characterization of antimicrobial-resistant Escherichia coli causing urinary tract infections in dogs: Passive surveillance in Saskatchewan, Canada 2014 to 2018.	https://doi.org/10.1111/jvim.16103
@@ -1908,10 +1952,18 @@ low		Lancet Microbe	2021-03-02	Reporting practices for genomic epidemiology of t
 low		Lancet Microbe	2021-03-03	Histoplasmosis acquired in Alberta, Canada: an epidemiological and genomic study.	https://doi.org/10.1016/s2666-5247(20)30229-9
 low		Lancet Microbe	2021-03-04	Interferon antagonism by SARS-CoV-2: a functional study using reverse genetics.	https://doi.org/10.1016/s2666-5247(21)00027-6
 low		Lancet Microbe	2021-03-12	Perfect as the enemy of good: tracing transmissions with low-sensitivity tests to mitigate SARS-CoV-2 outbreaks.	https://doi.org/10.1016/s2666-5247(21)00004-5
+low		Lancet Microbe	2021-03-12	Surveillance of SARS-CoV-2 in Zimbabwe shows dominance of variants of concern	https://doi.org/10.1016/s2666-5247(21)00061-6
+low		Lancet Microbe	2021-03-20	Learning from COVID-19 to reimagine tuberculosis diagnosis	https://doi.org/10.1016/s2666-5247(21)00057-4
+low		Lancet Microbe	2021-03-23	Convalescent plasma from people vaccinated after COVID-19 infection	https://doi.org/10.1016/s2666-5247(21)00060-4
 low		Lancet Microbe	2021-03-23	Dynamics of SARS-CoV-2 neutralising antibody responses and duration of immunity: a longitudinal study.	https://doi.org/10.1016/s2666-5247(21)00025-2
 low		Lancet Microbe	2021-03-23	Leishmania donovani hybridisation and introgression in nature: a comparative genomic investigation.	https://doi.org/10.1016/s2666-5247(21)00028-8
 low		Lancet Microbe	2021-03-23	Long-term effects of early antiretroviral initiation on HIV reservoir markers: a longitudinal analysis of the MERLIN clinical study.	https://doi.org/10.1016/s2666-5247(21)00010-0
 low		Lancet Microbe	2021-03-25	Role of high-risk antibiotic use in incidence of health-care-associated Clostridioides difficile infection in Quebec, Canada: a population-level ecological study.	https://doi.org/10.1016/s2666-5247(21)00005-7
+low		Lancet Microbe	2021-03-30	Challenges of SARS-CoV-2 genomic surveillance in Africa	https://doi.org/10.1016/s2666-5247(21)00065-3
+low		Lancet Microbe	2021-03-30	Endogenous IFNβ expression predicts outcome in critical patients with COVID-19	https://doi.org/10.1016/s2666-5247(21)00063-x
+low		Lancet Microbe	2021-03-30	Potential benefit of convalescent plasma transfusions in immunocompromised patients with COVID-19	https://doi.org/10.1016/s2666-5247(21)00030-6
+low		Lancet Microbe	2021-03-30	Re-emergence of infectious diseases associated with the past	https://doi.org/10.1016/s2666-5247(21)00066-5
+low		Lancet Microbe	2021-03-30	Vaccine certificates: does the end justify the means?	https://doi.org/10.1016/s2666-5247(21)00067-7
 low		Lancet Microbe	2021-03-31	A method for detection of SARS-CoV-2 RNA in healthy human stool: a validation study.	https://doi.org/10.1016/s2666-5247(21)00059-8
 low		Life (Basel)	2021-03-12	Gut Microbial Composition and Predicted Functions Are Not Associated with Feather Pecking and Antagonistic Behavior in Laying Hens.	https://doi.org/10.3390/life11030235
 low		Life (Basel)	2021-03-16	Postoperative Complications Are Associated with Long-Term Changes in the Gut Microbiota Following Colorectal Cancer Surgery.	https://doi.org/10.3390/life11030246
@@ -2072,6 +2124,7 @@ low		Mikrochim Acta	2021-03-04	Poly(indole-5-carboxylic acid)/reduced graphene o
 low		Mob DNA	2021-03-01	The association of group IIB intron with integrons in hypersaline environments.	https://doi.org/10.1186/s13100-021-00234-2
 low		Mol Biol Evol	2021-03-03	Extensive Genome-Wide Phylogenetic Discordance Is Due to Incomplete Lineage Sorting and Not Ongoing Introgression in a Rapidly Radiated Bryophyte Genus	https://doi.org/10.1093/molbev/msab063
 low		Mol Biol Evol	2021-03-04	High-Altitude Adaptation: Mechanistic Insights from Integrated Genomics and Physiology	https://doi.org/10.1093/molbev/msab064
+low		Mol Biol Evol	2021-03-04	Publication of Masatoshi Nei’s Memoir “ My Life as a Molecular Evolutionist ”	https://doi.org/10.1093/molbev/msab058
 low		Mol Biol Evol	2021-03-08	The Antibiotic Dosage of Fastest Resistance Evolution: Gene Amplifications Underpinning the Inverted-U	https://doi.org/10.1093/molbev/msab025
 low		Mol Biol Evol	2021-03-09	Discovery of Ongoing Selective Sweeps within Anopheles Mosquito Populations Using Deep Learning.	https://doi.org/10.1093/molbev/msaa259
 low		Mol Biol Evol	2021-03-09	Evolution of Embryo Implantation Was Enabled by the Origin of Decidual Stromal Cells in Eutherian Mammals.	https://doi.org/10.1093/molbev/msaa274
@@ -2890,6 +2943,7 @@ low		Sci Rep	2021-03-31	Response of a continental fault basin to the global OAE1
 low		Sci Rep	2021-03-31	Third generation cephalosporins and piperacillin/tazobactam have distinct impacts on the microbiota of critically ill patients	https://doi.org/10.1038/s41598-021-85946-4
 low		Sci Total Environ	2021-03-01	Antibiotic resistance genes and mobile genetic elements in a rural river in Southeast China: Occurrence, seasonal variation and association with the antibiotics.	https://doi.org/10.1016/j.scitotenv.2021.146131
 low		Sci Total Environ	2021-03-01	Comprehensive analysis of microbial dynamics linked with the reduction of odorous compounds in a full-scale swine manure pit recharge system with recirculation of aerobically treated liquid fertilizer	https://doi.org/10.1016/j.scitotenv.2021.146122
+low		Sci Total Environ	2021-03-01	Gut bacteria communities differ between Gynaephora species endemic to different altitudes of the Tibetan Plateau	https://doi.org/10.1016/j.scitotenv.2021.146115
 low		Sci Total Environ	2021-03-01	Magnetic biochar production alters the molecular characteristics and biological response of pyrolysis volatile-derived water-soluble organic matter.	https://doi.org/10.1016/j.scitotenv.2021.146142
 low		Sci Total Environ	2021-03-02	Damage of anodic biofilms by high salinity deteriorates PAHs degradation in single-chamber microbial electrolysis cell reactor.	https://doi.org/10.1016/j.scitotenv.2021.145752
 low		Sci Total Environ	2021-03-02	Plant and soil microbial community responses to different water management strategies in an almond crop.	https://doi.org/10.1016/j.scitotenv.2021.146148
@@ -2912,6 +2966,7 @@ low		Sci Total Environ	2021-03-10	Heavy metal pollution in urban river sediment 
 low		Sci Total Environ	2021-03-10	Surface geochemical survey in the vicinity of decommissioned coal mine shafts.	https://doi.org/10.1016/j.scitotenv.2021.146385
 low		Sci Total Environ	2021-03-10	Understanding the effects of sulfur input on mercury methylation in rice paddy soils.	https://doi.org/10.1016/j.scitotenv.2021.146325
 low		Sci Total Environ	2021-03-10	Upgrading residues from wastewater and drinking water treatment plants as low-cost adsorbents to remove extracellular DNA and microorganisms carrying antibiotic resistance genes from treated effluents	https://doi.org/10.1016/j.scitotenv.2021.146364
+low		Sci Total Environ	2021-03-11	Corrigendum to “Particle-attached riverine bacteriome shifts in a pollutant-resistant and pathogenic community during a Mediterranean extreme storm event” [Sci. Total Environ. 732 (2020) 139047]	https://doi.org/10.1016/j.scitotenv.2021.146259
 low		Sci Total Environ	2021-03-11	Medium-term response of the natural grassland soil biota to multiwalled carbon nanotube contamination.	https://doi.org/10.1016/j.scitotenv.2021.146392
 low		Sci Total Environ	2021-03-11	N-(3-oxododecanoyl)-homoserine lactone disrupts intestinal barrier and induces systemic inflammation through perturbing gut microbiome in mice.	https://doi.org/10.1016/j.scitotenv.2021.146347
 low		Sci Total Environ	2021-03-11	Removal of antibiotic resistance genes and inactivation of antibiotic-resistant bacteria by oxidative treatments.	https://doi.org/10.1016/j.scitotenv.2021.146348
@@ -2971,6 +3026,7 @@ low		Science	2021-03-05	Parallel molecular mechanisms for enzyme temperature ada
 low		Science	2021-03-05	Redox-active antibiotics enhance phosphorus bioavailability	https://doi.org/10.1126/science.abd1515
 low		Science	2021-03-12	Debaryomyces is enriched in Crohn’s disease intestinal tissue and impairs healing in mice	https://doi.org/10.1126/science.abd0919
 low		Science	2021-03-18	Bacteriotherapy for the skin	https://doi.org/10.1126/science.371.6535.1217-b
+low		Science	2021-03-25	Diversity and functional landscapes in the microbiota of animals in the wild	https://doi.org/10.1126/science.abb5352
 low		Science	2021-03-26	The microbiome and human cancer	https://doi.org/10.1126/science.abc4552
 low		Seizure	2021-03-13	Gut-microbiota-directed strategies to treat epilepsy: clinical and experimental evidence.	https://doi.org/10.1016/j.seizure.2021.03.009
 low		Semin Immunopathol	2021-03-26	Intestinal eosinophils: multifaceted roles in tissue homeostasis and disease.	https://doi.org/10.1007/s00281-021-00851-2
@@ -3028,6 +3084,7 @@ low		Trends Microbiol	2021-03-15	Development of Phylodynamic Methods for Bacteri
 low		Trends Microbiol	2021-03-20	Interferon system deficiencies exacerbating severe pandemic virus infections.	https://doi.org/10.1016/j.tim.2021.03.001
 low		Trends Microbiol	2021-03-26	SARS-CoV-2: Cross-scale Insights from Ecology and Evolution.	https://doi.org/10.1016/j.tim.2021.03.013
 low		Trends Microbiol	2021-03-29	Likelihood of amyloid formation in COVID-19-induced ARDS.	https://doi.org/10.1016/j.tim.2021.03.008
+low		Trends Microbiol	2021-03-29	Myxococcus xanthus	https://doi.org/10.1016/j.tim.2021.03.006
 low		Trends Microbiol	2021-03-31	Enhancing Microbial Pollutant Degradation by Integrating Eco-Evolutionary Principles with Environmental Biotechnology.	https://doi.org/10.1016/j.tim.2021.03.002
 low		Trop Anim Health Prod	2021-03-31	Bovine mastitis prevention and control in the post-antibiotic era.	https://doi.org/10.1007/s11250-021-02680-9
 low		Tuberculosis (Edinb)	2021-03-26	Knockout of MRA_1916 in Mycobacterium tuberculosis H37Ra affects its growth, biofilm formation, survival in macrophages and in mice.	https://doi.org/10.1016/j.tube.2021.102079
@@ -4836,31 +4893,127 @@ low		iScience	2021-03-25	Regulation of splenic monocyte homeostasis and function
 low		iScience	2021-03-26	Hidden suppressive interactions are common in higher-order drug combinations.	https://doi.org/10.1016/j.isci.2021.102355
 low		iScience	2021-03-26	Identification and mechanistic analysis of an inhibitor of the CorC Mg2+ transporter.	https://doi.org/10.1016/j.isci.2021.102370
 low		iScience	2021-03-31	No particular genomic features underpin the dramatic economic consequences of 17th century plague epidemics in Italy.	https://doi.org/10.1016/j.isci.2021.102383
+low		mBio	2021-03-01	Development of Spike Receptor-Binding Domain Nanoparticles as a Vaccine Candidate against SARS-CoV-2 Infection in Ferrets	https://doi.org/10.1128/mbio.00230-21
+low		mBio	2021-03-01	Elucidating the Antiviral Mechanism of Different MARCH Factors	https://doi.org/10.1128/mbio.03264-20
+low		mBio	2021-03-01	Fusobacterium nucleatum Secretes Outer Membrane Vesicles and Promotes Intestinal Inflammation	https://doi.org/10.1128/mbio.02706-20
+low		mBio	2021-03-01	Genetically Engineered Live-Attenuated Middle East Respiratory Syndrome Coronavirus Viruses Confer Full Protection against Lethal Infection	https://doi.org/10.1128/mbio.00103-21
+low		mBio	2021-03-01	Introduction of Two Prolines and Removal of the Polybasic Cleavage Site Lead to Higher Efficacy of a Recombinant Spike-Based SARS-CoV-2 Vaccine in the Mouse Model	https://doi.org/10.1128/mbio.02648-20
+low		mBio	2021-03-01	Two Distinct Conformations in 34 FliF Subunits Generate Three Different Symmetries within the Flagellar MS-Ring	https://doi.org/10.1128/mbio.03199-20
+low		mBio	2021-03-01	What Is the Price of Science?	https://doi.org/10.1128/mbio.00117-21
 low		mBio	2021-03-02	A Mycobacterial Systems Resource for the Research Community.	https://doi.org/10.1128/mbio.02401-20
 low		mBio	2021-03-02	Chitosan and Chitin Deacetylase Activity Are Necessary for Development and Virulence of Ustilago maydis.	https://doi.org/10.1128/mbio.03419-20
 low		mBio	2021-03-02	Mycobacterium tuberculosis Toxin CpnT Is an ESX-5 Substrate and Requires Three Type VII Secretion Systems for Intracellular Secretion.	https://doi.org/10.1128/mbio.02983-20
 low		mBio	2021-03-02	ROP16-Mediated Activation of STAT6 Suppresses Host Cell Reactive Oxygen Species Production, Facilitating Type III Toxoplasma gondii Growth and Survival.	https://doi.org/10.1128/mbio.03305-20
 low		mBio	2021-03-02	The Principles of Antibody Therapy for Infectious Diseases with Relevance for COVID-19.	https://doi.org/10.1128/mbio.03372-20
 low		mBio	2021-03-03	In Vivo Competitions between Fibrobacter succinogenes, Ruminococcus flavefaciens, and Ruminoccus albus in a Gnotobiotic Sheep Model Revealed by Multi-Omic Analyses.	https://doi.org/10.1128/mbio.03533-20
+low		mBio	2021-03-08	A Small Molecule Coordinates Symbiotic Behaviors in a Host Organ	https://doi.org/10.1128/mbio.03637-20
+low		mBio	2021-03-08	Cell-Associated HIV-1 Unspliced-to-Multiply-Spliced RNA Ratio at 12 Weeks of ART Predicts Immune Reconstitution on Therapy	https://doi.org/10.1128/mbio.00099-21
+low		mBio	2021-03-08	Longitudinal Multi-omics and Microbiome Meta-analysis Identify an Asymptomatic Gingival State That Links Gingivitis, Periodontitis, and Aging	https://doi.org/10.1128/mbio.03281-20
+low		mBio	2021-03-08	Strain-Resolved Dynamics of the Lung Microbiome in Patients with Cystic Fibrosis	https://doi.org/10.1128/mbio.02863-20
+low		mBio	2021-03-08	Understanding the Basis of METH Mouth Using a Rodent Model of Methamphetamine Injection, Sugar Consumption, and Streptococcus mutans Infection	https://doi.org/10.1128/mbio.03534-20
+low		mBio	2021-03-08	Viral Rebound Kinetics Correlate with Distinct HIV Antibody Features	https://doi.org/10.1128/mbio.00170-21
 low		mBio	2021-03-09	A Novel Small RNA Promotes Motility and Virulence of Enterohemorrhagic Escherichia coli O157:H7 in Response to Ammonium.	https://doi.org/10.1128/mbio.03605-20
 low		mBio	2021-03-09	Malaria Parasite Schizont Egress Antigen-1 Plays an Essential Role in Nuclear Segregation during Schizogony.	https://doi.org/10.1128/mbio.03377-20
 low		mBio	2021-03-09	The Transcription Factor Pdr802 Regulates Titan Cell Formation and Pathogenicity of Cryptococcus neoformans.	https://doi.org/10.1128/mbio.03457-20
+low		mBio	2021-03-15	A Cyanobacterial Component Required for Pilus Biogenesis Affects the Exoproteome	https://doi.org/10.1128/mbio.03674-20
+low		mBio	2021-03-15	A PAS Protein Directs Metabolic Reprogramming during Cryptococcal Adaptation to Hypoxia	https://doi.org/10.1128/mbio.03602-20
+low		mBio	2021-03-15	Allelic Interference in Prion Replication Is Modulated by the Convertibility of the Interfering PrP C and Other Host-Specific Factors	https://doi.org/10.1128/mbio.03508-20
+low		mBio	2021-03-15	Central Nervous System (CNS) Viral Seeding by Mature Monocytes and Potential Therapies To Reduce CNS Viral Reservoirs in the cART Era	https://doi.org/10.1128/mbio.03633-20
+low		mBio	2021-03-15	Critical ACE2 Determinants of SARS-CoV-2 and Group 2B Coronavirus Infection and Replication	https://doi.org/10.1128/mbio.03149-20
+low		mBio	2021-03-15	Cryo-Electron Tomography of the Herpesvirus Procapsid Reveals Interactions of the Portal with the Scaffold and a Shift on Maturation	https://doi.org/10.1128/mbio.03575-20
+low		mBio	2021-03-15	Environmental Candida auris and the Global Warming Emergence Hypothesis	https://doi.org/10.1128/mbio.00360-21
+low		mBio	2021-03-15	Environmental Isolation of Candida auris from the Coastal Wetlands of Andaman Islands, India	https://doi.org/10.1128/mbio.03181-20
+low		mBio	2021-03-15	Erratum for Patin et al., “The Role of the Gut Microbiome in Resisting Norovirus Infection as Revealed by a Human Challenge Study”	https://doi.org/10.1128/mbio.00285-21
+low		mBio	2021-03-15	Extent of Cytomegalovirus Replication in the Human Host Depends on Variations of the HLA-E/UL40 Axis	https://doi.org/10.1128/mbio.02996-20
+low		mBio	2021-03-15	Inter- and Intra-Annual Bacterioplankton Community Patterns in a Deepwater Sub-Arctic Region: Persistent High Background Abundance of Putative Oil Degraders	https://doi.org/10.1128/mbio.03701-20
+low		mBio	2021-03-15	No Light, No Germination: Excitation of the Rhodospirillum centenum Photosynthetic Apparatus Is Necessary and Sufficient for Cyst Germination	https://doi.org/10.1128/mbio.03619-20
+low		mBio	2021-03-15	One versus Many: Polymicrobial Communities and the Cystic Fibrosis Airway	https://doi.org/10.1128/mbio.00006-21
+low		mBio	2021-03-15	Quorum Sensing in Streptococcus mutans Regulates Production of Tryglysin, a Novel RaS-RiPP Antimicrobial Compound	https://doi.org/10.1128/mbio.02688-20
+low		mBio	2021-03-15	Synthetic DNA Delivery of an Optimized and Engineered Monoclonal Antibody Provides Rapid and Prolonged Protection against Experimental Gonococcal Infection	https://doi.org/10.1128/mbio.00242-21
+low		mBio	2021-03-15	The Predicted Mannosyltransferase GT69-2 Antagonizes RFW-1 To Regulate Cell Fusion in Neurospora crassa	https://doi.org/10.1128/mbio.00307-21
+low		mBio	2021-03-15	Unraveling Caspofungin Resistance in Cryptococcus neoformans	https://doi.org/10.1128/mbio.00156-21
+low		mBio	2021-03-16	Evolutionary Divergence in DNA Damage Responses among Fungi	https://doi.org/10.1128/mbio.03348-20
+low		mBio	2021-03-22	Adaptation by Ancient Horizontal Acquisition of Butyrate Metabolism Genes in Aggregatibacter actinomycetemcomitans	https://doi.org/10.1128/mbio.03581-20
+low		mBio	2021-03-22	Biofilm Development on Urinary Catheters Promotes the Appearance of Viable but Nonculturable Bacteria	https://doi.org/10.1128/mbio.03584-20
+low		mBio	2021-03-22	Casting Light on the Adaptation Mechanisms and Evolutionary History of the Widespread Sumerlaeota	https://doi.org/10.1128/mbio.00350-21
+low		mBio	2021-03-22	Compartmentalization of Melanin Biosynthetic Enzymes Contributes to Self-Defense against Intermediate Compound Scytalone in Botrytis cinerea	https://doi.org/10.1128/mbio.00007-21
+low		mBio	2021-03-22	Effect of HIV/HAART and Other Clinical Variables on the Oral Mycobiome Using Multivariate Analyses	https://doi.org/10.1128/mbio.00294-21
+low		mBio	2021-03-22	Erratum for Hagan et al., “Women Are Underrepresented and Receive Differential Outcomes at ASM Journals: a Six-Year Retrospective Analysis”	https://doi.org/10.1128/mbio.00355-21
+low		mBio	2021-03-22	Insights into the Relationship between Cobamide Synthase and the Cell Membrane	https://doi.org/10.1128/mbio.00215-21
+low		mBio	2021-03-22	Molecular Basis for Bordetella pertussis Interference with Complement, Coagulation, Fibrinolytic, and Contact Activation Systems: the Cryo-EM Structure of the Vag8-C1 Inhibitor Complex	https://doi.org/10.1128/mbio.02823-20
+low		mBio	2021-03-22	Noncanonical Transmission of a Measles Virus Vaccine Strain from Neurons to Astrocytes	https://doi.org/10.1128/mbio.00288-21
+low		mBio	2021-03-22	The Lst Sialyltransferase of Neisseria gonorrhoeae Can Transfer Keto-Deoxyoctanoate as the Terminal Sugar of Lipooligosaccharide: a Glyco-Achilles Heel That Provides a New Strategy for Vaccines to Pre	https://doi.org/10.1128/mbio.03666-20
+low		mBio	2021-03-22	The Novel P II -Interacting Protein PirA Controls Flux into the Cyanobacterial Ornithine-Ammonia Cycle	https://doi.org/10.1128/mbio.00229-21
+low		mBio	2021-03-22	The Penicillin-Binding Protein PbpP Is a Sensor of β-Lactams and Is Required for Activation of the Extracytoplasmic Function σ Factor σ P in Bacillus thuringiensis	https://doi.org/10.1128/mbio.00179-21
+low		mBio	2021-03-22	Whole-Genome Transformation Promotes tRNA Anticodon Suppressor Mutations under Stress	https://doi.org/10.1128/mbio.03649-20
+low		mBio	2021-03-27	A Pseudomonas aeruginosa Antimicrobial Affects the Biogeography but Not Fitness of Staphylococcus aureus during Coculture	https://doi.org/10.1128/mbio.00047-21
+low		mBio	2021-03-27	Cooperation between Different CRISPR-Cas Types Enables Adaptation in an RNA-Targeting System	https://doi.org/10.1128/mbio.03338-20
+low		mBio	2021-03-27	Detection of Pathogens and Regulation of Immunity by the Caenorhabditis elegans Nervous System	https://doi.org/10.1128/mbio.02301-20
+low		mBio	2021-03-27	Dynamic Dissection of the Endocytosis of Porcine Epidemic Diarrhea Coronavirus Cooperatively Mediated by Clathrin and Caveolae as Visualized by Single-Virus Tracking	https://doi.org/10.1128/mbio.00256-21
+low		mBio	2021-03-27	Metabolomics Reveal Potential Natural Substrates of AcrB in Escherichia coli and Salmonella enterica Serovar Typhimurium	https://doi.org/10.1128/mbio.00109-21
+low		mBio	2021-03-27	Mycobacterium abscessus Strain Morphotype Determines Phage Susceptibility, the Repertoire of Therapeutically Useful Phages, and Phage Resistance	https://doi.org/10.1128/mbio.03431-20
+low		mBio	2021-03-27	The DnaK Chaperone System Buffers the Fitness Cost of Antibiotic Resistance Mutations in Mycobacteria	https://doi.org/10.1128/mbio.00123-21
+low		mBio	2021-03-30	Atomic Structure of the Trichomonas vaginalis Double-Stranded RNA Virus 2	https://doi.org/10.1128/mbio.02924-20
+low		mBio	2021-03-30	Bradyrhizobium diazoefficiens Requires Chemical Chaperones To Cope with Osmotic Stress during Soybean Infection	https://doi.org/10.1128/mbio.00390-21
+low		mBio	2021-03-30	Cryptococcus neoformans - Infected Macrophages Release Proinflammatory Extracellular Vesicles: Insight into Their Components by Multi-omics	https://doi.org/10.1128/mbio.00279-21
+low		mBio	2021-03-30	Functional Anatomy of the Trimer Apex Reveals Key Hydrophobic Constraints That Maintain the HIV-1 Envelope Spike in a Closed State	https://doi.org/10.1128/mbio.00090-21
+low		mBio	2021-03-30	Ketogenic Diets Induced Glucose Intolerance and Lipid Accumulation in Mice with Alterations in Gut Microbiota and Metabolites	https://doi.org/10.1128/mbio.03601-20
 low		mBio	2021-03-30	Multidisciplinary Approaches Identify Compounds that Bind to Human ACE2 or SARS-CoV-2 Spike Protein as Candidates to Block SARS-CoV-2-ACE2 Receptor Interactions.	https://doi.org/10.1128/mbio.03681-20
+low		mBio	2021-03-30	Regulation of the Mitochondrion-Fatty Acid Axis for the Metabolic Reprogramming of Chlamydia trachomatis during Treatment with β-Lactam Antimicrobials	https://doi.org/10.1128/mbio.00023-21
+low		mBio	2021-03-30	Species-Specific Deamidation of RIG-I Reveals Collaborative Action between Viral and Cellular Deamidases in HSV-1 Lytic Replication	https://doi.org/10.1128/mbio.00115-21
+low		mSphere	2021-03-05	A Point Mutation in the Transcriptional Repressor PerR Results in a Constitutive Oxidative Stress Response in Clostridioides difficile 630Δ erm	https://doi.org/10.1128/msphere.00091-21
+low		mSphere	2021-03-05	A Spontaneous rapZ Mutant Impairs Infectivity of Lytic Bacteriophage vB_EcoM_JS09 against Enterotoxigenic Escherichia coli	https://doi.org/10.1128/msphere.01286-20
+low		mSphere	2021-03-05	Comparative Genomics Reveals Prophylactic and Catabolic Capabilities of Actinobacteria within the Fungus-Farming Termite Symbiosis	https://doi.org/10.1128/msphere.01233-20
+low		mSphere	2021-03-05	Evaluating the Antimicrobial Properties of Commercial Hand Sanitizers	https://doi.org/10.1128/msphere.00062-21
+low		mSphere	2021-03-05	Genomic Epidemiology of CC30 Methicillin-Resistant Staphylococcus aureus Strains from Argentina Reveals Four Major Clades with Distinctive Genetic Features	https://doi.org/10.1128/msphere.01297-20
+low		mSphere	2021-03-05	High-Throughput Screen for Inhibitors of the Type IV Pilus Assembly ATPase PilB	https://doi.org/10.1128/msphere.00129-21
+low		mSphere	2021-03-05	Protein Interactomes of Streptococcus mutans YidC1 and YidC2 Membrane Protein Insertases Suggest SRP Pathway-Independent- and -Dependent Functions, Respectively	https://doi.org/10.1128/msphere.01308-20
+low		mSphere	2021-03-09	Comparative Study of the Susceptibility to Oxidative Stress between Two Types of Mycobacterium bovis BCG Tokyo 172	https://doi.org/10.1128/msphere.00111-21
+low		mSphere	2021-03-09	Original Antigenic Sin: the Downside of Immunological Memory and Implications for COVID-19	https://doi.org/10.1128/msphere.00056-21
+low		mSphere	2021-03-10	GraXRS-Dependent Resistance of Staphylococcus aureus to Human Osteoarthritic Synovial Fluid	https://doi.org/10.1128/msphere.00143-21
+low		mSphere	2021-03-10	Mapping Gene-by-Gene Single-Nucleotide Variation in 8,535 Mycobacterium tuberculosis Genomes: a Resource To Support Potential Vaccine and Drug Development	https://doi.org/10.1128/msphere.01224-20
+low		mSphere	2021-03-10	Pathogenesis Study of Enterovirus 71 Using a Novel Human SCARB2 Knock-In Mouse Model	https://doi.org/10.1128/msphere.01048-20
+low		mSphere	2021-03-10	The ABC-Type Efflux Pump MacAB Is Involved in Protection of Serratia marcescens against Aminoglycoside Antibiotics, Polymyxins, and Oxidative Stress	https://doi.org/10.1128/msphere.00033-21
+low		mSphere	2021-03-16	Erratum for Gomez et al., “Plasticity in the Human Gut Microbiome Defies Evolutionary Constraints”	https://doi.org/10.1128/msphere.00168-21
+low		mSphere	2021-03-16	Microbial Diversity and Mercury Methylation Activity in Periphytic Biofilms at a Run-of-River Hydroelectric Dam and Constructed Wetlands	https://doi.org/10.1128/msphere.00021-21
+low		mSphere	2021-03-16	Stage-Specific De Novo Synthesis of Very-Long-Chain Dihydroceramides Confers Dormancy to Entamoeba Parasites	https://doi.org/10.1128/msphere.00174-21
+low		mSphere	2021-03-16	Staphylococcus aureus Responds to Physiologically Relevant Temperature Changes by Altering Its Global Transcript and Protein Profile	https://doi.org/10.1128/msphere.01303-20
+low		mSphere	2021-03-16	Streptococcus suis MsmK: Novel Cell Division Protein Interacting with FtsZ and Maintaining Cell Shape	https://doi.org/10.1128/msphere.00119-21
 low		mSphere	2021-03-17	Photochromic Fluorophores Enable Imaging of Lowly Expressed Proteins in the Autofluorescent Fungus Candida albicans.	https://doi.org/10.1128/msphere.00146-21
 low		mSphere	2021-03-17	mSphere of Influence: Courage and Resilience in Life and Science.	https://doi.org/10.1128/msphere.00200-21
+low		mSphere	2021-03-23	An Assessment of Siderophore Production, Mucoviscosity, and Mouse Infection Models for Defining the Virulence Spectrum of Hypervirulent Klebsiella pneumoniae	https://doi.org/10.1128/msphere.00045-21
+low		mSphere	2021-03-23	Bovine Immune Response to Vaccination and Infection with Leptospira borgpetersenii Serovar Hardjo	https://doi.org/10.1128/msphere.00988-20
 low		mSphere	2021-03-24	Cryptococcus neoformans Coinfection Dampens the TNF-α Response in HIV-1-Infected Human THP-1 Macrophages.	https://doi.org/10.1128/msphere.00213-21
+low		mSphere	2021-03-24	Dissecting Individual Interactions between Pathogenic and Commensal Bacteria within a Multispecies Gut Microbial Community	https://doi.org/10.1128/msphere.00013-21
+low		mSphere	2021-03-31	Additional Feeding Reveals Differences in Immune Recognition and Growth of Plasmodium Parasites in the Mosquito Host	https://doi.org/10.1128/msphere.00136-21
 low		mSphere	2021-03-31	Escherichia coli Nissle 1917 Enhances Innate and Adaptive Immune Responses in a Ciprofloxacin-Treated Defined-Microbiota Piglet Model of Human Rotavirus Infection.	https://doi.org/10.1128/msphere.00074-21
 low		mSphere	2021-03-31	Expanding the Known Repertoire of C-Type Lectin Receptors Binding to Toxoplasma gondii Oocysts Using a Modified High-Resolution Immunofluorescence Assay.	https://doi.org/10.1128/msphere.01341-20
+low		mSphere	2021-03-31	LuxR Solos from Environmental Fluorescent Pseudomonads	https://doi.org/10.1128/msphere.01322-20
+low		mSphere	2021-03-31	Stability of SARS-CoV-2 Spike G614 Variant Surpasses That of the D614 Variant after Cold Storage	https://doi.org/10.1128/msphere.00104-21
 low		mSphere	2021-03-31	mSphere of Influence: Of Mice, Men, and Microbes-How Well Do Experimental Models Recapitulate Human Infection?	https://doi.org/10.1128/msphere.00228-21
 low		mSphere	2021-03-31	mSphere of Influence: Viruses-Pathogens or Expert Cell Biologists?	https://doi.org/10.1128/msphere.00241-21
+low		mSystems	2021-03-01	Calf Diarrhea Caused by Prolonged Expansion of Autochthonous Gut Enterobacteriaceae and Their Lytic Bacteriophages	https://doi.org/10.1128/msystems.00816-20
 low		mSystems	2021-03-02	Air versus Water Chilling of Chicken: a Pilot Study of Quality, Shelf-Life, Microbial Ecology, and Economics.	https://doi.org/10.1128/msystems.00912-20
 low		mSystems	2021-03-02	High-Throughput Wastewater SARS-CoV-2 Detection Enables Forecasting of Community Infection Dynamics in San Diego County.	https://doi.org/10.1128/msystems.00045-21
 low		mSystems	2021-03-02	Nutraceuticals Induced Changes in the Broiler Gastrointestinal Tract Microbiota.	https://doi.org/10.1128/msystems.01124-20
 low		mSystems	2021-03-02	Sputum Proteome Signatures of Mechanically Ventilated Intensive Care Unit Patients Distinguish Samples with or without Anti-pneumococcal Activity.	https://doi.org/10.1128/msystems.00702-20
+low		mSystems	2021-03-08	Proteome Regulation Patterns Determine Escherichia coli Wild-Type and Mutant Phenotypes	https://doi.org/10.1128/msystems.00625-20
 low		mSystems	2021-03-09	Elucidation of the Pathogenicity-Associated Regulatory Network in Xanthomonas oryzae pv. oryzae.	https://doi.org/10.1128/msystems.00789-20
 low		mSystems	2021-03-09	Tonsillar Microbiota: a Cross-Sectional Study of Patients with Chronic Tonsillitis or Tonsillar Hypertrophy.	https://doi.org/10.1128/msystems.01302-20
+low		mSystems	2021-03-15	Common Presence of Phototrophic Gemmatimonadota in Temperate Freshwater Lakes	https://doi.org/10.1128/msystems.01241-20
+low		mSystems	2021-03-15	Comparison of Transcriptional Responses and Metabolic Alterations in Three Multidrug-Resistant Model Microorganisms, Staphylococcus aureus ATCC BAA-39, Escherichia coli ATCC BAA-196, and Acinetobacter	https://doi.org/10.1128/msystems.01293-20
+low		mSystems	2021-03-15	Maternal Emulsifier P80 Intake Induces Gut Dysbiosis in Offspring and Increases Their Susceptibility to Colitis in Adulthood	https://doi.org/10.1128/msystems.01337-20
+low		mSystems	2021-03-15	Mitochondrion-Dependent Apoptosis Is Essential for Rickettsia parkeri Infection and Replication in Vector Cells	https://doi.org/10.1128/msystems.01209-20
+low		mSystems	2021-03-15	Patient and Microbial Genomic Factors Associated with Carbapenem-Resistant Klebsiella pneumoniae Extraintestinal Colonization and Infection	https://doi.org/10.1128/msystems.00177-21
+low		mSystems	2021-03-15	Presence of Bromotyrosine Alkaloids in Marine Sponges Is Independent of Metabolomic and Microbiome Architectures	https://doi.org/10.1128/msystems.01387-20
 low		mSystems	2021-03-16	High-Fiber, Whole-Food Dietary Intervention Alters the Human Gut Microbiome but Not Fecal Short-Chain Fatty Acids.	https://doi.org/10.1128/msystems.00115-21
 low		mSystems	2021-03-16	The Sorghum bicolor Root Exudate Sorgoleone Shapes Bacterial Communities and Delays Network Formation.	https://doi.org/10.1128/msystems.00749-20
+low		mSystems	2021-03-22	A Small Cysteine-Free Protein Acts as a Novel Regulator of Fungal Insect-Pathogenic Lifecycle and Genomic Expression	https://doi.org/10.1128/msystems.00098-21
+low		mSystems	2021-03-22	Fungal and Bacterial Loads: Noninvasive Inflammatory Bowel Disease Biomarkers for the Clinical Setting	https://doi.org/10.1128/msystems.01277-20
+low		mSystems	2021-03-23	GAUGE-Annotated Microbial Transcriptomic Data Facilitate Parallel Mining and High-Throughput Reanalysis To Form Data-Driven Hypotheses	https://doi.org/10.1128/msystems.01305-20
+low		mSystems	2021-03-23	Linking Bacterial-Fungal Relationships to Microbial Diversity and Soil Nutrient Cycling	https://doi.org/10.1128/msystems.01052-20
+low		mSystems	2021-03-27	Bridging Rare and Abundant Bacteria with Ecosystem Multifunctionality in Salinized Agricultural Soils: from Community Diversity to Environmental Adaptation	https://doi.org/10.1128/msystems.01221-20
+low		mSystems	2021-03-27	Global Transcriptional Regulators Fine-Tune the Translational and Metabolic Efficiency for Optimal Growth of Escherichia coli	https://doi.org/10.1128/msystems.00001-21
 low		medRxiv	2021-03-03	Impact of azithromycin mass drug administration on the antibiotic-resistant gut microbiome: a randomized, controlled trial	https://www.medrxiv.org/content/10.1101/2021.03.02.20215632
 low		medRxiv	2021-03-08	Microbiota of Chronic Prostatitis/Chronic Pelvic Pain Syndrome are Distinct from Interstitial Cystitis/Bladder Pain Syndrome	https://www.medrxiv.org/content/10.1101/2021.03.04.21252926
 low		medRxiv	2021-03-09	Rationale, protocol and baseline characteristics of the metabolome, microbiome, and dietary salt intervention study (MetaSalt)	https://www.medrxiv.org/content/10.1101/2021.03.06.21252976
@@ -4878,10 +5031,14 @@ maybe	high	bioRxiv	2021-03-01	Identify phage hosts from metaviromic short reads 
 maybe	high	bioRxiv	2021-03-02	HiCzin: Normalizing metagenomic Hi-C data and detecting spurious contacts using zero-inflated negative binomial regression	https://www.biorxiv.org/content/10.1101/2021.03.01.433489
 maybe	high	bioRxiv	2021-03-12	Deeplasmid: Deep learning accurately separates plasmids from bacterial chromosomes	https://www.biorxiv.org/content/10.1101/2021.03.11.434936
 maybe	high	bioRxiv	2021-03-23	HiCBin: Binning metagenomic contigs and recovering metagenome-assembled genomes using Hi-C contact maps	https://www.biorxiv.org/content/10.1101/2021.03.22.436521
+maybe	low	Antimicrob Agents Chemother	2021-03-09	Integrative and Conjugative Element-Mediated Azithromycin Resistance in Multidrug-Resistant Salmonella enterica Serovar Albany	https://doi.org/10.1128/aac.02634-20
 maybe	low	Bioresour Technol	2021-03-03	Thermophilic rather than mesophilic sludge anaerobic digesters possess lower antibiotic resistant genes abundance.	https://doi.org/10.1016/j.biortech.2021.124924
 maybe	low	Genome Biol	2021-03-30	Microbiome meta-analysis and cross-disease comparison enabled by the SIAMCAT machine learning toolbox	https://doi.org/10.1186/s13059-021-02306-1
 maybe	low	Genome Biol	2021-03-31	Homopolish: a method for the removal of systematic errors in nanopore sequencing by homologous polishing	https://doi.org/10.1186/s13059-021-02282-6
+maybe	low	Int J Antimicrob Agents	2021-03-28	Natural factories that manufacture antimicrobial resistance genes: quadruple blaGES–carrying plasmids in Aeromonas and Pseudomonas species	https://doi.org/10.1016/j.ijantimicag.2021.106327
+maybe	low	J Glob Antimicrob Resist	2021-03-01	Colistin-resistance mcr genes in Klebsiella pneumoniae from companion animals	https://doi.org/10.1016/j.jgar.2021.02.023
 maybe	low	J Glob Antimicrob Resist	2021-03-01	Genomic data reveals the emergence of an IncQ1 small plasmid carrying blaKPC-2 in Escherichia coli of the pandemic sequence type 648.	https://doi.org/10.1016/j.jgar.2021.02.014
+maybe	low	J Glob Antimicrob Resist	2021-03-07	Genome analysis of Enterobacter hormaechei identified ISEcp1 in association with blaCTX-M-236, a new blaCTX-M variant, located both in the chromosome and a plasmid	https://doi.org/10.1016/j.jgar.2021.02.026
 maybe	low	Microorganisms	2021-03-04	Biases in Viral Metagenomics-Based Detection, Cataloguing and Quantification of Bacteriophage Genomes in Human Faeces, a Review.	https://doi.org/10.3390/microorganisms9030524
 maybe	low	Nat Microbiol	2021-03-22	Inter-microbial relations shape the preterm gut	https://doi.org/10.1038/s41564-021-00883-2
 maybe	low	Nat Microbiol	2021-03-29	The art of the steal	https://doi.org/10.1038/s41564-021-00886-z
@@ -4889,3 +5046,6 @@ maybe	low	Sci Data	2021-03-02	Compilation of longitudinal microbiota data and ho
 maybe	low	Yi Chuan	2021-03-16	Research progress of prophages.	https://doi.org/10.16288/j.yczz.20-355
 maybe	low	bioRxiv	2021-03-03	High molecular weight DNA extraction strategies for long-read sequencing of complex metagenomes	https://www.biorxiv.org/content/10.1101/2021.03.03.433801
 maybe	low	bioRxiv	2021-03-16	Leakiness at the human-animal interface in Southeast Asia and implications for the spread of antibiotic resistance	https://www.biorxiv.org/content/10.1101/2021.03.15.435134
+maybe	low	mBio	2021-03-27	The Prophage and Plasmid Mobilome as a Likely Driver of Mycobacterium abscessus Diversity	https://doi.org/10.1128/mbio.03441-20
+maybe	low	mSystems	2021-03-15	Breast Milk Virome and Bacterial Microbiome Resilience in Kenyan Women Living with HIV	https://doi.org/10.1128/msystems.01079-20
+maybe	low	mSystems	2021-03-15	Uncultivated Viral Populations Dominate Estuarine Viromes on the Spatiotemporal Scale	https://doi.org/10.1128/msystems.01020-20
