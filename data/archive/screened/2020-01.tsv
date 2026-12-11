@@ -1,5 +1,6 @@
 stage1	final	source	date	title	url
 core	core	bioRxiv	2020-01-14	SCAPP: An algorithm for improved plasmid assembly in metagenomes	https://www.biorxiv.org/content/10.1101/2020.01.12.903252
+core	low	Microb Genom	2020-01-31	The characterization of mobile colistin resistance (mcr) genes among 33 000 Salmonella enterica genomes from routine public health surveillance in England	https://doi.org/10.1099/mgen.0.000331
 high	core	Nat Commun	2020-01-15	Acquisition, transmission and strain diversity of human gut-colonizing crAss-like phages	https://doi.org/10.1038/s41467-019-14103-3
 high	core	Nat Commun	2020-01-17	Virulent coliphages in 1-year-old children fecal samples are fewer, but more infectious than temperate coliphages	https://doi.org/10.1038/s41467-019-14042-z
 high	high	BMC Genomics	2020-01-06	Genome sequence of Pseudomonas aeruginosa PAO1161, a PAO1 derivative with the ICEPae1161 integrative and conjugative element.	https://doi.org/10.1186/s12864-019-6378-6
@@ -33,6 +34,8 @@ high	high	bioRxiv	2020-01-23	InStrain enables population genomic analysis from m
 high	high	bioRxiv	2020-01-29	Delivery mode impacts newborn gut colonization efficiency	https://www.biorxiv.org/content/10.1101/2020.01.29.919993
 high	high	bioRxiv	2020-01-29	Industrialization is associated with elevated rates of horizontal gene transfer in the human microbiome	https://www.biorxiv.org/content/10.1101/2020.01.28.922104
 high	high	bioRxiv	2020-01-31	Microbial trend analysis for common dynamic trend, group comparison and classification in longitudinal microbiome study	https://www.biorxiv.org/content/10.1101/2020.01.30.926824
+high	high	mSphere	2020-01-07	IS 26 Family Members IS 257 and IS 1216 Also Form Cointegrates by Copy-In and Targeted Conservative Routes	https://doi.org/10.1128/msphere.00811-19
+high	high	mSphere	2020-01-28	Mouse Genetic Background Affects Transfer of an Antibiotic Resistance Plasmid in the Gastrointestinal Tract	https://doi.org/10.1128/msphere.00847-19
 high	low	Appl Environ Microbiol	2020-01-21	A Plasmid-Encoded Putative Glycosyltransferase Is Involved in Hop Tolerance and Beer Spoilage in Lactobacillus brevis.	https://doi.org/10.1128/aem.02268-19
 high	low	Appl Environ Microbiol	2020-01-21	Multiple Megaplasmids Confer Extremely High Levels of Metal Tolerance in Alteromonas Strains.	https://doi.org/10.1128/aem.01831-19
 high	low	Biomed Res Int	2020-01-31	Truncated Class 1 Integron Gene Cassette Arrays Contribute to Antimicrobial Resistance of Diarrheagenic Escherichia coli.	https://doi.org/10.1155/2020/4908189
@@ -80,6 +83,9 @@ high	low	bioRxiv	2020-01-24	Plasmid diversity among genetically related  Klebsie
 high	low	bioRxiv	2020-01-27	Computational front end to diverse therapeutic phage cocktails	https://www.biorxiv.org/content/10.1101/2020.01.26.918771
 high	low	bioRxiv	2020-01-28	Warming-enhanced priority effects at population and community levels in aquatic bacteria	https://www.biorxiv.org/content/10.1101/2020.01.27.921726
 high	low	bioRxiv	2020-01-29	Polarization of microbial communities between competitive and cooperative metabolism	https://www.biorxiv.org/content/10.1101/2020.01.28.922583
+high	low	mSphere	2020-01-07	Dissemination of the bla NDM-5 Gene via IncX3-Type Plasmid among Enterobacteriaceae in Children	https://doi.org/10.1128/msphere.00699-19
+high	low	mSphere	2020-01-28	Role of Horizontal Gene Transfer in the Development of Multidrug Resistance in Haemophilus influenzae	https://doi.org/10.1128/msphere.00969-19
+high	low	mSystems	2020-01-20	MICOM: Metagenome-Scale Modeling To Infer Metabolic Interactions in the Gut Microbiota	https://doi.org/10.1128/msystems.00606-19
 low		3 Biotech	2020-01-07	Complete genome sequence of Bifidobacterium adolescentis P2P3, a human gut bacterium possessing strong resistant starch-degrading activity.	https://doi.org/10.1007/s13205-019-2019-7
 low		3 Biotech	2020-01-20	Impact of fecal microbiota transplantation on TGF-β1/Smads/ERK signaling pathway of endotoxic acute lung injury in rats.	https://doi.org/10.1007/s13205-020-2062-4
 low		3 Biotech	2020-01-30	Data mining of metagenomes to find novel enzymes: a non-computationally intensive method.	https://doi.org/10.1007/s13205-019-2044-6
@@ -582,25 +588,38 @@ low		Clin Microbiol Infect	2020-01-01	Seroprevalence of Aspergillus IgG and dise
 low		Clin Microbiol Infect	2020-01-02	An update on Toscana virus distribution, genetics, medical and diagnostic aspects.	https://doi.org/10.1016/j.cmi.2019.12.015
 low		Clin Microbiol Infect	2020-01-03	Age distribution of human papillomavirus infection and neutralizing antibodies in healthy Chinese women aged 18-45 years enrolled in a clinical trial.	https://doi.org/10.1016/j.cmi.2019.12.010
 low		Clin Microbiol Infect	2020-01-03	Environmental shedding of toxigenic Clostridioides difficile by asymptomatic carriers: A prospective observational study.	https://doi.org/10.1016/j.cmi.2019.12.011
+low		Clin Microbiol Infect	2020-01-05	An open call to join the CMI editorial team: editor in clinical microbiology	https://doi.org/10.1016/j.cmi.2019.12.019
+low		Clin Microbiol Infect	2020-01-05	Erratum to “Intensive care management of influenza-associated pulmonary aspergillosis” [Clin microbiol infect 25 (12) (2019) 1501–1509]	https://doi.org/10.1016/j.cmi.2019.12.022
+low		Clin Microbiol Infect	2020-01-05	Syndromic panels or ‘panel syndrome’? A perspective through the lens of respiratory tract infections	https://doi.org/10.1016/j.cmi.2019.12.018
 low		Clin Microbiol Infect	2020-01-07	Bone and joint infections of the hand.	https://doi.org/10.1016/j.cmi.2019.12.007
 low		Clin Microbiol Infect	2020-01-09	Candida blankii: an emerging yeast in an outbreak of fungaemia in neonates in Delhi, India.	https://doi.org/10.1016/j.cmi.2020.01.001
+low		Clin Microbiol Infect	2020-01-09	It takes two to tango: two Aeromonas isolates combine virulence and multidrug resistance in flap infection following leech therapy	https://doi.org/10.1016/j.cmi.2019.12.021
 low		Clin Microbiol Infect	2020-01-09	The incidence and seasonal variation of necrotizing fasciitis in Korea: a nationwide cross-sectional study.	https://doi.org/10.1016/j.cmi.2020.01.002
+low		Clin Microbiol Infect	2020-01-09	Using AUC/MIC to guide vancomycin dosing: ready for prime time?	https://doi.org/10.1016/j.cmi.2019.12.023
 low		Clin Microbiol Infect	2020-01-10	Community-acquired bacterial meningitis in adults: in-hospital prognosis, long-term disability and determinants of outcome in a multicentre prospective cohort.	https://doi.org/10.1016/j.cmi.2019.12.020
+low		Clin Microbiol Infect	2020-01-11	Antibiotics against poliovirus carriage: an additional tool in the polio endgame?	https://doi.org/10.1016/j.cmi.2020.01.005
 low		Clin Microbiol Infect	2020-01-11	Impact of BD Kiestra InoqulA streaking patterns on colony isolation and turnaround time of methicillin-resistant Staphylococcus aureus and carbapenem-resistant Enterobacterale surveillance samples.	https://doi.org/10.1016/j.cmi.2020.01.006
 low		Clin Microbiol Infect	2020-01-11	Influenza increases invasive meningococcal disease risk in temperate countries.	https://doi.org/10.1016/j.cmi.2020.01.004
 low		Clin Microbiol Infect	2020-01-20	Assessment of prevalence and load of torquetenovirus viraemia in a large cohort of healthy blood donors.	https://doi.org/10.1016/j.cmi.2020.01.011
+low		Clin Microbiol Infect	2020-01-20	Duration of antibiotic therapy for Staphylococcus aureus bacteraemia: the long and the short of it	https://doi.org/10.1016/j.cmi.2020.01.003
 low		Clin Microbiol Infect	2020-01-20	Elevated plasma YKL-40 and risk of infectious disease: a prospective study of 94665 individuals from the general population.	https://doi.org/10.1016/j.cmi.2020.01.010
+low		Clin Microbiol Infect	2020-01-20	Erratum to ‘When not to start antibiotics: avoiding antibiotic overuse in the intensive care unit’ [Clin Microbiol Infect 26 (1) (January 2020) 35–40]	https://doi.org/10.1016/j.cmi.2020.01.016
 low		Clin Microbiol Infect	2020-01-20	Evaluation of the Biofire FilmArray meningitis/encephalitis assay for the detection of Cryptococcus neoformans/gattii.	https://doi.org/10.1016/j.cmi.2020.01.007
 low		Clin Microbiol Infect	2020-01-20	Global prevalence of latent toxoplasmosis in pregnant women: a systematic review and meta-analysis.	https://doi.org/10.1016/j.cmi.2020.01.008
 low		Clin Microbiol Infect	2020-01-20	Inter-technique variability between antimicrobial susceptibility testing methods affects clinical classification of cefuroxime in strains close to breakpoint.	https://doi.org/10.1016/j.cmi.2019.12.024
 low		Clin Microbiol Infect	2020-01-20	Prospective multicentre study of rectal carriage of multidrug-resistant Enterobacteriaceae among health-care workers in Spain.	https://doi.org/10.1016/j.cmi.2020.01.015
+low		Clin Microbiol Infect	2020-01-20	The devil is in the details: observational study finds better outcomes for uncomplicated cystitis treated with fluoroquinolones	https://doi.org/10.1016/j.cmi.2020.01.013
 low		Clin Microbiol Infect	2020-01-20	Voriconazole plus terbinafine combination antifungal therapy for invasive Lomentospora prolificans infections: analysis of 41 patients from the FungiScope® registry 2008-2019.	https://doi.org/10.1016/j.cmi.2020.01.012
 low		Clin Microbiol Infect	2020-01-21	Elimination of hepatitis C in Europe: can WHO targets be achieved?	https://doi.org/10.1016/j.cmi.2020.01.014
+low		Clin Microbiol Infect	2020-01-29	A dancing balloon in the right atrium - A rare presentation of MSSA cardiac device related infected endocarditis	https://doi.org/10.1016/j.cmi.2020.01.019
+low		Clin Microbiol Infect	2020-01-29	Disc diffusion AST automation: one of the last pieces missing for full microbiology laboratory automation	https://doi.org/10.1016/j.cmi.2020.01.021
+low		Clin Microbiol Infect	2020-01-29	Reporting methods of observational cohort studies in CMI	https://doi.org/10.1016/j.cmi.2020.01.024
 low		Clin Microbiol Infect	2020-01-30	Follow-up blood cultures are associated with improved outcome of patients with gram-negative bloodstream infections: retrospective observational cohort study.	https://doi.org/10.1016/j.cmi.2020.01.023
 low		Clin Microbiol Infect	2020-01-30	Isothermal microcalorimetry minimal inhibitory concentration testing in extensively drug resistant Gram-negative bacilli: a multicentre study.	https://doi.org/10.1016/j.cmi.2020.01.026
 low		Clin Microbiol Infect	2020-01-30	Long-term neurologic and cognitive outcome and quality of life in adults after pneumococcal meningitis.	https://doi.org/10.1016/j.cmi.2020.01.020
 low		Clin Microbiol Infect	2020-01-30	Patient care experience with utilization of isolation precautions: systematic literature review and meta-analysis.	https://doi.org/10.1016/j.cmi.2020.01.022
 low		Clin Microbiol Infect	2020-01-30	Semi-mechanistic PK/PD modelling of combined polymyxin B and minocycline against a polymyxin-resistant strain of Acinetobacter baumannii.	https://doi.org/10.1016/j.cmi.2020.01.017
+low		Clin Microbiol Rev	2020-01-02	Emerging Tick-Borne Diseases	https://doi.org/10.1128/cmr.00083-18
 low		Clin Sci (Lond)	2020-01-31	Short-chain fatty acids accompanying changes in the gut microbiome contribute to the development of hypertension in patients with preeclampsia.	https://doi.org/10.1042/cs20191253
 low		Clin Transl Gastroenterol	2020-01-01	Cannabinoids and Opioids in the Treatment of Inflammatory Bowel Diseases.	https://doi.org/10.14309/ctg.0000000000000120
 low		Clin Transl Oncol	2020-01-09	Impact of antibiotic use and other concomitant medications on the efficacy of immune checkpoint inhibitors in patients with advanced cancer.	https://doi.org/10.1007/s12094-019-02282-w
@@ -810,6 +829,7 @@ low		Environ Microbiol	2020-01-20	Thiomicrorhabdus streamers and sulfur cycling 
 low		Environ Microbiol	2020-01-23	Symbiodiniaceae‐bacteria interactions: rethinking metabolite exchange in reef‐building corals as multi‐partner metabolic networks	https://doi.org/10.1111/1462-2920.14918
 low		Environ Microbiol	2020-01-23	The fungal mitochondrial membrane protein, BbOhmm, antagonistically controls hypoxia tolerance	https://doi.org/10.1111/1462-2920.14910
 low		Environ Microbiol	2020-01-23	Who is eating fructose within the Aedes albopictus gut microbiota?	https://doi.org/10.1111/1462-2920.14915
+low		Environ Microbiol	2020-01-26	Evaluation of reported sediment samples from 20 Ma using a molecular phylogenetic approach: comment on Liu et al. (2017)	https://doi.org/10.1111/1462-2920.14923
 low		Environ Microbiol	2020-01-26	Parkinson disease, levodopa and the gut microbiota—when microbiology meets pharmacology	https://doi.org/10.1111/1462-2920.14919
 low		Environ Microbiol	2020-01-29	Spatio‐temporal insights into microbiology of the freshwater‐to‐hypersaline, oxic‐hypoxic‐euxinic waters of Ursu Lake	https://doi.org/10.1111/1462-2920.14909
 low		Environ Microbiol	2020-01-30	Comparative membrane proteomics reveal contrasting adaptation strategies for coastal and oceanic marine Synechococcus cyanobacteria.	https://doi.org/10.1111/1462-2920.14876
@@ -1724,6 +1744,7 @@ low		J Infect Dis	2020-01-14	Composition of Gut Microbiota of Children and Adole
 low		J Inorg Biochem	2020-01-11	Ditopic binuclear copper(II) complexes for DNA cleavage.	https://doi.org/10.1016/j.jinorgbio.2020.110995
 low		J Int Med Res	2020-01-01	Correlation between changes in gut flora and serum inflammatory factors in children with noninfectious diarrhea.	https://doi.org/10.1177/0300060519896154
 low		J Intensive Care	2020-01-28	Molecular diversity of extended-spectrum β-lactamases and carbapenemases, and antimicrobial resistance.	https://doi.org/10.1186/s40560-020-0429-6
+low		J Intern Med	2020-01-24	Regulation of bile acid metabolism in biliary atresia: reduction of FGF19 by Kasai portoenterostomy and possible relation to early outcome	https://doi.org/10.1111/joim.13028
 low		J Invertebr Pathol	2020-01-19	RNA virome screening in diverse but ecologically related citrus pests reveals potential virus-host interactions.	https://doi.org/10.1016/j.jip.2020.107329
 low		J Investig Med High Impact Case Rep	2020-01-01	Zinc Level and Its Role in Recurrent Clostridium difficile Infection: A Case Report and Literature Review.	https://doi.org/10.1177/2324709620941315
 low		J Knee Surg	2020-01-14	Biofilms in Periprosthetic Joint Infections: A Review of Diagnostic Modalities, Current Treatments, and Future Directions.	https://doi.org/10.1055/s-0040-1701214
@@ -1968,6 +1989,7 @@ low		Microb Genom	2020-01-01	Population structure of KPC carbapenemase-producing
 low		Microb Genom	2020-01-01	Tuberculosis in Liberia: high multidrug-resistance burden, transmission and diversity modelled by multiple importation events.	https://doi.org/10.1099/mgen.0.000325
 low		Microb Genom	2020-01-01	Using genomics to understand meticillin- and vancomycin-resistant Staphylococcus aureus infections.	https://doi.org/10.1099/mgen.0.000324
 low		Microb Genom	2020-01-01	Whole-genome analysis of extraintestinal Escherichia coli sequence type 73 from a single hospital over a 2 year period identified different circulating clonal groups.	https://doi.org/10.1099/mgen.0.000255
+low		Microb Genom	2020-01-20	Comparative genomics confirms a rare melioidosis human-to-human transmission event and reveals incorrect phylogenomic reconstruction due to polyclonality	https://doi.org/10.1099/mgen.0.000326
 low		Microb Pathog	2020-01-02	Orally administered pathobionts and commensals have comparable and innocuous systemic effects on germ-free mice.	https://doi.org/10.1016/j.micpath.2020.103962
 low		Microb Pathog	2020-01-16	Immunogenic cell death: A link between gut microbiota and anticancer effects.	https://doi.org/10.1016/j.micpath.2020.103983
 low		Microb Pathog	2020-01-21	EntE, EntS and TolC synergistically contributed to the pathogenesis of APEC strain E058.	https://doi.org/10.1016/j.micpath.2020.103990
@@ -2012,6 +2034,7 @@ low		Microbiology (Reading)	2020-01-01	Mycoplasma genitalium: A Review.	https://
 low		Microbiology (Reading)	2020-01-01	Novel function of transcription factor Uga3 as an activator of branched-chain amino acid permease BAP2 gene expression.	https://doi.org/10.1099/mic.0.000863
 low		Microbiology (Reading)	2020-01-28	Identification of Essential Residues for Ciprofloxacin Resistance of Ciprofloxacin-Modifying Enzyme (CrpP) of pUM505.	https://doi.org/10.1099/mic.0.000889
 low		Microbiology (Reading)	2020-01-28	The signaling peptide PapR is required for the activity of the quorum-sensor PlcRa in Bacillus thuringiensis.	https://doi.org/10.1099/mic.0.000883
+low		Microbiology (Reading)	2020-01-30	Molecular mechanism of sulfur chemolithotrophy in the betaproteobacterium Pusillimonas ginsengisoli SBSA	https://doi.org/10.1099/mic.0.000890
 low		Microbiologyopen	2020-01-11	Dietary effect of low fish meal aquafeed on gut microbiota in olive flounder (Paralichthys olivaceus) at different growth stages.	https://doi.org/10.1002/mbo3.992
 low		Microbiologyopen	2020-01-28	Cabbage looper (Trichoplusia ni Hübner) labial glands contain unique bacterial flora in contrast with their alimentary canal, mandibular glands, and Malpighian tubules.	https://doi.org/10.1002/mbo3.994
 low		Microbiome	2020-01-04	Viruses in the Built Environment (VIBE) meeting report	https://doi.org/10.1186/s40168-019-0777-4
@@ -3122,7 +3145,9 @@ low		Trends Biotechnol	2020-01-20	Recombineering for Genetic Engineering of Natu
 low		Trends Cancer	2020-01-18	The Influence of Lung Microbiota on Lung Carcinogenesis, Immunity, and Immunotherapy.	https://doi.org/10.1016/j.trecan.2019.12.007
 low		Trends Ecol Evol	2020-01-14	The Reproductive Microbiome: An Emerging Driver of Sexual Selection, Sexual Conflict, Mating Systems, and Reproductive Isolation.	https://doi.org/10.1016/j.tree.2019.11.004
 low		Trends Immunol	2020-01-09	Human Secretory IgM: An Elusive Player in Mucosal Immunity.	https://doi.org/10.1016/j.it.2019.12.005
+low		Trends Microbiol	2020-01-06	Bacterial Aggregation Leads to Collective Elimination	https://doi.org/10.1016/j.tim.2019.12.001
 low		Trends Microbiol	2020-01-10	Vaccines to Overcome Antibiotic Resistance: The Challenge of Burkholderia cenocepacia.	https://doi.org/10.1016/j.tim.2019.12.005
+low		Trends Microbiol	2020-01-13	Editorial Board and Contents	https://doi.org/10.1016/s0966-842x(19)30295-1
 low		Trends Microbiol	2020-01-13	The Cap-Snatching Mechanism of Bunyaviruses.	https://doi.org/10.1016/j.tim.2019.12.006
 low		Trends Microbiol	2020-01-13	The Evolutionary Genomics of Host Specificity in Staphylococcus aureus.	https://doi.org/10.1016/j.tim.2019.12.007
 low		Trends Microbiol	2020-01-13	The Peril and Promise of Integrons: Beyond Antibiotic Resistance.	https://doi.org/10.1016/j.tim.2019.12.002
@@ -4438,6 +4463,145 @@ low		bioRxiv	2020-01-31	VarFish - Collaborative and Comprehensive Variant Analys
 low		bioRxiv	2020-01-31	aiMeRA: A generic modular response analysis R package and its application to estrogen and retinoic acid receptors crosstalk	https://www.biorxiv.org/content/10.1101/2020.01.30.925800
 low		iScience	2020-01-09	Novel Bacterial Diversity and Fragmented eDNA Identified in Hyperbiofilm-Forming Pseudomonas aeruginosa Rugose Small Colony Variant.	https://doi.org/10.1016/j.isci.2020.100827
 low		iScience	2020-01-11	An Ancient BCR-like Signaling Promotes ICP Production and Hemocyte Phagocytosis in Oyster.	https://doi.org/10.1016/j.isci.2020.100834
+low		mBio	2020-01-03	Comparative Genomics for the Elucidation of Multidrug Resistance in Candida lusitaniae	https://doi.org/10.1128/mbio.02512-19
+low		mBio	2020-01-03	Evolving Antibiotics against Resistance: a Potential Platform for Natural Product Development?	https://doi.org/10.1128/mbio.02946-19
+low		mBio	2020-01-03	Identification of Key Determinants of Staphylococcus aureus Vaginal Colonization	https://doi.org/10.1128/mbio.02321-19
+low		mBio	2020-01-03	Long-Term Effects of Early-Life Antibiotic Exposure on Resistance to Subsequent Bacterial Infection	https://doi.org/10.1128/mbio.02820-19
+low		mBio	2020-01-03	Refined Mechanism of Mycoplasma mobile Gliding Based on Structure, ATPase Activity, and Sialic Acid Binding of Machinery	https://doi.org/10.1128/mbio.02846-19
+low		mBio	2020-01-03	Single-Cell Transcriptomics Reveal a Correlation between Genome Architecture and Gene Family Evolution in Ciliates	https://doi.org/10.1128/mbio.02524-19
+low		mBio	2020-01-03	Vomocytosis: Too Much Booze, Base, or Calcium?	https://doi.org/10.1128/mbio.02526-19
+low		mBio	2020-01-06	CARD9 Is Required for Classical Macrophage Activation and the Induction of Protective Immunity against Pulmonary Cryptococcosis	https://doi.org/10.1128/mbio.03005-19
+low		mBio	2020-01-06	Collective Viral Spread Mediated by Virion Aggregates Promotes the Evolution of Defective Interfering Particles	https://doi.org/10.1128/mbio.02156-19
+low		mBio	2020-01-06	Comparative Analyses of Vertebrate Gut Microbiomes Reveal Convergence between Birds and Bats	https://doi.org/10.1128/mbio.02901-19
+low		mBio	2020-01-06	Computational and Experimental Investigation of Biofilm Disruption Dynamics Induced by High-Velocity Gas Jet Impingement	https://doi.org/10.1128/mbio.02813-19
+low		mBio	2020-01-06	Development of Candida auris Short Tandem Repeat Typing and Its Application to a Global Collection of Isolates	https://doi.org/10.1128/mbio.02971-19
+low		mBio	2020-01-06	Diversification of Campylobacter jejuni Flagellar C-Ring Composition Impacts Its Structure and Function in Motility, Flagellar Assembly, and Cellular Processes	https://doi.org/10.1128/mbio.02286-19
+low		mBio	2020-01-06	Kaposi’s Sarcoma-Associated Herpesvirus-Encoded circRNAs Are Expressed in Infected Tumor Tissues and Are Incorporated into Virions	https://doi.org/10.1128/mbio.03027-19
+low		mBio	2020-01-06	Pangenomics Analysis Reveals Diversification of Enzyme Families and Niche Specialization in Globally Abundant SAR202 Bacteria	https://doi.org/10.1128/mbio.02975-19
+low		mBio	2020-01-06	Plasmodium yoelii Erythrocyte-Binding-like Protein Modulates Host Cell Membrane Structure, Immunity, and Disease Severity	https://doi.org/10.1128/mbio.02995-19
+low		mBio	2020-01-06	RNA-Binding Protein Rnc1 Regulates Cell Length at Division and Acute Stress Response in Fission Yeast through Negative Feedback Modulation of the Stress-Activated Mitogen-Activated Protein Kinase Path	https://doi.org/10.1128/mbio.02815-19
+low		mBio	2020-01-06	TpiA is a Key Metabolic Enzyme That Affects Virulence and Resistance to Aminoglycoside Antibiotics through CrcZ in Pseudomonas aeruginosa	https://doi.org/10.1128/mbio.02079-19
+low		mBio	2020-01-13	A Bispecific Antibody That Simultaneously Recognizes the V2- and V3-Glycan Epitopes of the HIV-1 Envelope Glycoprotein Is Broader and More Potent than Its Parental Antibodies	https://doi.org/10.1128/mbio.03080-19
+low		mBio	2020-01-13	A CRISPR Interference System for Efficient and Rapid Gene Knockdown in Caulobacter crescentus	https://doi.org/10.1128/mbio.02415-19
+low		mBio	2020-01-13	A Complex Scenario of Nonsteroidal Anti-inflammatory Drugs Induced Prostaglandin E2 Production and Gut Microbiota Alteration in Clostridium difficile-Infected Mice	https://doi.org/10.1128/mbio.02596-19
+low		mBio	2020-01-13	A Genus Definition for Bacteria and Archaea Based on a Standard Genome Relatedness Index	https://doi.org/10.1128/mbio.02475-19
+low		mBio	2020-01-13	A New Family of DNA Viruses Causing Disease in Crustaceans from Diverse Aquatic Biomes	https://doi.org/10.1128/mbio.02938-19
+low		mBio	2020-01-13	Cell-to-Cell Variation in Defective Virus Expression and Effects on Host Responses during Influenza Virus Infection	https://doi.org/10.1128/mbio.02880-19
+low		mBio	2020-01-13	CpG Frequency in the 5′ Third of the env Gene Determines Sensitivity of Primary HIV-1 Strains to the Zinc-Finger Antiviral Protein	https://doi.org/10.1128/mbio.02903-19
+low		mBio	2020-01-13	Multiple Alternative Carbon Pathways Combine To Promote Candida albicans Stress Resistance, Immune Interactions, and Virulence	https://doi.org/10.1128/mbio.03070-19
+low		mBio	2020-01-13	Quantitative Framework for Model Evaluation in Microbiology Research Using Pseudomonas aeruginosa and Cystic Fibrosis Infection as a Test Case	https://doi.org/10.1128/mbio.03042-19
+low		mBio	2020-01-13	Stochastic Expression of Sae-Dependent Virulence Genes during Staphylococcus aureus Biofilm Development Is Dependent on SaeS	https://doi.org/10.1128/mbio.03081-19
+low		mBio	2020-01-13	The Tip of the VgrG Spike Is Essential to Functional Type VI Secretion System Assembly in Acinetobacter baumannii	https://doi.org/10.1128/mbio.02761-19
+low		mBio	2020-01-13	The U-Rich Untranslated Region of the Hepatitis E Virus Induces Differential Type I and Type III Interferon Responses in a Host Cell-Dependent Manner	https://doi.org/10.1128/mbio.03103-19
+low		mBio	2020-01-13	Unique Microbial Catabolic Pathway for the Human Core N -Glycan Constituent Fucosyl-α-1,6- N -Acetylglucosamine-Asparagine	https://doi.org/10.1128/mbio.02804-19
+low		mBio	2020-01-20	A Zeaxanthin-Producing Bacterium Isolated from the Algal Phycosphere Protects Coral Endosymbionts from Environmental Stress	https://doi.org/10.1128/mbio.01019-19
+low		mBio	2020-01-20	An Oral Inoculation Infant Rabbit Model for Shigella Infection	https://doi.org/10.1128/mbio.03105-19
+low		mBio	2020-01-20	CRISPR Interference of a Clonally Variant GC-Rich Noncoding RNA Family Leads to General Repression of var Genes in Plasmodium falciparum	https://doi.org/10.1128/mbio.03054-19
+low		mBio	2020-01-20	Carbon Use Efficiency and Its Temperature Sensitivity Covary in Soil Bacteria	https://doi.org/10.1128/mbio.02293-19
+low		mBio	2020-01-20	Cryo-electron Microscopy Structure of the Acinetobacter baumannii 70S Ribosome and Implications for New Antibiotic Development	https://doi.org/10.1128/mbio.03117-19
+low		mBio	2020-01-20	Effects of Spatial Variability and Relic DNA Removal on the Detection of Temporal Dynamics in Soil Microbial Communities	https://doi.org/10.1128/mbio.02776-19
+low		mBio	2020-01-20	Efficient and Highly Specific Gene Transfer Using Mutated Lentiviral Vectors Redirected with Bispecific Antibodies	https://doi.org/10.1128/mbio.02990-19
+low		mBio	2020-01-20	Essential Role of mGBP7 for Survival of Toxoplasma gondii Infection	https://doi.org/10.1128/mbio.02993-19
+low		mBio	2020-01-20	Gut Feelings Begin in Childhood: the Gut Metagenome Correlates with Early Environment, Caregiving, and Behavior	https://doi.org/10.1128/mbio.02780-19
+low		mBio	2020-01-20	How Bacterial Chemoreceptors Evolve Novel Ligand Specificities	https://doi.org/10.1128/mbio.03066-19
+low		mBio	2020-01-20	IFITM3 Reduces Retroviral Envelope Abundance and Function and Is Counteracted by glycoGag	https://doi.org/10.1128/mbio.03088-19
+low		mBio	2020-01-20	Influenza Virus Infection Induces a Narrow Antibody Response in Children but a Broad Recall Response in Adults	https://doi.org/10.1128/mbio.03243-19
+low		mBio	2020-01-20	Inhibition of HIV Replication by Apolipoprotein A-I Binding Protein Targeting the Lipid Rafts	https://doi.org/10.1128/mbio.02956-19
+low		mBio	2020-01-20	Listeria monocytogenes Exploits Host Caveolin for Cell-to-Cell Spreading	https://doi.org/10.1128/mbio.02857-19
+low		mBio	2020-01-20	Microbiomes Reduce Their Host’s Sensitivity to Interspecific Interactions	https://doi.org/10.1128/mbio.02657-19
+low		mBio	2020-01-20	Neurotrophic Factors Protect the Intestinal Barrier from Rotavirus Insult in Mice	https://doi.org/10.1128/mbio.02834-19
+low		mBio	2020-01-20	RNA G-Quadruplex Structures Mediate Gene Regulation in Bacteria	https://doi.org/10.1128/mbio.02926-19
+low		mBio	2020-01-20	The Integrity of the Cell Wall and Its Remodeling during Heterocyst Differentiation Are Regulated by Phylogenetically Conserved Small RNA Yfr1 in Nostoc sp. Strain PCC 7120	https://doi.org/10.1128/mbio.02599-19
+low		mBio	2020-01-27	A CRISPR-Assisted Nonhomologous End-Joining Strategy for Efficient Genome Editing in Mycobacterium tuberculosis	https://doi.org/10.1128/mbio.02364-19
+low		mBio	2020-01-27	A Master Regulator of Bacteroides thetaiotaomicron Gut Colonization Controls Carbohydrate Utilization and an Alternative Protein Synthesis Factor	https://doi.org/10.1128/mbio.03221-19
+low		mBio	2020-01-27	A Novel Legionella Genomic Island Encodes a Copper-Responsive Regulatory System and a Single Icm/Dot Effector Protein Transcriptionally Activated by Copper	https://doi.org/10.1128/mbio.03232-19
+low		mBio	2020-01-27	A Novel Resistance Pathway for Calcineurin Inhibitors in the Human-Pathogenic Mucorales Mucor circinelloides	https://doi.org/10.1128/mbio.02949-19
+low		mBio	2020-01-27	Binding of Host Cell Surface Protein Disulfide Isomerase by Anaplasma phagocytophilum Asp14 Enables Pathogen Infection	https://doi.org/10.1128/mbio.03141-19
+low		mBio	2020-01-27	Connexin-Dependent Transfer of cGAMP to Phagocytes Modulates Antiviral Responses	https://doi.org/10.1128/mbio.03187-19
+low		mBio	2020-01-27	MicroRNA-889 Inhibits Autophagy To Maintain Mycobacterial Survival in Patients with Latent Tuberculosis Infection by Targeting TWEAK	https://doi.org/10.1128/mbio.03045-19
+low		mBio	2020-01-27	Microbial Life Deep Underfoot	https://doi.org/10.1128/mbio.03201-19
+low		mBio	2020-01-27	Modulation of Quorum Sensing as an Adaptation to Nodule Cell Infection during Experimental Evolution of Legume Symbionts	https://doi.org/10.1128/mbio.03129-19
+low		mBio	2020-01-27	Phage Resistance in Multidrug-Resistant Klebsiella pneumoniae ST258 Evolves via Diverse Mutations That Culminate in Impaired Adsorption	https://doi.org/10.1128/mbio.02530-19
+low		mBio	2020-01-27	Plasmodium falciparum Resistance to a Lead Benzoxaborole Due to Blocked Compound Activation and Altered Ubiquitination or Sumoylation	https://doi.org/10.1128/mbio.02640-19
+low		mBio	2020-01-27	Reply to Noori et al., “A Complex Scenario of Nonsteroidal Anti-inflammatory Drugs Induced Prostaglandin E2 Production and Gut Microbiota Alteration in Clostridium difficile-Infected Mice”	https://doi.org/10.1128/mbio.03142-19
+low		mBio	2020-01-27	The O-Antigen Epitope Governs Susceptibility to Colistin in Salmonella enterica	https://doi.org/10.1128/mbio.02831-19
+low		mSphere	2020-01-07	A Multifunctional Polysaccharide Utilization Gene Cluster in Colwellia echini Encodes Enzymes for the Complete Degradation of κ-Carrageenan, ι-Carrageenan, and Hybrid β/κ-Carrageenan	https://doi.org/10.1128/msphere.00792-19
+low		mSphere	2020-01-07	Analysis of Global Collection of Group A Streptococcus Genomes Reveals that the Majority Encode a Trio of M and M-Like Proteins	https://doi.org/10.1128/msphere.00806-19
+low		mSphere	2020-01-07	Binning Singletons: Mentoring through Networking at ASM Microbe 2019	https://doi.org/10.1128/msphere.00643-19
+low		mSphere	2020-01-07	Biosynthesis of β-(1→5)-Galactofuranosyl Chains of Fungal-Type and O -Mannose-Type Galactomannans within the Invasive Pathogen Aspergillus fumigatus	https://doi.org/10.1128/msphere.00770-19
+low		mSphere	2020-01-07	Candida auris Forms High-Burden Biofilms in Skin Niche Conditions and on Porcine Skin	https://doi.org/10.1128/msphere.00910-19
+low		mSphere	2020-01-07	Development and Evaluation of a Novel Protein-Based Assay for Specific Detection of KPC β-Lactamases from Klebsiella pneumoniae Clinical Isolates	https://doi.org/10.1128/msphere.00918-19
+low		mSphere	2020-01-07	Dietary Xanthan Gum Alters Antibiotic Efficacy against the Murine Gut Microbiota and Attenuates Clostridioides difficile Colonization	https://doi.org/10.1128/msphere.00708-19
+low		mSphere	2020-01-07	Harvesting of Prebiotic Fructooligosaccharides by Nonbeneficial Human Gut Bacteria	https://doi.org/10.1128/msphere.00771-19
+low		mSphere	2020-01-07	Human Papillomavirus 16 E6 and E7 Synergistically Repress Innate Immune Gene Transcription	https://doi.org/10.1128/msphere.00828-19
+low		mSphere	2020-01-07	Influence of Plasmodium falciparum Calcium-Dependent Protein Kinase 5 (PfCDPK5) on the Late Schizont Stage Phosphoproteome	https://doi.org/10.1128/msphere.00921-19
+low		mSphere	2020-01-07	Magnesium Links Starvation-Mediated Antibiotic Persistence to ATP	https://doi.org/10.1128/msphere.00862-19
+low		mSphere	2020-01-07	Manganese Uptake, Mediated by SloABC and MntH, Is Essential for the Fitness of Streptococcus mutans	https://doi.org/10.1128/msphere.00764-19
+low		mSphere	2020-01-07	Origin of OXA-23 Variant OXA-239 from a Recently Emerged Lineage of Acinetobacter baumannii International Clone V	https://doi.org/10.1128/msphere.00801-19
+low		mSphere	2020-01-07	Potential of Chemically Synthesized Oligosaccharides To Define the Carbohydrate Moieties of the Fungal Cell Wall Responsible for the Human Immune Response, Using Aspergillus fumigatus Galactomannan as	https://doi.org/10.1128/msphere.00688-19
+low		mSphere	2020-01-07	Puupehenone, a Marine-Sponge-Derived Sesquiterpene Quinone, Potentiates the Antifungal Drug Caspofungin by Disrupting Hsp90 Activity and the Cell Wall Integrity Pathway	https://doi.org/10.1128/msphere.00818-19
+low		mSphere	2020-01-07	Role of yoaE Gene Regulated by CpxR in the Survival of Salmonella enterica Serovar Enteritidis in Antibacterial Egg White	https://doi.org/10.1128/msphere.00638-19
+low		mSphere	2020-01-07	Systematic Analysis of Impact of Sampling Regions and Storage Methods on Fecal Gut Microbiome and Metabolome Profiles	https://doi.org/10.1128/msphere.00763-19
+low		mSphere	2020-01-07	The Galleria mellonella Infection Model Does Not Accurately Differentiate between Hypervirulent and Classical Klebsiella pneumoniae	https://doi.org/10.1128/msphere.00850-19
+low		mSphere	2020-01-07	Weak Acid Resistance A (WarA), a Novel Transcription Factor Required for Regulation of Weak-Acid Resistance and Spore-Spore Heterogeneity in Aspergillus niger	https://doi.org/10.1128/msphere.00685-19
+low		mSphere	2020-01-07	mSphere of Influence: Decoding Transcriptional Regulatory Networks To Illuminate the Mechanisms of Microbial Pathogenicity	https://doi.org/10.1128/msphere.00917-19
+low		mSphere	2020-01-07	mSphere of Influence: Intermetal Competition during Manganese Toxicity	https://doi.org/10.1128/msphere.00949-19
+low		mSphere	2020-01-07	mSphere of Influence: Positive Research Culture Enables Excellence and Innovation	https://doi.org/10.1128/msphere.00948-19
+low		mSphere	2020-01-07	mSphere of Influence: Synthetic Biology of Natural Product Biosynthesis	https://doi.org/10.1128/msphere.00954-19
+low		mSphere	2020-01-14	Binding of the von Willebrand Factor A Domain of Capillary Morphogenesis Protein 2 to Anthrax Protective Antigen Vaccine Reduces Immunogenicity in Mice	https://doi.org/10.1128/msphere.00556-19
+low		mSphere	2020-01-14	Campylobacter Abundance in Breastfed Infants and Identification of a New Species in the Global Enterics Multicenter Study	https://doi.org/10.1128/msphere.00735-19
+low		mSphere	2020-01-14	Dominance of Gas-Eating, Biofilm-Forming Methylobacterium Species in the Evaporator Cores of Automobile Air-Conditioning Systems	https://doi.org/10.1128/msphere.00761-19
+low		mSphere	2020-01-14	Dual and Triple Epithelial Coculture Model Systems with Donor-Derived Microbiota and THP-1 Macrophages To Mimic Host-Microbe Interactions in the Human Sinonasal Cavities	https://doi.org/10.1128/msphere.00916-19
+low		mSphere	2020-01-14	High Genomic Diversity and Heterogenous Origins of Pathogenic and Antibiotic-Resistant Escherichia coli in Household Settings Represent a Challenge to Reducing Transmission in Low-Income Settings	https://doi.org/10.1128/msphere.00704-19
+low		mSphere	2020-01-14	Influences of Ingredients and Bakers on the Bacteria and Fungi in Sourdough Starters and Bread	https://doi.org/10.1128/msphere.00950-19
+low		mSphere	2020-01-14	Linking Sfl1 Regulation of Hyphal Development to Stress Response Kinases in Candida albicans	https://doi.org/10.1128/msphere.00672-19
+low		mSphere	2020-01-14	Porphyrin Production and Regulation in Cutaneous Propionibacteria	https://doi.org/10.1128/msphere.00793-19
+low		mSphere	2020-01-14	Toxoplasma gondii Parasitophorous Vacuole Membrane-Associated Dense Granule Proteins Regulate Maturation of the Cyst Wall	https://doi.org/10.1128/msphere.00851-19
+low		mSphere	2020-01-14	Whole-Genome-Sequence-Based Characterization of Extensively Drug-Resistant Acinetobacter baumannii Hospital Outbreak	https://doi.org/10.1128/msphere.00934-19
+low		mSphere	2020-01-14	mSphere of Influence: It’s Not Me, It’s You—How Donor Factors Influence Kidney Transplant Outcomes	https://doi.org/10.1128/msphere.00964-19
+low		mSphere	2020-01-15	Systematic Analysis of Efflux Pump-Mediated Antiseptic Resistance in Staphylococcus aureus Suggests a Need for Greater Antiseptic Stewardship	https://doi.org/10.1128/msphere.00959-19
+low		mSphere	2020-01-21	Candida auris Biofilm Colonization on Skin Niche Conditions	https://doi.org/10.1128/msphere.00972-19
+low		mSphere	2020-01-21	Cell-Mediated Immunity Generated in Response to a Purified Inactivated Vaccine for Dengue Virus Type 1	https://doi.org/10.1128/msphere.00671-19
+low		mSphere	2020-01-21	Middle East Respiratory Syndrome Coronavirus Antibodies in Bactrian and Hybrid Camels from Dubai	https://doi.org/10.1128/msphere.00898-19
+low		mSphere	2020-01-21	Paenibacillus odorifer, the Predominant Paenibacillus Species Isolated from Milk in the United States, Demonstrates Genetic and Phenotypic Conservation of Psychrotolerance but Clade-Associated Differe	https://doi.org/10.1128/msphere.00739-19
+low		mSphere	2020-01-21	Proposed Changes to U.S. Policy on Potential Pandemic Pathogen Oversight and Implementation	https://doi.org/10.1128/msphere.00990-19
+low		mSphere	2020-01-21	mSphere of Influence: Expanding the CRISPR Sphere with Single-Locus Proteomics	https://doi.org/10.1128/msphere.00001-20
+low		mSphere	2020-01-21	mSphere of Influence: the Mycobiota in Human Health and Disease	https://doi.org/10.1128/msphere.00974-19
+low		mSphere	2020-01-28	Bifidobacterium longum R0175 Protects Rats against d -Galactosamine-Induced Acute Liver Failure	https://doi.org/10.1128/msphere.00791-19
+low		mSphere	2020-01-28	Biogeographic Patterns in Members of Globally Distributed and Dominant Taxa Found in Port Microbial Communities	https://doi.org/10.1128/msphere.00481-19
+low		mSphere	2020-01-28	Correlation between Bioassay and Protein Misfolding Cyclic Amplification for Variant Creutzfeldt-Jakob Disease Decontamination Studies	https://doi.org/10.1128/msphere.00649-19
+low		mSphere	2020-01-28	Discovery of Bat Coronaviruses through Surveillance and Probe Capture-Based Next-Generation Sequencing	https://doi.org/10.1128/msphere.00807-19
+low		mSphere	2020-01-28	Effect of HIV Envelope Vaccination on the Subsequent Antibody Response to HIV Infection	https://doi.org/10.1128/msphere.00738-19
+low		mSphere	2020-01-28	Influence of Substrate Concentration on the Culturability of Heterotrophic Soil Microbes Isolated by High-Throughput Dilution-to-Extinction Cultivation	https://doi.org/10.1128/msphere.00024-20
+low		mSphere	2020-01-28	Saccharomyces cerevisiae: First Steps to a Suitable Model System To Study the Function and Intracellular Transport of Human Kidney Anion Exchanger 1	https://doi.org/10.1128/msphere.00802-19
+low		mSphere	2020-01-28	Three-Dimensional Observations of an Aperiodic Oscillatory Gliding Behavior in Myxococcus xanthus Using Confocal Interference Reflection Microscopy	https://doi.org/10.1128/msphere.00846-19
+low		mSphere	2020-01-28	Toxoplasma gondii Dysregulates Barrier Function and Mechanotransduction Signaling in Human Endothelial Cells	https://doi.org/10.1128/msphere.00550-19
+low		mSphere	2020-01-28	mSphere of Influence: Peering through a Keyhole into the Unseen World	https://doi.org/10.1128/msphere.00980-19
+low		mSystems	2020-01-06	Comparative Transcriptomic and Functional Assessments of Linezolid-Responsive Small RNA Genes in Staphylococcus aureus	https://doi.org/10.1128/msystems.00665-19
+low		mSystems	2020-01-06	Dynamic Characterization of Protein and Posttranslational Modification Levels in Mycobacterial Cholesterol Catabolism	https://doi.org/10.1128/msystems.00424-19
+low		mSystems	2020-01-06	Genome- and Community-Level Interaction Insights into Carbon Utilization and Element Cycling Functions of Hydrothermarchaeota in Hydrothermal Sediment	https://doi.org/10.1128/msystems.00795-19
+low		mSystems	2020-01-06	Progressive Microbial Community Networks with Incremental Organic Loading Rates Underlie Higher Anaerobic Digestion Performance	https://doi.org/10.1128/msystems.00357-19
+low		mSystems	2020-01-06	Spatial Variation in Soil Fungal Communities across Paddy Fields in Subtropical China	https://doi.org/10.1128/msystems.00704-19
+low		mSystems	2020-01-13	Consistent Metagenome-Derived Metrics Verify and Delineate Bacterial Species Boundaries	https://doi.org/10.1128/msystems.00731-19
+low		mSystems	2020-01-13	Distinct but Intertwined Evolutionary Histories of Multiple Salmonella enterica Subspecies	https://doi.org/10.1128/msystems.00515-19
+low		mSystems	2020-01-13	Galacto-Oligosaccharides Modulate the Juvenile Gut Microbiome and Innate Immunity To Improve Broiler Chicken Performance	https://doi.org/10.1128/msystems.00827-19
+low		mSystems	2020-01-13	Human Colon Mucosal Biofilms and Murine Host Communicate via Altered mRNA and microRNA Expression during Cancer	https://doi.org/10.1128/msystems.00451-19
+low		mSystems	2020-01-13	Network Analysis of the Papaya Orchard Virome from Two Agroecological Regions of Chiapas, Mexico	https://doi.org/10.1128/msystems.00423-19
+low		mSystems	2020-01-13	Network-Based Prediction of Novel CRISPR-Associated Genes in Metagenomes	https://doi.org/10.1128/msystems.00752-19
+low		mSystems	2020-01-13	Transcriptomic Response of Nitrosomonas europaea Transitioned from Ammonia- to Oxygen-Limited Steady-State Growth	https://doi.org/10.1128/msystems.00562-19
+low		mSystems	2020-01-13	Transgenic Testing Does Not Support a Role for Additional Candidate Genes in Wolbachia Male Killing or Cytoplasmic Incompatibility	https://doi.org/10.1128/msystems.00658-19
+low		mSystems	2020-01-20	A Complex Interplay between Nitric Oxide, Quorum Sensing, and the Unique Secondary Metabolite Tundrenone Constitutes the Hypoxia Response in Methylobacter	https://doi.org/10.1128/msystems.00770-19
+low		mSystems	2020-01-20	Diatoms Are Selective Segregators in Global Ocean Planktonic Communities	https://doi.org/10.1128/msystems.00444-19
+low		mSystems	2020-01-20	Early-Stage Staphylococcus aureus Bloodstream Infection Causes Changes in the Concentrations of Lipoproteins and Acute-Phase Proteins and Is Associated with Low Antibody Titers against Bacterial Virul	https://doi.org/10.1128/msystems.00632-19
+low		mSystems	2020-01-20	Extreme Antibiotic Persistence via Heterogeneity-Generating Mutations Targeting Translation	https://doi.org/10.1128/msystems.00847-19
+low		mSystems	2020-01-20	Impacts of the Plateau Environment on the Gut Microbiota and Blood Clinical Indexes in Han and Tibetan Individuals	https://doi.org/10.1128/msystems.00660-19
+low		mSystems	2020-01-20	Planktonic and Sessile Artificial Colonic Microbiota Harbor Distinct Composition and Reestablish Differently upon Frozen and Freeze-Dried Long-Term Storage	https://doi.org/10.1128/msystems.00521-19
+low		mSystems	2020-01-20	Prediction of Acquired Antimicrobial Resistance for Multiple Bacterial Species Using Neural Networks	https://doi.org/10.1128/msystems.00774-19
+low		mSystems	2020-01-27	Adaptation of Lactobacillus plantarum to Ampicillin Involves Mechanisms That Maintain Protein Homeostasis	https://doi.org/10.1128/msystems.00853-19
+low		mSystems	2020-01-27	Effects of Antibiotic Pretreatment of an Ulcerative Colitis-Derived Fecal Microbial Community on the Integration of Therapeutic Bacteria In Vitro	https://doi.org/10.1128/msystems.00404-19
+low		mSystems	2020-01-27	Horizontally Acquired Quorum-Sensing Regulators Recruited by the PhoP Regulatory Network Expand the Host Adaptation Repertoire in the Phytopathogen Pectobacterium brasiliense	https://doi.org/10.1128/msystems.00650-19
+low		mSystems	2020-01-27	Stable Neutralization of a Virulence Factor in Bacteria Using Temperate Phage in the Mammalian Gut	https://doi.org/10.1128/msystems.00013-20
+low		mSystems	2020-01-28	Transfer Learning for Toxoplasma gondii Recognition	https://doi.org/10.1128/msystems.00445-19
 low		medRxiv	2020-01-02	Taxonomic Signatures of Long-Term Mortality Risk in Human Gut Microbiota	https://www.medrxiv.org/content/10.1101/2019.12.30.19015842
 low		medRxiv	2020-01-03	Exploiting the Reverse Vaccinology Approach to Design Novel Subunit Vaccine against Ebola Virus	https://www.medrxiv.org/content/10.1101/2020.01.02.20016311
 low		medRxiv	2020-01-29	Microbial contributions to oxalate metabolism in health and disease	https://www.medrxiv.org/content/10.1101/2020.01.27.20018770

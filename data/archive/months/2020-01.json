@@ -124,6 +124,17 @@
    "reason": "涉及质粒与 ICE 的边界，提示质粒分型和参考库中可能混入 ICE；虽是单菌株基因组报告，仍值得留意。"
   },
   {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00811-19",
+   "title": "IS 26 Family Members IS 257 and IS 1216 Also Form Cointegrates by Copy-In and Targeted Conservative Routes",
+   "authors": "Harmer C, Hall R",
+   "date": "2020-01-07",
+   "url": "https://doi.org/10.1128/msphere.00811-19",
+   "grade": "high",
+   "takeaway": "IS257 与 IS1216 和 IS26 一样可通过 copy-in 及靶向保守途径形成 cointegrate，IS6/IS26 家族可能普遍具备这两种途径。",
+   "reason": "属于 IS 介导的 MGE 重组与耐药基因跨骨架流动机制，可帮助理解质粒复合结构与 read 归属；为湿实验，故列 High。"
+  },
+  {
    "source": "Microbiome",
    "doi": "10.1186/s40168-019-0774-7",
    "title": "Mobile resistome of human gut and pathogen drives anthropogenic bloom of antibiotic resistance",
@@ -401,6 +412,17 @@
    "grade": "high",
    "takeaway": "临床致病 E. coli 中，质粒 incompatibility group 与接合效率强相关；抗生素对接合影响多低于 5 倍。",
    "reason": "将接合表型与质粒基因型结合，量化质粒转移性决定因素，可迁移到转移性与宿主约束分析；但基于临床分离株。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00847-19",
+   "title": "Mouse Genetic Background Affects Transfer of an Antibiotic Resistance Plasmid in the Gastrointestinal Tract",
+   "authors": "Ott L, Stromberg Z, Redweik G, Wannemuehler M, Mellata M",
+   "date": "2020-01-28",
+   "url": "https://doi.org/10.1128/msphere.00847-19",
+   "grade": "high",
+   "takeaway": "小鼠肠道内，宿主遗传背景和菌群多样性会影响 ARG 质粒从 Salmonella 向共生 E. coli 的接合转移水平。",
+   "reason": "肠道内质粒接合转移的体内证据，可借鉴宿主与菌群复杂度对转移的影响；但为小鼠模型，不属主线。"
   },
   {
    "source": "bioRxiv",
