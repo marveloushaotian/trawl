@@ -119,6 +119,17 @@
    "reason": "解答 SCCmec 这一整合型 MGE 的水平转移机制，属一般 HGT 生态；非质粒，仅作背景参考。"
   },
   {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01910-20",
+   "title": "The Shared Resistome of Human and Pig Microbiota Is Mobilized by Distinct Genetic Elements",
+   "authors": "Wang C, Song Y, Tang N, Zhang G, Leclercq S, Feng J",
+   "date": "2020-12-09",
+   "url": "https://doi.org/10.1128/aem.01910-20",
+   "grade": "high",
+   "takeaway": "人与猪肠道共有的高流行 ARG 由不同的 MGE 介导移动（据标题与摘要目的）。",
+   "reason": "肠道 mobilome–resistome 关联分析，可借鉴 ARG–MGE 共现思路；非婴儿纵向，故列 High。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2020.12.09.417816",
    "title": "The interplay between the bacterial capsule and mobile genetic elements determines direction and intensity of gene flux in Klebsiella pneumoniae.",
