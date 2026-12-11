@@ -46,6 +46,17 @@
    "reason": "可迁移：用 LMM 校正群体结构的基因共现分析，可借鉴到质粒货物模块与 ARG 的共转移和骨架关联研究。"
   },
   {
+   "source": "Curr Opin Microbiol",
+   "doi": "10.1016/j.mib.2020.02.002",
+   "title": "Horizontal transfer of antibiotic resistance genes in the human gut microbiome",
+   "authors": "McInnes R, McCallum G, Lamberte L, van Schaik W",
+   "date": "2020-03-03",
+   "url": "https://doi.org/10.1016/j.mib.2020.02.002",
+   "grade": "high",
+   "takeaway": "暂无摘要，按标题判断：Curr Opin Microbiol 综述，讨论人类肠道微生物组中 ARG 的水平转移。",
+   "reason": "主线 1/4 范围内的顶刊综述，可作肠道 mobilome/resistome 的背景梳理；无摘要故不判 core。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2020.02.28.969360",
    "title": "Within-patient evolution to piperacillin/tazobactam resistance in a clinical isolate of Escherichia coli due to IS26-mediated amplification of blaTEM-1B",
@@ -181,6 +192,17 @@
    "reason": "环境群落接合转移的 permissiveness 实验（FACS+16S），可借鉴于质粒宿主范围研究；但偏应用，仅供参考。"
   },
   {
+   "source": "Microb Genom",
+   "doi": "10.1099/mgen.0.000350",
+   "title": "Comparative genomics of global optrA-carrying Enterococcus faecalis uncovers a common chromosomal hotspot for optrA acquisition within a diversity of core and accessory genomes",
+   "authors": "Freitas A, Tedim A, Novais C, Lanza V, Peixe L",
+   "date": "2020-03-09",
+   "url": "https://doi.org/10.1099/mgen.0.000350",
+   "grade": "high",
+   "takeaway": "optrA 位于染色体 Tn6674（统一插入 ΔradC 热点）或中等大小质粒，两种骨架上 optrA 邻近区域几乎一致。",
+   "reason": "分析了耐药模块在染色体转座子与质粒骨架间的流动，可借鉴；但仅 27 个单一病原菌基因组，故不判 core。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2020.03.09.980862",
    "title": "Estimating the rate of plasmid transfer in liquid mating cultures",
@@ -205,6 +227,17 @@
    "grade": "high",
    "takeaway": "三株 mcr-1 大肠杆菌的 ARG 嵌套于转座子/整合子/质粒，并对 mcr-1 质粒做元数据系统发育分析（IncHI2、IncI2、IncX4）。",
    "reason": "分析了耐药模块在不同质粒间的同源重组与跨层级流动，符合 High 的骨架–模块例外；但以 mcr-1 单一耐药基因为对象，价值有限。"
+  },
+  {
+   "source": "Microb Genom",
+   "doi": "10.1099/mgen.0.000353",
+   "title": "Origin, maintenance and spread of antibiotic resistance genes within plasmids and chromosomes of bloodstream isolates of Escherichia coli",
+   "authors": "Goswami C, Fox S, Holden M, Connor M, Leanord A, Evans T",
+   "date": "2020-03-11",
+   "url": "https://doi.org/10.1099/mgen.0.000353",
+   "grade": "high",
+   "takeaway": "16株E. coli血流分离株的完整质粒/染色体：blaCTX-M15在染色体与质粒间重排，含dfrA7的整合子将甲氧苄啶与广谱耐药连锁。",
+   "reason": "分析了ARG模块在质粒与染色体（ICE/整合子）间的转位与重组，属MGE模块流动，但样本仅16株，可借鉴性有限。"
   },
   {
    "source": "bioRxiv",
@@ -271,6 +304,28 @@
    "reason": "人类口腔而非肠道，但长读长回收 MGE 的思路可迁移到质粒回收；属横断面描述，仅作参考。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00799-19",
+   "title": "Horizontal Plasmid Transfer Promotes the Dissemination of Asian Acute Hepatopancreatic Necrosis Disease and Provides a Novel Mechanism for Genetic Exchange and Environmental Adaptation",
+   "authors": "Fu S, Wei D, Yang Q, Xie G, Pang B, Wang Y",
+   "date": "2020-03-16",
+   "url": "https://doi.org/10.1128/msystems.00799-19",
+   "grade": "high",
+   "takeaway": "AHPND 传播分两步：V. parahaemolyticus 跨区域扩散加 AHPND 质粒水平转移；质粒还带来 IS 介导的基因交换并提升环境适应性。",
+   "reason": "虽为单一病原菌，但分析了质粒传播路线、宿主群体背景和 IS 介导的交换，可作质粒传播与 MGE 交互的参考。"
+  },
+  {
+   "source": "Microb Genom",
+   "doi": "10.1099/mgen.0.000351",
+   "title": "Symbiosis genes show a unique pattern of introgression and selection within a Rhizobium leguminosarum species complex",
+   "authors": "Cavassim M, Moeskjær S, Moslemi C, Fields B, Bachmann A, Vilhjálmsson B",
+   "date": "2020-03-16",
+   "url": "https://doi.org/10.1099/mgen.0.000351",
+   "grade": "high",
+   "takeaway": "196 株 R. leguminosarum 中 171 个基因跨物种 introgression，经接合介导，仅共生基因块呈高频 haplotype 富集。",
+   "reason": "属 MGE/HGT 进化：共生质粒与染色体基因跨物种流动，LD 分块与 gene-tree 遍历方法可借鉴于质粒模块分析。"
+  },
+  {
    "source": "Front Microbiol",
    "pmid": "32265856",
    "doi": "10.3389/fmicb.2020.00381",
@@ -320,6 +375,28 @@
    "reason": "命中主线 4：大规模质粒资源，分析多 replicon 与宿主范围，影响 replicon 分型和 read 归属，可用于质粒检出参考集。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.00385-20",
+   "title": "Protein-Mediated and RNA-Based Origins of Replication of Extrachromosomal Mycobacterial Prophages",
+   "authors": "Wetzel K, Aull H, Zack K, Garlena R, Hatfull G",
+   "date": "2020-03-24",
+   "url": "https://doi.org/10.1128/mbio.00385-20",
+   "grade": "high",
+   "takeaway": "分枝杆菌前噬菌体以染色体外形式复制，用 RepA 样蛋白或 RNA 系统起始，可衍生出拷贝数、相容性各异的质粒。",
+   "reason": "属于 phage-plasmid 的边界问题（主线4）；复制模块可用来识别宏基因组中的染色体外前噬菌体，但文章偏向载体工具。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.02590-19",
+   "title": "The Hypercomplex Genome of an Insect Reproductive Parasite Highlights the Importance of Lateral Gene Transfer in Symbiont Biology",
+   "authors": "Frost C, Siozios S, Nadal-Jimenez P, Brockhurst M, King K, Darby A",
+   "date": "2020-03-24",
+   "url": "https://doi.org/10.1128/mbio.02590-19",
+   "grade": "high",
+   "takeaway": "Arsenophonus nasoniae 基因组含 50+ 个 phage 来源区域和 17 个染色体外元件，MGE 构成其共生生物学基础。",
+   "reason": "共生菌中质粒与 prophage 的 MGE 复杂性及长读长完整组装，可借鉴于 MGE 边界与重叠；非人类肠道，仅列 High。"
+  },
+  {
    "source": "Nat Microbiol",
    "pmid": "32218510",
    "doi": "10.1038/s41564-020-0692-2",
@@ -356,6 +433,17 @@
    "grade": "high",
    "takeaway": "blaNDM-1 质粒上的 cryptic prophage 区域可提高转接合子对盐、温度、氧化和血清应激的存活，提示与 ARG 共选择。",
    "reason": "属质粒内 prophage 的功能实验，涉及 MGE 重叠与货物效应；单一临床质粒、湿实验，仅作参考。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.00452-20",
+   "title": "Toxin-Antitoxin Gene Pairs Found in Tn 3 Family Transposons Appear To Be an Integral Part of the Transposition Module",
+   "authors": "Lima-Mendez G, Oliveira Alvarenga D, Ross K, Hallet B, Van Melderen L, Varani A",
+   "date": "2020-03-30",
+   "url": "https://doi.org/10.1128/mbio.00452-20",
+   "grade": "high",
+   "takeaway": "Tn3 家族转座子中的 toxin-antitoxin 基因对似乎是 transposition module 的组成部分，可能参与确保转座后稳定入侵。",
+   "reason": "属 MGE 模块化进化与转座子–质粒维持机制，可迁移到质粒/转座子边界与货物模块分析；摘要无定量结果，故仅 High。"
   }
  ]
 }
