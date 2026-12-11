@@ -44,6 +44,17 @@
    "reason": "毒力货物（毒素基因）上质粒且跨谱系，是值得知道的 MGE 发现；可在肠道宏基因组中检索此质粒家族。"
   },
   {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00418-20",
+   "title": "The Association between Insertion Sequences and Antibiotic Resistance Genes",
+   "authors": "Razavi M, Kristiansson E, Flach C, Larsson D",
+   "date": "2020-09-01",
+   "url": "https://doi.org/10.1128/msphere.00418-20",
+   "grade": "high",
+   "takeaway": "系统分析 insertion sequences (IS) 与 ARG 的关联，找出 ARG-IS 关系particularly强的 IS、物种和环境。",
+   "reason": "属 MGE/HGT 生态（IS 介导 ARG 移动），可借鉴于质粒货物与 mobilome 分析；但摘要未涉及质粒群体或队列。"
+  },
+  {
    "source": "Nat Commun",
    "doi": "10.1038/s41467-020-18236-8",
    "title": "Flexible genes establish widespread bacteriophage pan-genomes in cryoconite hole ecosystems",
