@@ -319,6 +319,17 @@
    "reason": "噬菌体生态与维持的理论加实验，可推广；不涉及质粒或肠道宏基因组，故仅 High。"
   },
   {
+   "source": "Microb Genom",
+   "doi": "10.1099/mgen.0.000426",
+   "title": "Symbiosis islands of Loteae-nodulating Mesorhizobium comprise three radiating lineages with concordant nod gene complements and nodulation host-range groupings",
+   "authors": "Perry B, Sullivan J, Colombi E, Murphy R, Ramsay J, Ronson C",
+   "date": "2020-08-26",
+   "url": "https://doi.org/10.1099/mgen.0.000426",
+   "grade": "high",
+   "takeaway": "Mesorhizobium 共生 ICESym 分为三个辐射谱系，其 nod 基因组成与 Lotus 宿主范围分组一致，而非由宿主基因种决定。",
+   "reason": "ICE 的核心/附属基因泛基因组与模块进化可借鉴到质粒骨架+货物分析；样本为土壤根瘤菌，非肠道。"
+  },
+  {
    "source": "mSphere",
    "doi": "10.1128/msphere.00525-20",
    "title": "Tracking of Antibiotic Resistance Transfer and Rapid Plasmid Evolution in a Hospital Setting by Nanopore Sequencing",
