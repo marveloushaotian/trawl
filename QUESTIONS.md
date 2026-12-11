@@ -22,18 +22,6 @@ per topic:
 Not designed yet. Decide whether this becomes `src/topic.py` with `--from-pool`
 and `--fresh-search`, or stays an ad-hoc run.
 
-## 34 saved papers the fetchers never saw
-
-Measured 2026-11-29 against his Zotero: of 367 works published 2020 or later,
-235 are in the archive, 98 were graded low, and 34 were never fetched at all.
-All of their journals (mBio, Plasmid, AEM, NAR, Annu Rev Microbiol, Nat Commun)
-are in `journals_all`, so it is not a journal-list gap. At least three turned
-out to have been screened as bioRxiv preprints under a different DOI. The rest
-is unexplained; the likely cause is a mismatch between the publication date
-Crossref or PubMed reports and the year Zotero holds, which would put the paper
-outside the month being screened. Diagnose case by case before changing fetch
-windows.
-
 ## The same work appearing twice in the archive
 
 15 groups, 30 entries: a preprint and its journal version, in different months,

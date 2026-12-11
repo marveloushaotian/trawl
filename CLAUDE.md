@@ -59,8 +59,19 @@ rules.
 - `archive.screened_index()` reads the per-month audit TSVs and gives
   paper-level protection, which the 60-day `data/screened.tsv` cannot. Keep
   both: the ledger catches same-week repeats, the index catches everything else.
-- Re-grading a month on purpose needs `--replace`. The whole archive is 84
-  months and about $80 of API time; do not reach for it to fix one paper.
+- `--replace` fetches a whole month again, ignoring coverage, but still skips
+  every paper in `screened_index()`: it pays only for papers no run has graded,
+  which makes it the way to recover what a fetch bug dropped. Grading a paper a
+  second time on purpose means removing its audit row first.
+
+## Dates
+
+- A paper's `date` decides which month it is filed under, and `backfill.py`
+  drops any candidate dated outside the month it is screening. Crossref is
+  queried by DOI registration (`created`), so its records are dated the earlier
+  of `published-online` and `created`, never the print or issue date: ASM
+  journals deposit no online date, and their issue date falls a month or two
+  later, outside the window the paper was fetched in.
 
 ## When a run is due
 

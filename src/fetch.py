@@ -189,12 +189,21 @@ def _strip_jats(t: str) -> str:
 
 
 def _crossref_date(x: dict) -> str:
-    for k in ("published-online", "published-print", "published", "created"):
+    """When the paper first appeared: the earlier of online publication and DOI
+    registration. The print or issue date comes only as a last resort: ASM journals
+    deposit no online date, and their issue date falls a month or two after the
+    paper is out, outside the created-date window the query selected it by."""
+    def ymd(k: str) -> str:
         parts = (x.get(k) or {}).get("date-parts") or []
-        if parts and parts[0] and parts[0][0]:
-            p = parts[0] + [1, 1]
-            return f"{p[0]}-{p[1]:02d}-{p[2]:02d}"
-    return ""
+        if not (parts and parts[0] and parts[0][0]):
+            return ""
+        p = parts[0] + [1, 1]
+        return f"{p[0]}-{p[1]:02d}-{p[2]:02d}"
+
+    first = [d for d in (ymd("published-online"), ymd("created")) if d]
+    if first:
+        return min(first)
+    return ymd("published-print") or ymd("published")
 
 
 def _crossref_query(issns: list[str], start: date, end: date) -> list[dict]:

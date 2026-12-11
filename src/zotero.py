@@ -51,6 +51,13 @@ def h(doi: str) -> str:
     return hashlib.sha1(doi.lower().encode()).hexdigest()[:16]
 
 
+def title_key(title: str) -> str:
+    """The key trawl dedupes on, so a journal version skipped because its preprint
+    was already graded under the same title is matched to that grade. Same rule as
+    run.norm_title, copied so this script runs without the runner's dependencies."""
+    return "t:" + re.sub(r"[^a-z0-9]", "", re.sub(r"<[^>]+>", "", title or "").lower())[:120]
+
+
 def doi_of_url(url: str) -> str | None:
     """The DOI a trawl record points at. bioRxiv moved to the 10.64898 prefix in 2026
     and its URLs carry no version suffix, so strip `v<N>` only when it is there."""
@@ -81,16 +88,17 @@ def read_library(path: Path) -> list[dict]:
         key = re.sub(r"\W+", "", (title or "").lower())[:60]
         if key in by_title:                      # same work stored twice
             by_title[key]["dois"] |= dois
+            by_title[key]["titles"].add(title_key(title))
             continue
         rec = {"year": (date or "")[:4], "title": title or "",
-               "journal": journal or "", "dois": dois}
+               "journal": journal or "", "dois": dois, "titles": {title_key(title)}}
         by_title[key] = rec
         items.append(rec)
     return items
 
 
 def archive_sets() -> tuple[set[str], set[str]]:
-    """(selected, screened) as DOI hashes, from the per-month store and the audit."""
+    """(selected, screened) as DOI hashes and title keys, from the per-month store and the audit."""
     selected = set()
     for f in sorted(glob.glob(str(ROOT / "data/archive/months/*.json"))):
         for it in json.loads(Path(f).read_text())["items"]:
@@ -100,6 +108,7 @@ def archive_sets() -> tuple[set[str], set[str]]:
             d = doi_of_url(it.get("url", ""))
             if d:
                 selected.add(h(d))
+            selected.add(title_key(it.get("title", "")))
     screened = set()
     for f in sorted(glob.glob(str(ROOT / "data/archive/screened/*.tsv"))):
         for line in Path(f).read_text().splitlines()[1:]:
@@ -108,6 +117,7 @@ def archive_sets() -> tuple[set[str], set[str]]:
                 d = doi_of_url(parts[5])
                 if d:
                     screened.add(h(d))
+                screened.add(title_key(parts[4]))
     return selected, screened
 
 
@@ -123,7 +133,7 @@ def overlap(items: list[dict], since: int) -> None:
     for rec in items:
         if not (rec["year"].isdigit() and int(rec["year"]) >= since):
             continue
-        hs = {h(d) for d in rec["dois"]}
+        hs = {h(d) for d in rec["dois"]} | rec["titles"]
         where = "selected" if hs & selected else ("graded low" if hs & screened else "never fetched")
         buckets[where].append(rec)
 
