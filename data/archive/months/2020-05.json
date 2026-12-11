@@ -159,6 +159,17 @@
    "reason": "不涉及质粒和肠道，但检验HGT速率与选择的统一框架可借鉴到质粒货物（ARG）频率的解释。"
   },
   {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00971-19",
+   "title": "To Dereplicate or Not To Dereplicate?",
+   "authors": "Evans J, Denef V",
+   "date": "2020-05-20",
+   "url": "https://doi.org/10.1128/msphere.00971-19",
+   "grade": "high",
+   "takeaway": "MAG 是否去冗余（dereplication）：保留相近 MAG 利于群体基因组分析，但会干扰质量评估和 abundance 推断。",
+   "reason": "冗余参考集会造成 read 归属偏差，与质粒目录的 read mapping 问题相通；仅为观点文章，可借鉴思路。"
+  },
+  {
    "source": "Trends Microbiol",
    "pmid": "32448764",
    "doi": "10.1016/j.tim.2020.04.012",
@@ -229,6 +240,17 @@
    "grade": "high",
    "takeaway": "18 株 E. coli 的 CRISPRi 筛选显示基因必需性变异不遵循系统发育，MGE 可使核心基因变为必需。",
    "reason": "涉及 MGE 与宿主基因组的上位互作，可借鉴于宿主背景约束质粒/MGE 的研究；但非质粒检出主线，仅列 High。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00349-20",
+   "title": "Comparative Analysis of AbaR-Type Genomic Islands Reveals Distinct Patterns of Genetic Features in Elements with Different Backbones",
+   "authors": "Bi D, Zheng J, Xie R, Zhu Y, Wei R, Ou H",
+   "date": "2020-05-26",
+   "url": "https://doi.org/10.1128/msphere.00349-20",
+   "grade": "high",
+   "takeaway": "大规模比较 AbaR 基因组岛：骨架类型决定结构调控特征、ARG 谱、插入位点与宿主克隆分布。",
+   "reason": "属 MGE 骨架+货物模块化进化（主线4），虽限于鲍曼不动杆菌，但骨架与模块关联分析可借鉴。"
   },
   {
    "source": "BMC Microbiol",
