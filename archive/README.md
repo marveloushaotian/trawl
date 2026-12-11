@@ -74,7 +74,7 @@ Every selected paper, one file per calendar month, by publication date. The dail
 | [2021-05](2021-05.md) | 4546 | 35 | 2 | complete |
 | [2021-04](2021-04.md) | 4340 | 22 | 1 | complete |
 | [2021-03](2021-03.md) | 4890 | 29 | 0 | complete |
-| [2021-02](2021-02.md) | 4500 | 32 | 1 | complete |
+| [2021-02](2021-02.md) | 4604 | 32 | 1 | complete |
 | [2021-01](2021-01.md) | 5342 | 38 | 2 | complete |
 | [2020-12](2020-12.md) | 4225 | 29 | 1 | complete |
 | [2020-11](2020-11.md) | 4431 | 31 | 2 | complete |
