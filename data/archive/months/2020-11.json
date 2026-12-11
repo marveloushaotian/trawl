@@ -107,6 +107,17 @@
    "reason": "非人类肠道但方法可迁移：可借鉴质粒/噬菌体–宿主时间序列线性建模与 CRISPR 质粒–宿主网络用于婴儿队列。"
   },
   {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00917-20",
+   "title": "Dissemination and Stability of the bla NDM-5 -Carrying IncX3-Type Plasmid among Multiclonal Klebsiella pneumoniae Isolates",
+   "authors": "Zhu W, Wang X, Qin J, Liang W, Shen Z",
+   "date": "2020-11-03",
+   "url": "https://doi.org/10.1128/msphere.00917-20",
+   "grade": "high",
+   "takeaway": "相似的 46-kb IncX3 blaNDM-5 质粒在多克隆 K. pneumoniae 间传播，无抗生素下仍稳定，接合转移部分贡献其维持。",
+   "reason": "涉及质粒传播谱系跨克隆背景与接合辅助的稳定性，可借鉴质粒维持理论；但限于临床分离株。"
+  },
+  {
    "source": "ISME J",
    "doi": "10.1038/s41396-020-00819-4",
    "title": "Plasmid- and strain-specific factors drive variation in ESBL-plasmid spread in vitro and in vivo",
@@ -193,6 +204,17 @@
    "grade": "core",
    "takeaway": "在约 14000 个噬菌体和质粒中鉴定出 780 个 phage-plasmid，分为 8 个家族；噬菌体基因保守，质粒基因可变。",
    "reason": "命中主线 4 的 phage-plasmid 边界与模块化进化；可用来检查质粒目录中的噬菌体污染和 read 归属。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00759-20",
+   "title": "Characterization of the Plasmidome Encoding Carbapenemase and Mechanisms for Dissemination of Carbapenem-Resistant Enterobacteriaceae",
+   "authors": "Abe R, Akeda Y, Sugawara Y, Takeuchi D, Matsumoto Y, Motooka D",
+   "date": "2020-11-09",
+   "url": "https://doi.org/10.1128/msystems.00759-20",
+   "grade": "high",
+   "takeaway": "230 株 CRE 的 plasmidome 分析：pKPI-6 质粒跨不同遗传背景菌株传播，并出现衍生变体及 blaIMP-6 染色体整合。",
+   "reason": "分析了质粒谱系与宿主克隆背景的关系及衍生质粒演化，属质粒传播路线群体层面结论，可借鉴。"
   },
   {
    "source": "PLoS One",
