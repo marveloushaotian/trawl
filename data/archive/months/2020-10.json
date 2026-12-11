@@ -241,6 +241,17 @@
    "reason": "不涉及质粒，但菌株水平群体结构可借鉴到质粒–宿主的菌株级关联与宿主预测。"
   },
   {
+   "source": "Microb Genom",
+   "doi": "10.1099/mgen.0.000459",
+   "title": "Identification of the conjugative and mobilizable plasmid fragments in the plasmidome using sequence signatures",
+   "authors": "Fang Z, Zhou H",
+   "date": "2020-10-19",
+   "url": "https://doi.org/10.1099/mgen.0.000459",
+   "grade": "core",
+   "takeaway": "PlasTrans：用密码子使用信息熵与CNN，从plasmidome短片段识别可接合/可移动质粒，AUC 84–91%。",
+   "reason": "命中主线3：面向宏基因组碎片的质粒分型注释新工具，可与MOB-suite对比并补充转移性注释。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2020.10.18.344697",
    "title": "METAMVGL: a multi-view graph-based metagenomic contig binning algorithm by integrating assembly and paired-end graphs",
@@ -404,6 +415,17 @@
    "grade": "high",
    "takeaway": "MAG 构建中重复序列、组成异常区和移动元件基因（含质粒）系统性地未被 binning，造成偏差。",
    "reason": "可迁移的 binning 偏差证据：解释质粒/MGE 为何在 MAG 中缺失，可借鉴于质粒回收方法评估。"
+  },
+  {
+   "source": "Microb Genom",
+   "doi": "10.1099/mgen.0.000455",
+   "title": "Comprehensive screening of genomic and metagenomic data reveals a large diversity of tetracycline resistance genes",
+   "authors": "Berglund F, Böhm M, Martinsson A, Ebmeyer S, Österlund T, Johnning A",
+   "date": "2020-10-30",
+   "url": "https://doi.org/10.1099/mgen.0.000455",
+   "grade": "high",
+   "takeaway": "用概率模型筛查基因组/宏基因组，预测1254个四环素耐药基因（195个家族，164个为新），并推断其MGE定位与跨门HGT。",
+   "reason": "属resistome与MGE介导HGT的进化研究；其profile HMM挖掘新ARG的思路可迁移到质粒货物ARG注释，但非质粒专门研究。"
   },
   {
    "source": "bioRxiv",
