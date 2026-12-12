@@ -88,6 +88,17 @@
    "reason": "人类肠道纵向宿主–MGE 互作证据；可借鉴 spacer 网络做质粒/噬菌体宿主关联，但仅限单一物种、基于分离株。"
   },
   {
+   "source": "Science",
+   "doi": "10.1126/science.abj6856",
+   "title": "The widespread IS200/IS605 transposon family encodes diverse programmable RNA-guided endonucleases",
+   "authors": "Altae-Tran H, Kannan S, Demircioglu F, Oshiro R, Nety S, McKay L",
+   "date": "2021-09-09",
+   "url": "https://doi.org/10.1126/science.abj6856",
+   "grade": "high",
+   "takeaway": "IS200/IS605 转座子编码的 IscB、IsrB、TnpB 是可重编程的 RNA 引导 DNA 核酸酶（OMEGA 系统），见于所有生命域，并揭示 IsrB/IscB 与 Cas9 的进化关系。",
+   "reason": "转座子编码功能模块及其进化起源，属 MGE 进化与基因家族共享；偏湿实验，但可作 MGE 上防御相关系统的背景参考。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2021.09.10.459728",
    "title": "MetaCoAG: Binning Metagenomic Contigs via Composition, Coverage and Assembly Graphs",
@@ -304,6 +315,17 @@
    "grade": "high",
    "takeaway": "用大型宏基因组库映射约三分之一的20万+ CRISPR spacer，得到200多种亚型特异 PAM，并揭示链偏好与系统共享。",
    "reason": "spacer 映射可连接 MGE 与宿主，思路可迁移到质粒–宿主预测；但摘要未专门分析质粒，故标 High。"
+  },
+  {
+   "source": "Cell Host Microbe",
+   "doi": "10.1016/j.chom.2021.09.002",
+   "title": "Prophages encode phage-defense systems with cognate self-immunity",
+   "authors": "Owen S, Wenner N, Dulberger C, Rodwell E, Bowers-Barnard A, Quinones-Olvera N",
+   "date": "2021-09-30",
+   "url": "https://doi.org/10.1016/j.chom.2021.09.002",
+   "grade": "high",
+   "takeaway": "暂无摘要，按标题判断：prophage 编码的 phage-defense system 带有配套的 self-immunity 机制。",
+   "reason": "防御系统位于 prophage 这一 MGE 上，属 MGE 与宿主互作；可借鉴到 mobilome 货物分析，需读全文确认。"
   }
  ]
 }
