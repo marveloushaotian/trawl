@@ -168,6 +168,18 @@
    "reason": "虽为单一质粒报告，但解析了骨架与模块的嵌套及 MGE 边界，IE-545 和 shufflon 跨骨架与染色体出现，可借鉴于模块化进化。"
   },
   {
+   "source": "Biol Direct",
+   "pmid": "43087037",
+   "doi": "10.1186/s13062-026-00966-2",
+   "title": "Gene-sharing networks and evolutionary modules define the genetic landscape of Shigella bacteriophages.",
+   "authors": "Kayet P, Basak S",
+   "date": "2026-09-02",
+   "url": "https://doi.org/10.1186/s13062-026-00966-2",
+   "grade": "high",
+   "takeaway": "371个Shigella噬菌体基因组的gene-sharing网络显示骨架+可变模块的两层结构，temperate phage充当进化桥梁。",
+   "reason": "噬菌体模块化与马赛克进化，可借鉴其gene-sharing网络和模块分析思路用于质粒/MGE分类；但限于单一属宿主。"
+  },
+  {
    "source": "Genome Biol Evol",
    "pmid": "42535547",
    "doi": "10.1093/gbe/evag192",
@@ -215,6 +227,18 @@
    "grade": "high",
    "takeaway": "1200 株 E. coli 基因组中，F-like 质粒完整 transfer operon 比例在家禽中显著高于牛、猪，replicon 法无法体现此差异。",
    "reason": "按 transfer operon 而非 replicon 估计质粒转移潜力，并探讨宿主环境选择，可借鉴到质粒功能注释与宿主约束分析。"
+  },
+  {
+   "source": "BMC Genomics",
+   "pmid": "43104297",
+   "doi": "10.1186/s12864-026-13319-0",
+   "title": "Geographical variation and antibiotic exposure-associated perturbation of the early-life children's gut resistome.",
+   "authors": "Ohore OE, Zhou S, Zhang J, Odinga ES, Zhang J, Kpokiri EE",
+   "date": "2026-09-07",
+   "url": "https://doi.org/10.1186/s12864-026-13319-0",
+   "grade": "core",
+   "takeaway": "六国 0-24 月婴幼儿粪便宏基因组显示，抗生素暴露使 resistome 丰度下降，地域、喂养方式和年龄决定其结构。",
+   "reason": "属早期生命队列 resistome 在抗生素扰动下的研究，命中主线 1；可对照质粒携带的 ARG。"
   },
   {
    "source": "Nat Commun",
@@ -387,6 +411,17 @@
    "grade": "high",
    "takeaway": "Biofilm空间限制和superinfection immunity使temperate phage溶原菌呈负频率依赖选择，限制其自身扩散。",
    "reason": "噬菌体生态的理论+实验，溶原代价与选择模型可迁移到MGE维持与传播研究；但非肠道、非质粒。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.01899-26",
+   "title": "A plasmid-encoded genetic switch orchestrates the bacterial virulence-fitness trade-off to drive antibiotic resistance dissemination",
+   "authors": "Wei H, Yang W, Zhang T, Xu W, Wu K, Kong L",
+   "date": "2026-09-16",
+   "url": "https://doi.org/10.1128/mbio.01899-26",
+   "grade": "high",
+   "takeaway": "IncFII 质粒编码的 T1FR 锁定 fimS 开关抑制 type 1 fimbria，并重编程碳代谢抵消质粒 fitness cost、提高接合效率",
+   "reason": "属质粒适应性代价补偿与维持传播的实验研究；虽为单蛋白湿实验，但可作质粒货物与宿主互作的参考。"
   },
   {
    "source": "Res Sq",
@@ -662,6 +697,17 @@
    "grade": "high",
    "takeaway": "病毒 anti-defense systems 受基因组容量、lifestyle 和宿主免疫约束，并随重金属胁迫梯度变化",
    "reason": "土壤噬菌体群落生态，结论可推广；可借鉴 ADS 与宿主防御共变分析，用于质粒/噬菌体联合研究。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01374-26",
+   "title": "Comparative genomic analysis of the bla OXA-23 -carrying plasmids",
+   "authors": "Weng J, Li X, Yang Z, Huang H, Zhan S",
+   "date": "2026-09-29",
+   "url": "https://doi.org/10.1128/spectrum.01374-26",
+   "grade": "high",
+   "takeaway": "RefSeq 中 bla OXA-23 质粒主要属 PTU-Pse5 与 PTU-Pse1，基因位于 Tn2006/2008/2009 复合转座子内，推测可接合。",
+   "reason": "做了 PTU 谱系和转座子货物模块的分析，不只是监测；可参考其 PTU 与 replicon 分型流程。"
   },
   {
    "source": "bioRxiv",
