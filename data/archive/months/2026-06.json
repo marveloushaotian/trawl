@@ -192,6 +192,28 @@
    "reason": "属 MGE/prophage 间相互作用与整合进化，可借鉴到 MGE 边界与共整合分析；但仅限单一病原，故不标 core。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.00693-26",
+   "title": "Active prophages as key drivers of microbial adaptation in global soil ecosystems",
+   "authors": "Ai C, Tang X, Han H, He Y, Zhang H, Liu C",
+   "date": "2026-06-15",
+   "url": "https://doi.org/10.1128/mbio.00693-26",
+   "grade": "high",
+   "takeaway": "构建全球土壤活跃 prophage 数据库 GSAPD（21,397 个），其基因组更大、AMG 更富集于碳氮硫循环与重金属抗性。",
+   "reason": "土壤噬菌体生态，prophage 识别与活跃性判定思路可迁移到肠道 prophage/MGE 研究；非人类肠道，故不判 core。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00460-26",
+   "title": "Biofilm-forming traits enrich the plasmid diversity and functional potential in particle-attached bacteria in coastal ecosystems",
+   "authors": "Mao Z, Jiang M, Zhao Z, Xu S, Wang H, Chen K",
+   "date": "2026-06-15",
+   "url": "https://doi.org/10.1128/spectrum.00460-26",
+   "grade": "high",
+   "takeaway": "沿海水体 PA 组分比 FL 组分富集更多样、可接合的质粒，与 biofilm 基因及 ARG/金属抗性相关",
+   "reason": "环境质粒生态且结论可推广（生活方式与质粒维持/转移），可借鉴质粒中心宏基因组分析思路。"
+  },
+  {
    "source": "PLoS Biol",
    "pmid": "42296092",
    "doi": "10.1371/journal.pbio.3003842",
@@ -202,6 +224,17 @@
    "grade": "high",
    "takeaway": "模型加>40,000基因组分析：RM系统与ARG呈跨物种负相关、物种内正相关，由eco-evo反馈驱动。",
    "reason": "宿主防御系统约束MGE获得（主线6），模型与跨尺度分析思路可借鉴到质粒宿主范围研究。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00479-26",
+   "title": "Mobile genetic elements shape the evolution and adaptation of the marine Sulfitobacter genus",
+   "authors": "Guzel M, May F, Buchan A",
+   "date": "2026-06-15",
+   "url": "https://doi.org/10.1128/msystems.00479-26",
+   "grade": "high",
+   "takeaway": "153 个 Sulfitobacter 质粒：种内高度保守、60% 呈 mosaicism，IS 在质粒上富集约九倍，并有 280 kb 质粒整合入染色体。",
+   "reason": "海洋属级质粒群体结构与模块化/IS 马赛克进化，网络聚类思路可借鉴到主线 4；非人类肠道，故判 High。"
   },
   {
    "source": "bioRxiv",
@@ -460,6 +493,17 @@
    "grade": "high",
    "takeaway": "516个Xanthomonas完整基因组中，接合/可移动质粒、ICE、IME占泛基因组3.6%至28.3%，与宿主防御系统相关。",
    "reason": "涉及宿主防御系统对MGE库的约束（主线6）及跨MGE类型比较，可迁移；但对象是植物病原属，非肠道。"
+  },
+  {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.00654-26",
+   "title": "Genomic diversity and topical antimicrobial resistance in Staphylococcus aureus from clinical and carriage populations in the New York–New Jersey region",
+   "authors": "Terlecky A, Thom K, Kan V, Jiang J, Sashkina E, Yen K",
+   "date": "2026-06-30",
+   "url": "https://doi.org/10.1128/aac.00654-26",
+   "grade": "high",
+   "takeaway": "2,330株S. aureus中，长读长鉴定出三类携带mupA的质粒（接合型、可移动型、不可移动型），其宿主谱系分布不同。",
+   "reason": "虽是单一病原菌监测，但分析了质粒移动性类型与宿主克隆背景的关系，可借鉴到质粒–宿主范围分析。"
   },
   {
    "source": "Microbiol Spectr",
