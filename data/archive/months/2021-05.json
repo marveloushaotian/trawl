@@ -213,6 +213,17 @@
    "reason": "人类肠道 MGE 的古代基线可作参照；古 DNA 组装与 binning 方法可迁移，但质粒未单独分析。"
   },
   {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00223-21",
+   "title": "Staphylococcus epidermidis Phages Transduce Antimicrobial Resistance Plasmids and Mobilize Chromosomal Islands",
+   "authors": "Fišarová L, Botka T, Du X, Mašlaňová I, Bárdy P, Pantůček R",
+   "date": "2021-05-12",
+   "url": "https://doi.org/10.1128/msphere.00223-21",
+   "grade": "high",
+   "takeaway": "S. epidermidis 噬菌体可转导耐药质粒并动员染色体岛（SaPI 类），摘要仅有背景，按标题判断。",
+   "reason": "噬菌体介导质粒转移的实验研究，属噬菌体–质粒互作与 MGE 间动员，可借鉴于质粒传播途径。"
+  },
+  {
    "source": "Microbiome",
    "doi": "10.1186/s40168-021-01060-7",
    "title": "Strain engraftment competition and functional augmentation in a multi-donor fecal microbiota transplantation trial for obesity",
