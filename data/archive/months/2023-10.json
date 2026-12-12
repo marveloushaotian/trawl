@@ -219,6 +219,17 @@
    "reason": "这是 MGE 对抗宿主防御的普适策略，且在质粒中也有。可借鉴其 Racr 候选筛查思路，用于质粒货物和宿主防御的分析。"
   },
   {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00441-23",
+   "title": "Evolution and exchange of plasmids in pathogenic Neisseria",
+   "authors": "Yee W, Elsener T, Cehovin A, Maiden M, Tang C",
+   "date": "2023-10-18",
+   "url": "https://doi.org/10.1128/msphere.00441-23",
+   "grade": "high",
+   "takeaway": "pConj 质粒起源于 N. meningitidis，至少两次转入 N. gonorrhoeae，第二次伴随接合机器改变、接合效率降低。",
+   "reason": "分析了质粒跨物种传播路线、谱系与宿主克隆背景及接合模块变化，属质粒进化，不按单病原监测判 low。"
+  },
+  {
    "source": "Int J Mol Sci",
    "pmid": "37894982",
    "doi": "10.3390/ijms242015302",
@@ -231,6 +242,17 @@
    "reason": "属肠道噬菌体基因组发现，提示 virome 基因预测需考虑替代遗传密码；非质粒也非纵向研究。"
   },
   {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00268-23",
+   "title": "Orientia tsutsugamushi: comprehensive analysis of the mobilome of a highly fragmented and repetitive genome reveals the capacity for ongoing lateral gene transfer in an obligate intracellular bacterium",
+   "authors": "Giengkam S, Kullapanich C, Wongsantichon J, Adcox H, Gillespie J, Salje J",
+   "date": "2023-10-18",
+   "url": "https://doi.org/10.1128/msphere.00268-23",
+   "grade": "high",
+   "takeaway": "Orientia tsutsugamushi 的 RAGE（ICE）高拷贝但多已降解，两株含完整 F-T4SS 的 RAGE，提示仍可横向转移。",
+   "reason": "属一般 MGE/ICE 进化与降解及 GTA 重叠的案例，可借鉴 MGE 边界与重复元件处理；非肠道、非质粒。"
+  },
+  {
    "source": "PLoS One",
    "doi": "10.1371/journal.pone.0293169",
    "title": "Importance of mobile genetic elements for dissemination of antimicrobial resistance in metagenomic sewage samples across the world",
@@ -240,6 +262,17 @@
    "grade": "high",
    "takeaway": "677 份全球污水宏基因组经 read mapping 定量 MGE 与 ARG，用共丰度推断 MGE 的 ARG 携带与宿主范围。",
    "reason": "非人类肠道，但 MGE–ARG–宿主共丰度的思路可借鉴到质粒纵向队列；属环境 MGE 生态且方法可推广。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00883-23",
+   "title": "Mobilome-driven partitions of the resistome in Salmonella",
+   "authors": "Jia C, Wang Z, Huang C, Teng L, Zhou H, An H",
+   "date": "2023-10-19",
+   "url": "https://doi.org/10.1128/msystems.00883-23",
+   "grade": "high",
+   "takeaway": "1,817 个 Salmonella 完整基因组中，质粒携带 69.8% 的 ARG；prophage（RCS47、SJ46）参与质粒可塑性与 ARG 获得。",
+   "reason": "虽为单一病原菌，但在质粒群体层面分析了 prophage–质粒的重组与 ARG 货物流动，可借鉴于 MGE 边界与模块化研究。"
   },
   {
    "source": "Appl Microbiol Biotechnol",
