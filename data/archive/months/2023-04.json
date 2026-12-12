@@ -88,6 +88,17 @@
    "reason": "噬菌体版的组装图提取方法，思路可迁移到 metaplasmidSPAdes/SCAPP 式质粒回收及近似变体区分；非质粒直接研究，故为 High。"
   },
   {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00107-23",
+   "title": "Preceding Host History of Conjugative Resistance Plasmids Affects Intra- and Interspecific Transfer Potential from Biofilm",
+   "authors": "Jonsdottir I, Given C, Penttinen R, Jalasvuori M",
+   "date": "2023-04-05",
+   "url": "https://doi.org/10.1128/msphere.00107-23",
+   "grade": "high",
+   "takeaway": "RP4 质粒在 E. coli 与 K. pneumoniae 中的宿主历史不同，会影响其在 biofilm 中的种内/种间接合转移与 evolutionary rescue 潜力。",
+   "reason": "属质粒–宿主互作与接合转移的实验进化，可迁移到质粒维持与传播理论；非直接命中主线，判 High。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2023.04.05.535656",
    "title": "The role of plasmids in the gut microbiome during the first year of life",
@@ -382,6 +393,28 @@
    "grade": "high",
    "takeaway": "模型与实验表明，MGE（如噬菌体）对群落结构的影响会随 MGE 多样性增加而减弱，拮抗性 MGE 可相互抵消。",
    "reason": "属一般 MGE 群落生态，提示多种 MGE 共存时需联合分析；摘要未提质粒细节，故标 High。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.05254-22",
+   "title": "First-Day-of-Life Rectal Swabs Fail To Represent Meconial Microbiota Composition and Underestimate the Presence of Antibiotic Resistance Genes",
+   "authors": "Graspeuntner S, Lupatsii M, Dashdorj L, Rody A, Rupp J, Bossung V",
+   "date": "2023-04-25",
+   "url": "https://doi.org/10.1128/spectrum.05254-22",
+   "grade": "high",
+   "takeaway": "按标题判断：出生首日直肠拭子不能代表胎粪菌群组成，并低估 ARG 的检出。",
+   "reason": "摘要不完整；对新生儿 resistome 队列的采样设计有参考价值，但非纵向、不涉及质粒。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03158-22",
+   "title": "Insertion Sequences Determine Plasmid Adaptation to New Bacterial Hosts",
+   "authors": "Wedel E, Bernabe-Balas C, Ares-Arroyo M, Montero N, Santos-Lopez A, Mazel D",
+   "date": "2023-04-25",
+   "url": "https://doi.org/10.1128/mbio.03158-22",
+   "grade": "high",
+   "takeaway": "标题提示：插入序列（IS）决定 ColE1-like 质粒 pB1000（携带 bla ROB-1）对新宿主的适应；摘要被截断，无结果细节。",
+   "reason": "属质粒适应新宿主与 IS 介导的质粒进化，可迁移到质粒宿主范围和 MGE 互作分析；摘要不全，不判 core。"
   },
   {
    "source": "Plasmid",
