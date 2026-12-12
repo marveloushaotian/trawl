@@ -34,6 +34,17 @@
    "reason": "质粒与噬菌体对群落生态的联合影响，属实验研究；FBA 加交叉喂养设计可借鉴，但不涉及宏基因组。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01462-24",
+   "title": "Double carbapenemases in Klebsiella pneumoniae blood isolates: dissemination in a single medical center via multiple plasmids and a variety of highly efficient clones",
+   "authors": "Rigatou A, Afolayan A, Tatsi E, Deliolanis I, Michos A, Reuter S",
+   "date": "2025-02-03",
+   "url": "https://doi.org/10.1128/aac.01462-24",
+   "grade": "high",
+   "takeaway": "单中心 24 株 KPC+VIM-1 双碳青霉烯酶 Kp 血流分离株：各基因位于不同质粒群，第二个基因靠额外获得质粒，相同质粒见于同谱系及跨谱系。",
+   "reason": "虽是单医院报告，但分析了质粒谱系与克隆背景的关系及质粒融合，可作质粒–宿主克隆关联的参考。"
+  },
+  {
    "source": "Environ Microbiol",
    "doi": "10.1111/1462-2920.70048",
    "title": "Genetic Transfer in Action: Uncovering DNA Flow in an Extremophilic Microbial Community",
@@ -68,6 +79,17 @@
    "grade": "high",
    "takeaway": "7PET霍乱弧菌在孟加拉国内MGE与噬菌体防御系统快速得失，与噬菌体ICP1抗防御系统变化同步，并关联疾病严重度与外传。",
    "reason": "病原流行病学为主，但MGE、抗噬菌体元件与噬菌体共演化的群体基因组分析可借鉴到噬菌体–MGE共变研究。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03010-24",
+   "title": "Study of the probability of resistance to phage infection in a collection of clinical isolates of P s eudomonas aeruginosa in relation to the presence of Pf phages",
+   "authors": "Blasco L, Ibarguren-Quiles C, López-Causape C, Armán L, Barrio-Pujante A, Bleriot I",
+   "date": "2025-02-05",
+   "url": "https://doi.org/10.1128/spectrum.03010-24",
+   "grade": "high",
+   "takeaway": "CF 临床分离株中发现 12 个新 Pf 噬菌体，其编码 8 个 anti-phage defense systems，噬菌体抗性与 Pf 及其所带防御系统相关。",
+   "reason": "防御系统位于 prophage 上，符合 High 条件；但仅为单一病原菌分离株，价值有限。"
   },
   {
    "source": "Int J Antimicrob Agents",
@@ -201,6 +223,16 @@
    "reason": "属质粒维持理论与实验进化，含数学模型和肠杆菌基因组调查；可用于解释纵向队列中质粒稳定性。"
   },
   {
+   "source": "Plasmid",
+   "doi": "10.1016/j.plasmid.2025.102743",
+   "title": "SGI1 excludes IncA and IncC plasmids",
+   "authors": "Ambrose S, Hall R",
+   "date": "2025-02-11",
+   "url": "https://doi.org/10.1016/j.plasmid.2025.102743",
+   "grade": "high",
+   "takeaway": "暂无摘要，按标题判断：SGI1 基因组岛可排斥 IncA 和 IncC 质粒，涉及 MGE 间互作。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2025.02.12.637893",
    "title": "Mobile genetic elements that shape microbial diversity and functions inthawing permafrost soils",
@@ -291,6 +323,16 @@
    "reason": "属质粒维持与传播理论，且统一比较 phage 与 plasmid，可借鉴于解释肠道质粒–噬菌体共变；综述最多 High。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.02852-24",
+   "title": "Large-scale genomic analysis reveals significant role of insertion sequences in antimicrobial resistance of Acinetobacter baumannii",
+   "authors": "Xie F, Wang L, Li S, Hu L, Wen Y, Li X",
+   "date": "2025-02-20",
+   "url": "https://doi.org/10.1128/mbio.02852-24",
+   "grade": "high",
+   "takeaway": "A. baumannii 中 ARG 加 IS 元件显著提升 AMR 表型预测，long-read 验证 IS–ARG 保守序列模式。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2025.02.20.638934",
    "title": "RNA-guided nucleases enable a gene drive of insertion sequences in plasmids",
@@ -331,6 +373,17 @@
    "reason": "属质粒维持与竞争的实验研究，可解释 IncI2 质粒的持续存在；可借鉴于质粒纵向持续性分析。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00957-24",
+   "title": "Analysis of co-occurrence of type II toxin–antitoxin systems and antibiotic resistance determinants in Staphylococcus aureus",
+   "authors": "Bukowski M, Banasik M, Chlebicka K, Bednarczyk K, Bonar E, Sokołowska D",
+   "date": "2025-02-27",
+   "url": "https://doi.org/10.1128/msystems.00957-24",
+   "grade": "high",
+   "takeaway": "S. aureus 中 type II TA 系统与 AR 决定因子呈负相关；TA 从质粒迁移到染色体后被失活，影响 MGE 传播与进化。",
+   "reason": "涉及质粒维持与 MGE（SCCmec）上 TA 系统的进化，可迁移；但限于单一病原菌，故仅 High。"
+  },
+  {
    "source": "Nucleic Acids Res",
    "doi": "10.1093/nar/gkaf118",
    "title": "Development of a quantitative metagenomic approach to establish quantitative limits and its application to viruses",
@@ -340,6 +393,17 @@
    "grade": "high",
    "takeaway": "QuantMeta 用 entropy 检出阈值和 read mapping/组装错误校正，实现加标宏基因组的绝对定量，并用于污水病毒。",
    "reason": "可迁移到质粒 breadth/depth 判定阈值和 read mapping 偏差校正，但未涉及嵌套参考集，也不是质粒研究。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.02306-24",
+   "title": "Molecular piracy in deep-sea hydrothermal vent: phage-plasmid interactions revealed by phage-FISH in Marinitoga piezophila",
+   "authors": "Jin M, Rouxel O, Quintin N, Geslin C",
+   "date": "2025-02-27",
+   "url": "https://doi.org/10.1128/aem.02306-24",
+   "grade": "high",
+   "takeaway": "phage-FISH 显示深海 Marinitoga piezophila 中质粒被包装进噬菌体衣壳，诱导后最多约 70% 衣壳包装质粒 DNA。",
+   "reason": "噬菌体–质粒相互作用的实验研究（molecular piracy），属 High 例外条款；可启发肠道中噬菌体介导质粒转移的思考。"
   },
   {
    "source": "bioRxiv",
