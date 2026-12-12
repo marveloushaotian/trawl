@@ -79,6 +79,17 @@
    "reason": "非肠道的环境噬菌体–宿主共进化研究，time-shift 设计可借鉴到纵向队列中噬菌体/质粒与宿主的共变分析。"
   },
   {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01648-21",
+   "title": "Long-Range PCR Reveals the Genetic Cargo of IncP-1 Plasmids in the Complex Microbial Community of an On-Farm Biopurification System Treating Pesticide-Contaminated Wastewater",
+   "authors": "Dunon V, Holmsgaard P, Dealtry S, Lavigne R, Sørensen S, Smalla K",
+   "date": "2021-12-08",
+   "url": "https://doi.org/10.1128/aem.01648-21",
+   "grade": "high",
+   "takeaway": "用 long-range PCR 直接从群落 DNA 获取 IncP-1 质粒插入热点的 cargo，用于生物净化系统 mobilome 研究。",
+   "reason": "不依赖培养的质粒 cargo 检出思路，可迁移到宏基因组质粒模块分析；环境样本但方法可推广。"
+  },
+  {
    "source": "Microbiol Mol Biol Rev",
    "pmid": "34878299",
    "doi": "10.1128/mmbr.00222-20",
