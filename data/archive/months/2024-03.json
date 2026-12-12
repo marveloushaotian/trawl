@@ -92,6 +92,17 @@
    "reason": "属一般 HGT 生态与进化，未直接涉及质粒；共现与宿主生境对 HGT 的约束可借鉴于质粒宿主范围分析。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03969-23",
+   "title": "Comparison of tet (X4)-containing contigs assembled from metagenomic sequencing data with plasmid sequences of isolates from a cohort of healthy subjects",
+   "authors": "Ding Y, Er S, Tan A, Gounot J, Saw W, Tan L",
+   "date": "2024-03-05",
+   "url": "https://doi.org/10.1128/spectrum.03969-23",
+   "grade": "high",
+   "takeaway": "新加坡健康人群中，宏基因组仅在109人中2人检出tet(X4) contigs（~14–33 kb），灵敏度低于培养，但与分离株质粒高度相似。",
+   "reason": "可作为人类肠道宏基因组回收ARG质粒片段、与分离株质粒对照的灵敏度参考；规模小，非核心。"
+  },
+  {
    "source": "Proc Natl Acad Sci U S A",
    "doi": "10.1073/pnas.2309263121",
    "title": "Rapid dissemination of host metabolism–manipulating genes via integrative and conjugative elements",
@@ -239,6 +250,17 @@
    "grade": "high",
    "takeaway": "Tn 突变法（TMMM）在 Bacteroides 中鉴定出新的接合型转座子 Pv CTn，并在人肠道基因组和宏基因组中检出同类元件。",
    "reason": "人肠道 MGE 接合转移的实验验证，属 MGE/HGT 生态；可用于验证计算预测的可移动元件，但不是质粒方法，故 High。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.04206-23",
+   "title": "Antibiotic resistance begets more resistance: chromosomal resistance mutations mitigate fitness costs conferred by multi-resistant clinical plasmids",
+   "authors": "Nair R, Andersson D, Warsi O",
+   "date": "2024-03-27",
+   "url": "https://doi.org/10.1128/spectrum.04206-23",
+   "grade": "high",
+   "takeaway": "13个临床质粒在E. coli中的适应性代价，在染色体耐药突变株（gyrA、rpsL、ΔnfsAB）中被完全缓解。",
+   "reason": "属质粒维持的适应性代价与宿主背景研究，可迁移到宿主基因组约束质粒的思路；湿实验，非 Core。"
   },
   {
    "source": "Viruses",
