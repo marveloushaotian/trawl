@@ -379,6 +379,17 @@
    "reason": "群落中接合转移与选择的数学模型加实验，属 HGT 生态，可迁移到质粒传播与维持的理解。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03284-24",
+   "title": "Plasmid diversity of Serratia marcescens and Klebsiella pneumoniae isolates involved in two carbapenem-resistant Enterobacteriaceae outbreaks in a Swiss hospital",
+   "authors": "Mauffrey F, Bertelli C, Greub G, Grandbastien B, Senn L, Blanc D",
+   "date": "2025-05-21",
+   "url": "https://doi.org/10.1128/spectrum.03284-24",
+   "grade": "high",
+   "takeaway": "瑞士医院两起 CRE 暴发中，质粒（22 个簇）跨 K. pneumoniae/S. marcescens 传播，可独立于宿主克隆扩散。",
+   "reason": "虽为单院暴发，但分析了质粒传播路线及质粒与宿主克隆背景的脱耦，可参考其质粒聚类与 SNP 比较。"
+  },
+  {
    "source": "Cell Host Microbe",
    "pmid": "40409266",
    "doi": "10.1016/j.chom.2025.04.021",
@@ -427,6 +438,17 @@
    "grade": "core",
    "takeaway": "剖宫产婴儿肠道 mobilome（virome+plasmidome）纵向研究：个体特异且时间稳定，约5%质粒单元携带ARG。",
    "reason": "直接命中主线1：婴儿肠道质粒纵向动态、母婴共享与ARG货物；规模较小（28对），可作对照参考。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00339-25",
+   "title": "Interaction of the SXT/R391 element ICE Pmi Jpn1 with its natural host Proteus mirabilis",
+   "authors": "Lyra de Holanda Fonseca D, Scheunemann G, Fortes B, Ishida K, Galhardo R",
+   "date": "2025-05-23",
+   "url": "https://doi.org/10.1128/spectrum.00339-25",
+   "grade": "high",
+   "takeaway": "ICE PmiJpn1 对 P. mirabilis 适应性无明显代价，但接合转移效率随供体菌株背景差异很大。",
+   "reason": "涉及 MGE 适应性代价与宿主菌株背景对转移性的约束（主线 6），可作宿主因素参考；仅单一元件的湿实验。"
   },
   {
    "source": "bioRxiv",
@@ -490,6 +512,17 @@
    "grade": "high",
    "takeaway": "土壤细菌中的 Dolichocephalovirinae 巨型噬菌体以 episomal pseudolysogen 形式存在于宿主胞质中（PFGE 证据）。",
    "reason": "噬菌体以类质粒 episome 形式存在，属噬菌体–质粒边界与 MGE 重叠；土壤环境，可借鉴于质粒式噬菌体的识别。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00196-25",
+   "title": "Exploring the role of microbiome in cystic fibrosis clinical outcomes through a mediation analysis",
+   "authors": "Koldaş S, Sezerman O, Timuçin E",
+   "date": "2025-05-28",
+   "url": "https://doi.org/10.1128/msystems.00196-25",
+   "grade": "high",
+   "takeaway": "提出基于 SEM 与线性混合模型（PQL + debiased lasso）的纵向微生物组 mediation analysis 框架，应用于囊性纤维化痰液 16S 数据。",
+   "reason": "与质粒无关，但纵向因果中介框架可借鉴到质粒队列，分析 mobilome 在临床因素与结局间的中介作用。"
   },
   {
    "source": "bioRxiv",
