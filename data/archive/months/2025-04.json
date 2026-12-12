@@ -119,6 +119,17 @@
    "reason": "对应主线6：宿主防御系统约束质粒；可借鉴宏基因组中 defensome–plasmidome 共变分析，但对象为极端环境单一物种。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01010-24",
+   "title": "The presence of multiple variants of IncF plasmid alleles in a single genome sequence can hinder accurate replicon sequence typing using in silico pMLST tools",
+   "authors": "Ruzickova M, Palkovicova J, Papousek I, Cummins M, Djordjevic S, Dolejska M",
+   "date": "2025-04-08",
+   "url": "https://doi.org/10.1128/msystems.01010-24",
+   "grade": "high",
+   "takeaway": "pMLST 工具在多 IncF 等位变异共存时随机报告一个等位基因，72,469 个基因组中 8.01% 分型不一致。",
+   "reason": "涉及多 replicon 质粒的分型与短读长组装局限，可迁移到宏基因组质粒 replicon 分型和 read 归属；属分型工具 benchmark。"
+  },
+  {
    "source": "Microbiome",
    "pmid": "40205515",
    "doi": "10.1186/s40168-025-02081-2",
@@ -153,6 +164,17 @@
    "grade": "high",
    "takeaway": "用安慰剂样本估计 engraftment 假阳性噪声，并跨多名受者聚合同一供体信号，提高 FMT 菌株植入检出准确性。",
    "reason": "不涉及质粒，但\"安慰剂噪声基线+跨个体聚合\"可借鉴到纵向队列质粒检出与更替的假阳性控制。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.02364-24",
+   "title": "Genomic characterization of extended-spectrum β-lactamase-producing Escherichia coli spread among chickens and healthy residents in Lombok, Indonesia",
+   "authors": "Wardoyo E, Sugawara Y, Nakano S, Zuo H, Elahi S, Arai C",
+   "date": "2025-04-11",
+   "url": "https://doi.org/10.1128/aem.02364-24",
+   "grade": "high",
+   "takeaway": "印尼鸡与人源200株E. coli中，blaCTX-M-55由IncHI1A质粒跨22个ST传播，显示跨克隆水平转移。",
+   "reason": "涉及质粒与克隆背景关系，勉强够High；但属分离株层面，无方法贡献，价值有限。"
   },
   {
    "source": "bioRxiv",
