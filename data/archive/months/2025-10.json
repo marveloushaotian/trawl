@@ -86,6 +86,17 @@
    "reason": "海洋环境的纵向噬菌体/MGE 生态，含 phage-plasmid 边界与寄生关系，结论可推广；非人类肠道故不列 Core。"
   },
   {
+   "source": "Plasmid",
+   "doi": "10.1016/j.plasmid.2025.102761",
+   "title": "Assembly-based analysis of the infant gut microbiome reveals novel ubiquitous plasmids",
+   "authors": "Noordzij H, Wortel M, Heintz-Buschart A, Petrikonyte P, de Muinck E, Trosvik P",
+   "date": "2025-10-13",
+   "url": "https://doi.org/10.1016/j.plasmid.2025.102761",
+   "grade": "core",
+   "takeaway": "暂无摘要，按标题判断：基于组装的婴儿肠道宏基因组分析发现新的普遍存在的质粒。",
+   "reason": "直接命中主线1和3：婴儿肠道宏基因组中的质粒回收与发现，需精读并关注其组装与检出方法。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2025.10.13.681337",
    "title": "Phages communicate across species to shape microbial ecosystems",
@@ -140,6 +151,17 @@
    "grade": "high",
    "takeaway": "METAHIT 整合 bin3C、MetaCC、ImputeCC 的 metaHi-C 流程，用 EM 选短插入 Hi-C 对重组装，降低 MAG 污染，并含 MGE–宿主分析模块。",
    "reason": "主体是 Hi-C binning/MAG 工作流，MGE–宿主配对只是附带模块；可借鉴其 Hi-C 质粒宿主连接，但不直接是质粒方法。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01269-25",
+   "title": "Mucofilm: a nexus for phage-microbiome interactions in gut ecology",
+   "authors": "Mortensen A, Nielsen D, Røder H, Sølbeck Rasmussen T",
+   "date": "2025-10-14",
+   "url": "https://doi.org/10.1128/aem.01269-25",
+   "grade": "high",
+   "takeaway": "提出 mucofilm（黏液+生物膜混合基质）概念，作为肠道噬菌体–细菌互作的统一生态位。",
+   "reason": "属肠道噬菌体生态的评论性文章，可作背景参考；无质粒或方法贡献，按综述归 High。"
   },
   {
    "source": "Nat Commun",
