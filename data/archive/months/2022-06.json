@@ -20,6 +20,17 @@
    "reason": "质粒维持基因比毒力基因更稳定，可用于质粒分型和质粒–染色体共进化，但仅限单一病原菌，故标 High。"
   },
   {
+   "source": "Annu Rev Microbiol",
+   "doi": "10.1146/annurev-micro-030322-040423",
+   "title": "Accelerated Evolution by Diversity-Generating Retroelements",
+   "authors": "Macadangdang B, Makanani S, Miller J",
+   "date": "2022-06-02",
+   "url": "https://doi.org/10.1146/annurev-micro-030322-040423",
+   "grade": "high",
+   "takeaway": "DGR 通过 mutagenic retrohoming 定向突变配体结合域；广布于细菌、古菌及噬菌体，噬菌体 DGR 多改造尾丝受体结合蛋白。",
+   "reason": "Annu Rev Microbiol 综述，涉及噬菌体与宿主互作及 MGE 相关的模块化进化，可借鉴到肠道噬菌体研究。"
+  },
+  {
    "source": "Sci Rep",
    "doi": "10.1038/s41598-022-13313-y",
    "title": "Metagenomic assembled plasmids of the human microbiome vary across disease cohorts",
@@ -64,6 +75,17 @@
    "grade": "high",
    "takeaway": "Lysobacteraceae 质粒基因共享网络：分类学界定交换边界，多为少数基因共享，整质粒转移限于近缘类群。",
    "reason": "属一般 HGT/质粒基因共享网络方法，涉及质粒–染色体转移与转座子，可借鉴到质粒模块与跨 MGE 基因家族共享分析。"
+  },
+  {
+   "source": "Annu Rev Microbiol",
+   "doi": "10.1146/annurev-micro-040820-124627",
+   "title": "Horizontal Gene Transfer in Archaea—From Mechanisms to Genome Evolution",
+   "authors": "Gophna U, Altman-Price N",
+   "date": "2022-06-06",
+   "url": "https://doi.org/10.1146/annurev-micro-040820-124627",
+   "grade": "high",
+   "takeaway": "Annu Rev 综述：古菌 HGT 的机制与限制因素，含囊泡传播质粒、细胞质桥转移染色体与质粒 DNA。",
+   "reason": "顶刊综述，涉及质粒传播与 HGT 屏障，属主线 4 的 MGE 进化范围；非人类肠道但可借鉴。"
   },
   {
    "source": "bioRxiv",
@@ -247,6 +269,17 @@
    "reason": "涉及整合元件与质粒边界及 contig 拼接重建，思路可迁移到宏基因组 MGE 识别；但针对分离株，非群落场景。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.01356-22",
+   "title": "The Specificity of ParR Binding Determines the Incompatibility of Conjugative Plasmids in Clostridium perfringens",
+   "authors": "Watts T, Traore D, Atkinson S, Lao C, Caltabiano N, Rood J",
+   "date": "2022-06-21",
+   "url": "https://doi.org/10.1128/mbio.01356-22",
+   "grade": "high",
+   "takeaway": "C. perfringens 接合质粒复制蛋白高度相似却能共存，ParR 结合特异性决定质粒 incompatibility。",
+   "reason": "说明仅凭 replicon 分型会误判质粒相容性，可借鉴到质粒分类与共存分析；但属湿实验机制，故为 High。"
+  },
+  {
    "source": "Cell Rep",
    "pmid": "35732113",
    "doi": "10.1016/j.celrep.2022.110984",
@@ -305,6 +338,17 @@
    "grade": "core",
    "takeaway": "发现 60 个 phage-plasmid 携带 184 个 ARG，多位于热点、与转座子/class I integron 相关，实验证实可感染并转化新宿主。",
    "reason": "命中主线4：phage-plasmid 与整合子、转座子的 MGE 边界及模块流动；可用于质粒检出时考虑 phage-plasmid 归类。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.00888-22",
+   "title": "MGEs as the MVPs of Partner Quality Variation in Legume-Rhizobium Symbiosis",
+   "authors": "Heath K, Batstone R, Cerón Romero M, McMullen J",
+   "date": "2022-06-27",
+   "url": "https://doi.org/10.1128/mbio.00888-22",
+   "grade": "high",
+   "takeaway": "评述 Bradyrhizobium 自然种群中携带共生基因的 MGE 多样性，及其对共生伙伴质量变异的贡献。",
+   "reason": "MGE 作为功能货物载体的土壤生态证据，可借鉴；但仅为评述、摘要信息少，宜回看原文。"
   },
   {
    "source": "ISME J",
