@@ -22,6 +22,17 @@
    "reason": "不涉及质粒，但个体内菌株轨迹的 SLM 建模可借鉴到纵向队列中质粒丰度的稳定性与更替分析。"
   },
   {
+   "source": "Microb Genom",
+   "doi": "10.1099/mgen.0.000657",
+   "title": "Comparative analysis of integrative and conjugative mobile genetic elements in the genus Mesorhizobium",
+   "authors": "Colombi E, Perry B, Sullivan J, Bekuma A, Terpolilli J, Ronson C",
+   "date": "2021-10-04",
+   "url": "https://doi.org/10.1099/mgen.0.000657",
+   "grade": "high",
+   "takeaway": "41个Mesorhizobium完整基因组中鉴定56个ICE、24个IME和24个质粒；ICE间重组频繁，并实验证实853 kb巨型ICE可水平转移。",
+   "reason": "属第4条MGE间边界与重组：ICE、质粒共享接合模块，可借鉴其比较mobilome与模块进化的思路；但对象是土壤根瘤菌。"
+  },
+  {
    "source": "Front Microbiol",
    "doi": "10.3389/fmicb.2021.714836",
    "title": "Graph-Based Approaches Significantly Improve the Recovery of Antibiotic Resistance Genes From Complex Metagenomic Datasets",
@@ -31,6 +42,15 @@
    "grade": "high",
    "takeaway": "GraphAMR 将 profile HMM 直接比对到 metagenome assembly graph，恢复 ARG，准确性和完整性优于普通组装与 read mapping。",
    "reason": "不是质粒专用工具，但针对质粒/HGT 重复区导致的组装碎片化，图方法可迁移到质粒货物基因的检出。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01358-21",
+   "title": "Interplay between Bacterial Clones and Plasmids in the Spread of Antibiotic Resistance Genes in the Gut: Lessons from a Temporal Study in Veal Calves",
+   "authors": "Massot M, Châtre P, Condamine B, Métayer V, Clermont O, Madec J",
+   "date": "2021-10-06",
+   "url": "https://doi.org/10.1128/aem.01358-21",
+   "grade": "high"
   },
   {
    "source": "Nat Commun",
