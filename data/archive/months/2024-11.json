@@ -8,6 +8,17 @@
  ],
  "items": [
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01038-24",
+   "title": "Analysis of Acinetobacter P-type type IV secretion system-encoding plasmid diversity uncovers extensive secretion system conservation and diverse antibiotic resistance determinants",
+   "authors": "Oke M, Martz K, Mocăniță M, Knezevic S, D'Costa V",
+   "date": "2024-11-04",
+   "url": "https://doi.org/10.1128/aac.01038-24",
+   "grade": "high",
+   "takeaway": "鉴定出 20 个 Acinetobacter 物种中 53 个 P-type T4SS 质粒，接合操纵子高度保守，携带 7 类耐药共 17 个基因。",
+   "reason": "属水平的质粒群体结构与宿主范围分析，可参考其按接合模块定义质粒类群的思路；规模较小，非 Core。"
+  },
+  {
    "source": "Commun Biol",
    "pmid": "39496780",
    "doi": "10.1038/s42003-024-07167-5",
@@ -220,6 +231,17 @@
    "reason": "属不同 MGE 间的相互作用与协同进化，对质粒–转座子边界和货物模块动态有参考价值；仅为短评故不标 Core。"
   },
   {
+   "source": "Elife",
+   "doi": "10.7554/elife.99593",
+   "title": "Emergence of alternative stable states in microbial communities undergoing horizontal gene transfer",
+   "authors": "Hong J, Xue W, Wang T",
+   "date": "2024-11-21",
+   "url": "https://doi.org/10.7554/elife.99593",
+   "grade": "high",
+   "takeaway": "数学模型显示：当 MGE 只影响生长率时，提高 HGT 速率总体上会促进复杂菌群的 multistability。",
+   "reason": "群落中 HGT/MGE 动力学的理论模型，属一般 MGE 生态；可借鉴其建模思路，但不涉及质粒检出或婴儿肠道。"
+  },
+  {
    "source": "PLoS Biol",
    "pmid": "39571000",
    "doi": "10.1371/journal.pbio.3002913",
@@ -266,6 +288,17 @@
    "grade": "high",
    "takeaway": "肠道菌株丰富度（strain richness）因物种而异，可经 FMT 传递，并预测菌株 engraftment 中的添加或替换。",
    "reason": "不涉及质粒，但菌株水平持续与定植的框架可借鉴：每物种菌株数上限或影响质粒宿主菌株池及纵向更替解读。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00904-24",
+   "title": "Spatiotemporal and genomic analysis of carbapenem resistance elements in Enterobacterales from hospital inpatients and natural water ecosystems of an Irish city",
+   "authors": "Maguire M, Serna C, Montero Serra N, Kovarova A, O’Connor L, Cahill N",
+   "date": "2024-11-27",
+   "url": "https://doi.org/10.1128/spectrum.00904-24",
+   "grade": "high",
+   "takeaway": "混合组装显示 blaOXA-48 主要由 64 kb IncL 质粒跨物种、跨医院与水环境传播；KPC-2/NDM-5 位于多 replicon IncF 质粒，由转座子携带。",
+   "reason": "虽基于分离株，但分析了质粒谱系跨宿主传播及转座子/IS26 货物模块在质粒与染色体间流动，可借鉴于骨架-货物模块研究。"
   },
   {
    "source": "Infect Immun",
