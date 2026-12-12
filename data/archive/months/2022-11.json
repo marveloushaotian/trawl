@@ -169,6 +169,16 @@
    "reason": "涉及 IncP 质粒的宿主谱、k-mer 宿主关联和模块化货物，可借鉴于质粒–宿主预测与分类。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.02641-22",
+   "title": "SourceFinder: a Machine-Learning-Based Tool for Identification of Chromosomal, Plasmid, and Bacteriophage Sequences from Assemblies",
+   "authors": "Aytan-Aktug D, Grigorjev V, Szarvas J, Clausen P, Munk P, Nguyen M",
+   "date": "2022-11-15",
+   "url": "https://doi.org/10.1128/spectrum.02641-22",
+   "grade": "core",
+   "takeaway": "SourceFinder：基于机器学习、可从组装结果中区分染色体、质粒和噬菌体序列的工具（摘要截断，按标题和背景判断）。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2022.11.14.516373",
    "title": "Timing of integration into the chromosome is critical for the fitness of an integrative and conjugative element and its bacterial host",
@@ -231,6 +241,17 @@
    "reason": "大规模 MGE 资源与货物模块分析，属一般 MGE 生态进化；非质粒也非宏基因组，可借鉴 MGE 边界与货物关联思路。"
   },
   {
+   "source": "Clin Microbiol Infect",
+   "doi": "10.1016/j.cmi.2022.11.006",
+   "title": "Dynamic evolution and inter-species transfer of blaNDM-5 plasmid in vivo in a single patient",
+   "authors": "Li X, He J, Yu Y, Zhou H, Tu Y, Hua X",
+   "date": "2022-11-18",
+   "url": "https://doi.org/10.1016/j.cmi.2022.11.006",
+   "grade": "high",
+   "takeaway": "暂无摘要，按标题判断：单个患者体内 blaNDM-5 质粒的动态演化及跨物种转移。",
+   "reason": "类似单人长期肠内质粒转移的 High 案例，可借鉴个体内质粒轨迹；但仅单患者且无摘要，需读全文确认。"
+  },
+  {
    "source": "Genes",
    "doi": "10.3390/genes13112149",
    "title": "Plasmid Genomes Reveal the Distribution, Abundance, and Organization of Mercury-Related Genes and Their Co-Distribution with Antibiotic Resistant Genes in Gammaproteobacteria",
@@ -278,6 +299,17 @@
    "grade": "high",
    "takeaway": "Genome-resolved metagenomics 发现噬菌体编码多样的 CRISPR-Cas 系统，涵盖全部六类，含 Casλ 等紧凑基因组编辑器。",
    "reason": "属噬菌体基因组功能货物的宏基因组发现，可借鉴其到 MGE 货物注释；但偏编辑器开发，非质粒主线。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00184-22",
+   "title": "Genomics, Transcriptomics, and Metabolomics Reveal That Minimal Modifications in the Host Are Crucial for the Compensatory Evolution of ColE1-Like Plasmids",
+   "authors": "Ares-Arroyo M, Fernández-García M, Wedel E, Montero N, Barbas C, Rey-Stolle M",
+   "date": "2022-11-23",
+   "url": "https://doi.org/10.1128/msphere.00184-22",
+   "grade": "high",
+   "takeaway": "摘要信息极少，按标题判断：多组学显示宿主的少量修饰即可驱动 ColE1-like 质粒的补偿进化。",
+   "reason": "属质粒适应性代价与补偿进化的实验进化研究，可借鉴于理解质粒持续存在；但非宏基因组方法，故不到 Core。"
   },
   {
    "source": "Commun Biol",
