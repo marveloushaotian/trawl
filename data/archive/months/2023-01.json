@@ -105,6 +105,17 @@
    "reason": "可迁移的 binning 方法，摘要未涉及质粒；可借鉴于群落中质粒 contig 的归并与宿主关联。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.02616-22",
+   "title": "Characterization of a Conjugative Hybrid Plasmid Coharboring bla KPC-2 and bla IMP-4 in a Klebsiella quasipneumoniae Clinical Isolate",
+   "authors": "Dong H, Liu Z, Wu Z, Zhang T, Xia Z, Zhao Y",
+   "date": "2023-01-10",
+   "url": "https://doi.org/10.1128/spectrum.02616-22",
+   "grade": "high",
+   "takeaway": "K. quasipneumoniae 分离株中 IncHI5 质粒与其他质粒重组形成共携 blaKPC-2 和 blaIMP-4 的接合型 hybrid plasmid。",
+   "reason": "虽是单一临床分离株，但涉及质粒间重组与骨架融合，属质粒模块化进化；证据有限，仅作参考。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2023.01.05.522703",
    "title": "Growth in a biofilm promotes conjugation of a blaNDM-1-bearing plasmid between Klebsiella pneumoniae strains",
@@ -117,6 +128,17 @@
    "grade": "high",
    "takeaway": "biofilm 中 blaNDM-1 F 型质粒的接合转移频率比浮游状态高数个数量级，且无明显适应性代价",
    "reason": "属于接合转移动力学与质粒维持的实验研究，可借鉴到群落质粒传播的建模；但仅单一菌株和质粒，故不到 Core。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03191-22",
+   "title": "Plasmid-Encoded Traits Vary across Environments",
+   "authors": "Finks S, Martiny J",
+   "date": "2023-01-11",
+   "url": "https://doi.org/10.1128/mbio.03191-22",
+   "grade": "high",
+   "takeaway": "质粒携带的功能性货物基因（不止 ARG）随环境类型不同而变化，涉及生态系统过程。",
+   "reason": "摘要很短，可能是评论文章；涉及质粒货物的生态分布，可借鉴于质粒功能货物分析，宜查看原文。"
   },
   {
    "source": "Crit Rev Microbiol",
@@ -165,6 +187,16 @@
    "grade": "high",
    "takeaway": "5 个 ESBL 阳性 pESI(like) 巨型质粒经 ONT 完整测序；序列近乎相同，但因转座/插入事件而结构各异。",
    "reason": "属单一病原菌，但分析了马赛克质粒中转座子/整合子的结构重排，可作质粒模块化进化与 read 归属的参考。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.04462-22",
+   "title": "An XDR Pseudomonas aeruginosa ST463 Strain with an IncP-2 Plasmid Containing a Novel Transposon Tn 6485f Encoding bla IMP-45 and bla AFM-1 and a Second Plasmid with Two Copies of bla KPC-2",
+   "authors": "Fang Y, Wang N, Wu Z, Zhu Y, Ma Y, Li Y",
+   "date": "2023-01-18",
+   "url": "https://doi.org/10.1128/spectrum.04462-22",
+   "grade": "high",
+   "takeaway": "P. aeruginosa ST463 中 blaKPC-2 核心平台 ISKpn27-blaKPC-2-ISKpn6 两侧经 IS26 倒位或重复而变异，导致拷贝数扩增"
   },
   {
    "source": "Nature",
