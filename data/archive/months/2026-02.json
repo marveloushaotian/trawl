@@ -120,6 +120,26 @@
    "reason": "不涉及质粒，但 CMF 可借鉴来建模队列中个体内质粒/菌株轨迹的个体差异，并检验模式的可重复性。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01471-25",
+   "title": "Salmonella Stanley ST29 carrying IncHI2/ST3- bla NDM-5 plasmid emerged in a 4-month-old infant with diarrhea",
+   "authors": "Bai Y, Gao X, Yue C, Cai Z, Gao G, Lv L",
+   "date": "2026-02-04",
+   "url": "https://doi.org/10.1128/aac.01471-25",
+   "grade": "high"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01002-25",
+   "title": "Tools and approaches to study the human gut virome: from the bench to bioinformatics",
+   "authors": "Anne Hallowell H, Malogan J, Suez J",
+   "date": "2026-02-04",
+   "url": "https://doi.org/10.1128/msystems.01002-25",
+   "grade": "high",
+   "takeaway": "mSystems 迷你综述：梳理人肠道 virome 的培养与非培养方法，含粪便宏基因组中未培养病毒基因组的识别流程。",
+   "reason": "属主线 5 的方法类综述，可参考其 phage 检出与注释流程，用于质粒–噬菌体联合分析。"
+  },
+  {
    "source": "Microorganisms",
    "pmid": "41753661",
    "doi": "10.3390/microorganisms14020375",
@@ -312,6 +332,17 @@
    "grade": "core",
    "takeaway": "基于 4,281 个质粒，conjugative backbone 的 host-lineage restriction 强于 mobilisable，且随质粒大小增加；Bayesian 框架可分离共现与宿主系统发育。",
    "reason": "命中主线 4、6：质粒宿主范围与群落结构；Bayesian 共现模型可借鉴到婴儿肠道质粒骨架共变分析。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.02367-25",
+   "title": "Within-host evolution drives the emergence of ceftazidime-avibactam resistance mediated by IncN plasmid-encoded bla NDM-1 and bla KPC-33 in ST11-KL64 hypervirulent Klebsiella pneumoniae",
+   "authors": "Xia P, Huang N, Si T, Tang S, Han Q, Li Y",
+   "date": "2026-02-19",
+   "url": "https://doi.org/10.1128/spectrum.02367-25",
+   "grade": "high",
+   "takeaway": "单例患者内 K. pneumoniae 经 IncN 质粒获得 bla NDM-1，并通过 IS26/Tn125 与 IS5075/XerD 重组形成杂合质粒",
+   "reason": "虽基于单一患者分离株，但分析了转座子/IS 介导的质粒模块重组及 257 个 IncN 质粒系统发育，可借鉴模块流动分析。"
   },
   {
    "source": "ISME Commun",
