@@ -217,6 +217,17 @@
    "reason": "涵盖主线3的宏基因组 MGE 检出工具评估，可作工具参考；但偏 AMR 监测，故最多标 High。"
   },
   {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01908-24",
+   "title": "The insertion of the inverted repeat of an insertion sequence (IS) element from Lacticaseibacillus rhamnosus changes the host range and stability of pGK12, a shuttle vector for lactic acid bacteria",
+   "authors": "Xie Z, Jin Y, Klaenhammer T, Miller M",
+   "date": "2025-03-14",
+   "url": "https://doi.org/10.1128/aem.01908-24",
+   "grade": "high",
+   "takeaway": "ISLrh 的反向重复序列插入 pGK12 的特定位置，可改变质粒宿主范围、稳定性和拷贝数。",
+   "reason": "IS 与质粒互作影响宿主范围的实验实例，可作 MGE 边界与模块获得的佐证；属穿梭载体湿实验，故仅 High。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2025.03.15.643453",
    "title": "Replication coordination marks the domestication of large extrachromosomal replicons in bacteria",
@@ -311,6 +322,17 @@
    "reason": "属质粒/MGE 维持与传播的理论模型，可迁移；可借鉴其 MGE 共存与关联思路解释肠道质粒共变，非直接命中主线。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.02979-24",
+   "title": "Clonal expansion of chromosome-borne CTX-M-55 extended-spectrum β-lactamase-producing Salmonella enterica serovar Agona, Taiwan",
+   "authors": "Liao Y, Hong Y, Chen B, Wang Y, Teng R, Chien Y",
+   "date": "2025-03-19",
+   "url": "https://doi.org/10.1128/spectrum.02979-24",
+   "grade": "high",
+   "takeaway": "台湾 Salmonella Agona 克隆扩张，耐药基因由 IncHI2 质粒转入染色体，形成 11 种 RGI。",
+   "reason": "虽属单一病原监测，但分析了耐药模块在质粒与染色体间的流动和插入位点，可借鉴。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2025.03.18.644048",
    "title": "Creation and validation of LIMON - Longitudinal Individual Microbial Omics Networks",
@@ -323,6 +345,16 @@
    "grade": "high",
    "takeaway": "LIMON 统计流程可从重复测量的组成性计数数据中构建个体/时间点特异的微生物互作网络，并在婴儿饮食纵向数据中演示。",
    "reason": "不涉及质粒，但可借鉴其个体水平时间网络建模与协变量去噪，用于婴儿纵向质粒–宿主共变分析。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03669-24",
+   "title": "Geographic divergence of methicillin-resistant Staphylococcus aureus ST5-SCC mec I in the aftermath of a major earthquake and tsunami: impact of a plasmid harboring heavy metal resistance genes",
+   "authors": "Martínez J, Alcalde-Rico M, Jara-Videla E, Reyes J, Carvajal L, Rincon S",
+   "date": "2025-03-19",
+   "url": "https://doi.org/10.1128/mbio.03669-24",
+   "grade": "high",
+   "takeaway": "MRSA ST5-SCCmec I 中携带重金属抗性基因的质粒 pSCL4752 与地理分化相关，其携带收益或代价取决于环境重金属。"
   },
   {
    "source": "Microbiome",
@@ -361,6 +393,17 @@
    "grade": "high",
    "takeaway": "约15,000个人体来源细菌基因组中6.6%含ARG，部分原属质粒的ARG（如blaOXA-23）见于prophage。",
    "reason": "跨MGE的货物基因共享（质粒与prophage）、人体微生物组范围，值得了解；但基于分离株基因组，非宏基因组或纵向。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.02499-24",
+   "title": "Efficient genetic manipulation of Shewanella through targeting defense islands",
+   "authors": "Ruan Y, Tang H, Cai T, Du X, Liu T, Wang X",
+   "date": "2025-03-21",
+   "url": "https://doi.org/10.1128/aem.02499-24",
+   "grade": "high",
+   "takeaway": "Shewanella putrefaciens CN32 的 defense islands 整合于 trmA/trmE，可被 excisionase 切除，切除后遗传操作效率显著提高。",
+   "reason": "防御系统位于可切除的整合型 MGE 上并限制外源 DNA 导入，勉强够 High；应用导向，价值有限。"
   },
   {
    "source": "Nat Commun",
@@ -425,6 +468,28 @@
    "reason": "环境质粒组生态，质粒与染色体多样性解耦的结论可推广；样本少、为描述性研究，故为 High。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01675-24",
+   "title": "Global dissemination of conjugative virulence plasmids co-harboring hypervirulence and multidrug resistance genes in Klebsiella pneumoniae",
+   "authors": "Xu Q, Sun R, Liu X, Heng H, Yang X, Xie M",
+   "date": "2025-03-25",
+   "url": "https://doi.org/10.1128/msystems.01675-24",
+   "grade": "high",
+   "takeaway": "发现可接合的 hv/CR 融合质粒 p16HN200-Vir，NCBI 中预测 94 个类似质粒，分 7 个谱系，与 ST 和地域相关。",
+   "reason": "虽以单一病原菌为对象，但分析了质粒谱系与宿主 ST 背景及传播格局，满足 High 条件；可参考其谱系分析。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.02628-24",
+   "title": "Identification and evolution of novel cfr -carrying plasmids in XDR Klebsiella pneumoniae strains from a chicken farm",
+   "authors": "Feng Y, Li T, Zhao S, Zheng M, Shen J, Wu X",
+   "date": "2025-03-25",
+   "url": "https://doi.org/10.1128/spectrum.02628-24",
+   "grade": "high",
+   "takeaway": "鸡场 XDR K. pneumoniae 中 cfr 质粒经 Tn As1 介导的同源重组形成融合质粒及其子代质粒，并可接合转移。",
+   "reason": "虽为临床/环境分离株，但分析了质粒间重组与模块重排（主线4），可借鉴融合质粒对 read 归属的影响。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2025.03.27.645659",
    "title": "Benchmarking of shotgun sequencing depth highlights strain-level limitations of metagenomic analysis",
@@ -477,6 +542,17 @@
    "grade": "high",
    "takeaway": "ARGContextProfiler 用 assembly graph 提取 ARG 基因组上下文，并用 read mapping 验证，减少嵌合组装错误。",
    "reason": "可迁移到短读长宏基因组中质粒/MGE 上下文与货物的回收；可试用于婴儿肠道 ARG–质粒关联。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00200-25",
+   "title": "Phages-bacteria interactions underlying the dynamics of polyhydroxyalkanoate-producing mixed microbial cultures via meta-omics study",
+   "authors": "Yao J, Zeng Y, Hong X, Wang M, Zhang Q, Chen Y",
+   "date": "2025-03-28",
+   "url": "https://doi.org/10.1128/msystems.00200-25",
+   "grade": "high",
+   "takeaway": "PHA-MMCs 时间序列 meta-omics：噬菌体与细菌群落动态高度一致，SEM 显示 phage 裂解优势种推动演替，AMG 有转录。",
+   "reason": "工程环境中的噬菌体–宿主时序共变研究；SEM 推断 phage–宿主动态的思路可借鉴到纵向队列，但非质粒、非人类肠道。"
   },
   {
    "source": "Bioinformatics",
