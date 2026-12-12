@@ -187,6 +187,17 @@
    "reason": "非质粒研究，但E. coli菌株追踪与个体内前后配对设计可借鉴到婴儿队列的菌株/元件更替分析。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01544-23",
+   "title": "Characterization of two novel VIM-type metallo-β-lactamases, VIM-84 and VIM-85, associated with the spread of IncP-2 megaplasmids in Pseudomonas aeruginosa",
+   "authors": "Wang N, Lei T, Zhu Y, Li Y, Cai H, Zhang P",
+   "date": "2023-09-14",
+   "url": "https://doi.org/10.1128/spectrum.01544-23",
+   "grade": "high",
+   "takeaway": "新型 VIM-84/85 位于 Tn1403 内的 class 1 integron，经 IncP-2 megaplasmid（>430 kb）全球传播；骨架高度相似。",
+   "reason": "主体是酶学表征，但含 megaplasmid 谱系比较与 integron/转座子货物分析，可作巨型质粒参考。"
+  },
+  {
    "source": "J Glob Antimicrob Resist",
    "pmid": "37714378",
    "doi": "10.1016/j.jgar.2023.09.006",
@@ -247,6 +258,17 @@
    "grade": "high",
    "takeaway": "单一患者体内 IS26 介导 K. pneumoniae 与 E. coli 间质粒融合，blaNDM-1 与毒力模块同时转移。",
    "reason": "基于临床分离株，但直接分析 IS26 介导的质粒融合与跨物种模块流动，属 MGE 边界与模块重组证据。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01651-23",
+   "title": "Co-integrate Col3m bla NDM-1 -harboring plasmids in clinical Providencia rettgeri isolates from Argentina",
+   "authors": "De Belder D, Martino F, Tijet N, Melano R, Faccone D, De Mendieta J",
+   "date": "2023-09-21",
+   "url": "https://doi.org/10.1128/spectrum.01651-23",
+   "grade": "high",
+   "takeaway": "阿根廷3株 P. rettgeri 的 bla NDM-1 嵌合 Col3M 质粒；98-kb 小质粒经同源重组整合入大质粒（co-integrate）。",
+   "reason": "虽为临床分离株，但分析了质粒间共整合与 IS/整合子模块重组，属骨架–货物重组例外，可借鉴。"
   },
   {
    "source": "Nat Biotechnol",
@@ -347,6 +369,17 @@
    "grade": "high",
    "takeaway": "环丙沙星扰动后，22 户成人肠道菌株定植延迟数月，且存在历史偶然性与 priority effects。",
    "reason": "不涉及质粒，但其菌株水平传递与定植轨迹的分析思路，可借鉴到纵向队列中质粒的持续与更替研究。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00508-23",
+   "title": "The origin and evolution of IncF33 plasmids based on large-scale data sets",
+   "authors": "Gao G, He W, Jiao Y, Cai Z, Lv L, Liu J",
+   "date": "2023-09-26",
+   "url": "https://doi.org/10.1128/msystems.00508-23",
+   "grade": "high",
+   "takeaway": "863 株 IncF33 质粒基因组比较：骨架高度保守，可变区含 ARG/IS，前导区源自 F2:A-:B-，cointegrate 增多。",
+   "reason": "涉及质粒骨架与货物模块的重组及共整合进化（主线4），但限于单一 Inc 类型，列为 High。"
   },
   {
    "source": "Nat Commun",
