@@ -215,6 +215,39 @@
    "reason": "phage-plasmid 与噬菌体介导质粒转导的实验证据，涉及 MGE 边界与质粒传播；单一体系，只能作背景参考。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01339-23",
+   "title": "Escherichia coli sequence type 410 with carbapenemases: a paradigm shift within E. coli toward multidrug resistance",
+   "authors": "Pitout J, Peirano G, Matsumura Y, DeVinney R, Chen L",
+   "date": "2024-01-09",
+   "url": "https://doi.org/10.1128/aac.01339-23",
+   "grade": "high",
+   "takeaway": "E. coli ST410 亚分支逐步获得 MDR，期间 IncF 质粒（F36:31:A4:B1 换成 F1:A1:B49）被替换，并伴随 bla CMY-2 整合到染色体。",
+   "reason": "综述，讨论质粒谱系与宿主克隆背景的关系、质粒替换和 ARG 在质粒与染色体间的流动，可作 MGE 进化参考。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00924-23",
+   "title": "Genome sequencing unveils bla KPC-2 -harboring plasmids as drivers of enhanced resistance and virulence in nosocomial Klebsiella pneumoniae",
+   "authors": "Han X, Zhou J, Yu L, Shao L, Cai S, Hu H",
+   "date": "2024-01-09",
+   "url": "https://doi.org/10.1128/msystems.00924-23",
+   "grade": "high",
+   "takeaway": "长读长解析 ICU 中 CRKP 的 pKPC-2 质粒群体结构与亚群进化路径，发现 ARG 多拷贝及杂合质粒。",
+   "reason": "虽基于临床分离株，但分析了质粒群体结构、进化路径和杂合质粒重组，不按监测报告判 low；可借鉴质粒模块重组与拷贝数思路。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03177-23",
+   "title": "Temporal development and potential interactions between the gut microbiome and resistome in early childhood",
+   "authors": "Zhao L, Yang X, Liang Y, Zhang Z, Ding Y, Wang Y",
+   "date": "2024-01-09",
+   "url": "https://doi.org/10.1128/spectrum.03177-23",
+   "grade": "core",
+   "takeaway": "婴幼儿肠道 resistome 纵向发育：抗生素暴露对 resistome 的扰动大于对 microbiome，首次暴露使携带外排泵基因的机会致病菌显著增加。",
+   "reason": "命中主线1：早期生命队列 resistome 在抗生素扰动下的纵向动态，可对照质粒/mobilome 分析。"
+  },
+  {
    "source": "PNAS Nexus",
    "pmid": "38196923",
    "doi": "10.1093/pnasnexus/pgad431",
@@ -271,6 +304,17 @@
    "reason": "命中主线1和3：婴儿肠道巨型质粒及宿主关联；可作为双歧杆菌质粒的参考序列和 read mapping 检出对象。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03133-23",
+   "title": "DNA transfer between two different species mediated by heterologous cell fusion in Clostridium coculture",
+   "authors": "Charubin K, Hill J, Papoutsakis E",
+   "date": "2024-01-12",
+   "url": "https://doi.org/10.1128/mbio.03133-23",
+   "grade": "high",
+   "takeaway": "Clostridium 共培养中异种细胞融合可介导物种间 DNA 转移，erm 基因以 mosaic 方式整合入基因组。",
+   "reason": "属于接合之外的新型 HGT 途径，含质粒来源基因转移；湿实验、系统特殊，仅作 HGT 机制背景参考。"
+  },
+  {
    "source": "ISME J",
    "doi": "10.1093/ismejo/wrae005",
    "title": "Escherichia coli CRISPR arrays from early life fecal samples preferentially target prophages",
@@ -319,6 +363,17 @@
    "reason": "属质粒适应性代价与补偿进化理论，可迁移；可借鉴于解释宿主染色体特征对质粒持续与宿主范围的约束。"
   },
   {
+   "source": "Lancet Microbe",
+   "doi": "10.1016/s2666-5247(23)00394-4",
+   "title": "Dynamics and persistence of antimicrobial resistance genes and gut microbiome after travel",
+   "authors": "Shen C, Luo L, Zeng J, Zhou H, Huang B, Chen C",
+   "date": "2024-01-17",
+   "url": "https://doi.org/10.1016/s2666-5247(23)00394-4",
+   "grade": "high",
+   "takeaway": "暂无摘要，按标题判断：旅行后人类肠道 ARG 与菌群的纵向动态及持续性研究。",
+   "reason": "成人而非婴儿队列，但属人类肠道 resistome 扰动后纵向持续性，可借鉴；需读全文确认是否涉及 MGE。"
+  },
+  {
    "source": "Nat Commun",
    "doi": "10.1038/s41467-023-44290-z",
    "title": "Effective binning of metagenomic contigs using contrastive multi-view representation learning",
@@ -352,6 +407,17 @@
    "grade": "high",
    "takeaway": "综述母婴二联体中 ARG 的垂直传播与水平转移（HGT），总结早期生命抗性组的来源与研究空白。",
    "reason": "贴合主线 1 的婴儿肠道 MGE/ARG 传递，但属综述且非质粒专门，最多 High；可用于梳理背景与空白。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03260-23",
+   "title": "Bacteriophage tRNA-dependent lysogeny: requirement of phage-encoded tRNA genes for establishment of lysogeny",
+   "authors": "Guerrero-Bustamante C, Hatfull G",
+   "date": "2024-01-18",
+   "url": "https://doi.org/10.1128/mbio.03260-23",
+   "grade": "high",
+   "takeaway": "温和噬菌体编码的 tRNA 基因可补偿整合位点 attB 破坏的宿主 tRNA，是建立溶原所必需的（tRNA-dependent lysogeny）。",
+   "reason": "涉及 prophage 整合与溶原决定的新机制，可用于解释整合位点偏好及 prophage 注释；属实验研究，价值有限。"
   },
   {
    "source": "bioRxiv",
@@ -446,6 +512,17 @@
    "reason": "无参考 k-mer 方法可迁移到宏基因组中检出未收录的质粒/MGE 与菌株追踪；摘要未见质粒或宏基因组的具体验证。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.02787-23",
+   "title": "A novel conjugative transposon carrying an autonomously amplified plasmid",
+   "authors": "Vineis J, Reznikoff W, Antonopoulos D, Koval J, Chang E, Fallon B",
+   "date": "2024-01-23",
+   "url": "https://doi.org/10.1128/mbio.02787-23",
+   "grade": "high",
+   "takeaway": "纵向宏基因组 read mapping 发现 B. fragilis 接合型转座子 CTn214 有两种构型，并可扩增出含 tetQ 的类质粒环状形式。",
+   "reason": "属 MGE 边界（转座子与质粒）及人类肠道纵向宏基因组；虽仅单一患者，但思路可借鉴。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2024.01.22.576637",
    "title": "Specificities and commonalities of the Planctomycetes plasmidome",
@@ -521,6 +598,28 @@
    "grade": "high",
    "takeaway": "rhea 用长读长 coassembly graph 的覆盖度 log fold change，无参考检测时间序列宏基因组中的 SV 与 HGT。",
    "reason": "不涉及质粒，但无参考图方法可迁移到纵向队列中追踪质粒/MGE 的获得与丢失；需长读长数据。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01247-23",
+   "title": "Transcriptional heterogeneity of catabolic genes on the plasmid pCAR1 causes host-specific carbazole degradation",
+   "authors": "Suzuki-Minakuchi C, Yamamoto N, Takahira S, Yamaguchi M, Takeda Y, Okada K",
+   "date": "2024-01-30",
+   "url": "https://doi.org/10.1128/aem.01247-23",
+   "grade": "high",
+   "takeaway": "pCAR1 上 P ant 启动子的表达异质性取决于宿主染色体上 AntR 同源物，造成宿主特异的咔唑降解能力。",
+   "reason": "属主线 6：宿主染色体调控因子约束质粒性状表达；是单系统湿实验，仅作\"合适宿主\"概念参考。"
+  },
+  {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01128-23",
+   "title": "Type I BREX system defends against antibiotic-resistant plasmids in Escherichia coli",
+   "authors": "Jiang X, Li D, Sun Z, Lu Y, Li P, Li W",
+   "date": "2024-01-30",
+   "url": "https://doi.org/10.1128/aac.01128-23",
+   "grade": "high",
+   "takeaway": "E. coli 中 Type I BREX 系统限制耐药质粒：bla KPC/NDM 携带株几乎都 BREX 阴性，敲除 BREX 后接合频率升高。",
+   "reason": "属主线6宿主防御系统约束质粒传播；可借鉴为宿主基因组防御特征与质粒宿主范围的关联分析。"
   },
   {
    "source": "bioRxiv",
