@@ -313,6 +313,17 @@
    "reason": "噬菌体模块化进化与分类框架，增删模型和 mosaicism 量化可借鉴到质粒 PTU 与骨架–货物分析；非质粒主线。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01197-24",
+   "title": "Evolution and maintenance of a large multidrug-resistant plasmid in a Salmonella enterica Typhimurium host under differing antibiotic selection pressures",
+   "authors": "Cheng M, Dai J, Zhang J, Su Y, Guo S, Sun R",
+   "date": "2024-10-22",
+   "url": "https://doi.org/10.1128/msystems.01197-24",
+   "grade": "high",
+   "takeaway": "244 kb IncHI2 MDR 质粒在约 600 代实验进化中缺失 MDR 区、接合区，宿主 arcA 失活也促进其维持。",
+   "reason": "质粒维持与适应性代价的实验进化，可迁移；涉及质粒模块丢失与宿主染色体突变（主线 6）。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2024.10.17.618979",
    "title": "Plasmid transmission dynamics and evolution of partner quality in a natural population of Rhizobium leguminosarum",
