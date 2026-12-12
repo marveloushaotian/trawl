@@ -36,6 +36,17 @@
    "reason": "命中主线 3 的质粒识别与组装图分箱，但面向单菌分离株而非宏基因组，只能借鉴；按标准标 High。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03052-24",
+   "title": "A more significant role for insertion sequences in large-scale rearrangements in bacterial genomes",
+   "authors": "Ngan W, Parab L, Bertels F, Gallie J",
+   "date": "2024-12-05",
+   "url": "https://doi.org/10.1128/mbio.03052-24",
+   "grade": "high",
+   "takeaway": "Lenski LTEE 等实验进化中，IS 转座可伴随大片段缺失/重复发生且无 TSD，IS 对基因组重排的作用被低估。",
+   "reason": "属一般 MGE（IS）进化与基因组重排，可借鉴到质粒 IS 介导的模块重组与结构变异分析。"
+  },
+  {
    "source": "Vet Microbiol",
    "pmid": "39724788",
    "doi": "10.1016/j.vetmic.2024.110338",
@@ -57,6 +68,39 @@
    "grade": "high",
    "takeaway": "提出 distinguishing flanking k-mers (DFKs)，扩展参考区域以减少嵌套转录本上的 read 误比对。",
    "reason": "成熟 mRNA 嵌套于未成熟转录本，与嵌套质粒参考的 read 归属问题同构，DFK 思路可迁移。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00998-24",
+   "title": "Dysbiosis of gut microbiota in COVID-19 is associated with intestinal DNA phage dynamics of lysogenic and lytic infection",
+   "authors": "Ishizaka A, Tamura A, Koga M, Mizutani T, Yamayoshi S, Iwatsuki-Horimoto K",
+   "date": "2024-12-10",
+   "url": "https://doi.org/10.1128/spectrum.00998-24",
+   "grade": "high",
+   "takeaway": "COVID-19 患者肠道 DNA 噬菌体纵向动态：Clostridia 噬菌体先降后恢复且快于宿主，lytic 比例升高、temperate 降低。",
+   "reason": "人类肠道噬菌体–宿主纵向共变，可借鉴其 phage–host 联合动态分析；但样本小、疾病关联，仅 High。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01489-24",
+   "title": "Using genomics to explore the epidemiology of vancomycin resistance in a sewage system",
+   "authors": "Jensen E, Otani S, Liachko I, Auch B, Aarestrup F",
+   "date": "2024-12-10",
+   "url": "https://doi.org/10.1128/spectrum.01489-24",
+   "grade": "high",
+   "takeaway": "污水宏基因组加 Hi-C 将 vanHAX/vanHBX 连到宿主与质粒；20 多年来仍主要限于 Enterococcus，Hi-C 的分类分辨率有限。",
+   "reason": "属主线 3 的 Hi-C ARG/质粒–宿主连接，并讨论其局限；可借鉴其评估思路，但无质粒群体层面的新结论。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03016-24",
+   "title": "Catabolic pathway acquisition by rhizosphere bacteria readily enables growth with a root exudate component but does not affect root colonization",
+   "authors": "Christel S, Carrell A, Hochanadel L, Villalobos Solis M, Abraham P, Jawdy S",
+   "date": "2024-12-11",
+   "url": "https://doi.org/10.1128/mbio.03016-24",
+   "grade": "high",
+   "takeaway": "在根际 Pseudomonas 间转移 salicyl alcohol 分解代谢通路，易获得表型，但在根际竞争中近中性，HGT 可能自我限制。",
+   "reason": "属一般 HGT 的代价–收益生态进化，可借鉴到非耐药 cargo 的获得与维持；但未涉及质粒，是湿实验，相关性中等。"
   },
   {
    "source": "ISME J",
@@ -294,6 +338,17 @@
    "grade": "high",
    "takeaway": "pOXA-48 经 LysR 调控子上调染色体 pfp-ifp 操纵子，带来适应性收益，有助质粒维持。",
    "reason": "属质粒–宿主染色体相互作用与适应性代价研究（主线6、质粒悖论），湿实验为主，可借鉴为宿主特征约束质粒的证据。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01066-24",
+   "title": "Identification and characterization of Faecalibacterium prophages rich in diversity-generating retroelements",
+   "authors": "Gulyaeva A, Liu L, Garmaeva S, Kruk M, Weersma R, Harmsen H",
+   "date": "2024-12-31",
+   "url": "https://doi.org/10.1128/spectrum.01066-24",
+   "grade": "high",
+   "takeaway": "Faecalibacterium 菌株中鉴定出15个候选 prophage，5个诱导有活性，其中4个带活跃的 DGR，并预测了宿主范围。",
+   "reason": "属肠道噬菌体生态且含 prophage 识别流程，可借鉴；但不涉及质粒或纵向队列，故判 High。"
   },
   {
    "source": "bioRxiv",
