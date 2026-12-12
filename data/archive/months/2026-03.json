@@ -112,6 +112,17 @@
    "reason": "大规模 ARG–MGE 关联与 \"public goods\" 解释，可借鉴到质粒货物功能分析；但基于分离株基因组，未触及宏基因组检出。"
   },
   {
+   "source": "Lancet Microbe",
+   "doi": "10.1016/j.lanmic.2026.101393",
+   "title": "Convergence of hypervirulence and multidrug resistance driven by plasmid hybridisation and insertion sequence-mediated chromosomal integration in Klebsiella pneumoniae",
+   "authors": "Xu T, Song J, Shen P, Gibbon M, Feil E, Xiao Y",
+   "date": "2026-03-05",
+   "url": "https://doi.org/10.1016/j.lanmic.2026.101393",
+   "grade": "high",
+   "takeaway": "暂无摘要，按标题判断：K. pneumoniae 中质粒杂合与 IS 介导的染色体整合推动高毒力与多重耐药趋同。",
+   "reason": "涉及质粒重组与 IS 介导的 MGE 边界和跨骨架模块流动（主线 4），虽为单一病原菌，但属重组分析，不按监测判 low。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.64898/2026.03.05.709809",
    "title": "Pregnancy and Early-Life Gut Virome in the Lifelines NEXT cohort:Origin, Persistence, Influencing Factors and Health Implications",
@@ -210,6 +221,17 @@
    "reason": "涉及群落中接合与选择的建模和宿主范围预测，可迁移到质粒宿主范围与维持的理论；属 High，非直接命中主线。"
   },
   {
+   "source": "Clin Microbiol Rev",
+   "doi": "10.1128/cmr.00252-25",
+   "title": "Plasmids in Neisseria gonorrhoeae : drivers of DoxyPEP failure and an emerging threat for current therapy",
+   "authors": "Elsener T, Dillon J, Shafer W, Tang C",
+   "date": "2026-03-10",
+   "url": "https://doi.org/10.1128/cmr.00252-25",
+   "grade": "high",
+   "takeaway": "淋球菌 pblaa、pConj、pCryp 三类质粒的综述：质粒获得层级、相互依赖、转移动力学与适应性代价，pConj(tetM) 致 DoxyPEP 失效。",
+   "reason": "顶刊综述，覆盖质粒依赖/共存、转移与适应性代价，可借鉴于质粒维持与传播；单一病原，故不判 core。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.64898/2026.03.10.710775",
    "title": "A recipient-based anti-conjugation factor triggers an abortive mechanism by targeting the Type IV secretion system",
@@ -269,6 +291,17 @@
    "grade": "core",
    "takeaway": "用 prophage 与宿主 read depth 比值（P:H）在两个人类肠道队列中测得 ciprofloxacin 的物种特异性 prophage 诱导，轨迹异质。",
    "reason": "人类肠道宏基因组中的 prophage 纵向动态；P:H 深度比思路可迁移到质粒拷贝数/丰度估计。"
+  },
+  {
+   "source": "Lancet Microbe",
+   "doi": "10.1016/j.lanmic.2026.101396",
+   "title": "Genetic platforms, bacterial hosts, and ecological contexts enable emergence and restrict dissemination of non-epidemic acquired carbapenemases",
+   "authors": "Furlan J, Sellera F, Stehling E, Yu Y, Ruan Z",
+   "date": "2026-03-14",
+   "url": "https://doi.org/10.1016/j.lanmic.2026.101396",
+   "grade": "high",
+   "takeaway": "暂无摘要，按标题判断：遗传平台、宿主与生态背景共同决定非流行型获得性碳青霉烯酶的出现与传播受限。",
+   "reason": "涉及 MGE 平台与宿主/生态对 ARG 传播的约束，可能与质粒–宿主范围相关；无摘要，保守判 High。"
   },
   {
    "source": "NAR Genom Bioinform",
@@ -412,6 +445,28 @@
    "reason": "Hi-C 连接质粒与宿主并结合靶向富集，可迁移到宏基因组质粒–宿主关联；环境质粒转移，非肠道。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03186-25",
+   "title": "Diverse dif module content and configurations in the r3-T5 group of Rep_3/OrfX plasmids from Acinetobacter species reveal extensive dif module shuffling",
+   "authors": "Ambrose S, Xiao S, Hall R",
+   "date": "2026-03-24",
+   "url": "https://doi.org/10.1128/spectrum.03186-25",
+   "grade": "high",
+   "takeaway": "Acinetobacter r3-T5 质粒骨架高度保守，但 dif module 内容与构型多样，存在广泛 shuffling 与 cointegrate 介导的模块移动。",
+   "reason": "属主线4的骨架+货物模块化进化与跨骨架流动；虽基于 GenBank 的 Acinetobacter 质粒，思路可借鉴。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.02153-25",
+   "title": "Impact of phage enrichment on the observed infant gut phageome",
+   "authors": "Valenzuela-Diaz S, Dikareva E, Hickman B, Kiljunen S, Kolho K, de Vos W",
+   "date": "2026-03-24",
+   "url": "https://doi.org/10.1128/spectrum.02153-25",
+   "grade": "core",
+   "takeaway": "优化 PEG 噬菌体富集方案，在 41 名婴儿（1、6、12 月龄）粪便中显著改变所观察到的 phageome 组成",
+   "reason": "婴儿肠道噬菌体纵向研究，命中主线 5；提示富集与否会影响 virome 与质粒/MGE 的检出偏差。"
+  },
+  {
    "source": "Proc Natl Acad Sci U S A",
    "doi": "10.1073/pnas.2535653123",
    "title": "Phages drive the dissemination of antibiotic resistance genes by facilitating host adaptation to heavy metal stress",
@@ -421,6 +476,17 @@
    "grade": "high",
    "takeaway": "稻田土壤 metagenome/virome 显示重金属胁迫下 lysogenic phage 携带 AMG/HDG 与 ARG 共定位，并经 transduction 促进 ARG 传播。",
    "reason": "非肠道环境，但属 phage 介导 HGT 生态；可借鉴 phage 上货物基因共定位分析，不直接涉及质粒。"
+  },
+  {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01682-25",
+   "title": "Piperacillin-tazobactam resistance in Klebsiella pneumoniae is often associated with IS 26- mediated bla SHV-1 amplification in a widespread Klebsiella -adapted plasmid",
+   "authors": "Royer G, Danjean M, Rodriguez C, Fihman V, Gallois E, Tessier E",
+   "date": "2026-03-24",
+   "url": "https://doi.org/10.1128/aac.01682-25",
+   "grade": "high",
+   "takeaway": "K. pneumoniae 的 TZP 耐药常由 IS26 假复合转座子 PTnSHV-L 介导的 bla SHV-1 扩增驱动，位于保守的 IncFIB(K)_1_Kpn3 质粒上。",
+   "reason": "虽基于临床分离株，但涉及 IS26 模块与质粒骨架的关联、质粒谱系的宿主适应及 read depth 拷贝数分析，可借鉴。"
   },
   {
    "source": "bioRxiv",
