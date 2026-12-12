@@ -82,6 +82,17 @@
    "reason": "病毒含真核成分但主体含噬菌体；phage-to-host ratio和prophage识别可迁移到婴儿肠道噬菌体动态研究。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01827-25",
+   "title": "Investigation of VIM-1-producing Enterobacter spp. across Switzerland: clonal dissemination and plasmid transmission",
+   "authors": "Seth-Smith H, Greutmann M, Findlay J, Beckmann C, Berlinger L, Brugger S",
+   "date": "2026-05-05",
+   "url": "https://doi.org/10.1128/aac.01827-25",
+   "grade": "high",
+   "takeaway": "瑞士 VIM-1 阴沟肠杆菌复合群：IncHI2 质粒（249–343 kb，含 mcr-9）跨 13 个 ST 与多物种传播，接合实验证实。",
+   "reason": "分析了质粒谱系与宿主克隆背景的关系及宿主内质粒变异，属质粒传播路线研究；虽为临床分离株，按标准至少 High。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.64898/2026.05.01.722213",
    "title": "Staphylococcus epidermidis Genomic Plasticity Modulates Horizontal Gene Transfer",
@@ -94,6 +105,28 @@
    "grade": "high",
    "takeaway": "实验进化的 S. epidermidis 会快速删除含 anti-MGE defense 的柔性基因组区域，HGT 显著上升；环境压力会保留防御。",
    "reason": "宿主染色体防御系统约束 MGE 获得（主线6）；可借鉴于分析宿主防御岛与质粒宿主范围的关联。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01952-25",
+   "title": "A nutritional link to antimicrobial resistance: iron scarcity promotes plasmid co-selection in Escherichia coli",
+   "authors": "Cha M, Kim S, Van Kessel J, Haley B",
+   "date": "2026-05-06",
+   "url": "https://doi.org/10.1128/aem.01952-25",
+   "grade": "high",
+   "takeaway": "铁limitation下，携带铁获取基因的IncFIB质粒带来生长优势，抵消质粒代价，间接共选择ARG。",
+   "reason": "属质粒维持与适应性代价、货物共选择（质粒悖论）实验证据；可迁移解释肠道质粒持续性，但样本为犊牛湿实验。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01996-25",
+   "title": "Comparative genomic analysis of Sinorhizobium meliloti LPU88: plasmid diversity and conjugative mechanisms",
+   "authors": "Rey C, Toscani A, Nilsson J, Castellani L, Rocco Welsh R, Luchetti A",
+   "date": "2026-05-06",
+   "url": "https://doi.org/10.1128/aem.01996-25",
+   "grade": "high",
+   "takeaway": "S. meliloti LPU88 含五个 replicon；pSymA 样巨质粒的转移由附属质粒上的 MPF 系统介导，接合系统分布异质。",
+   "reason": "虽基于单一菌株，但比较了多株巨质粒的接合模块与质粒间 mobilization，可借鉴于质粒模块化进化与转移性分析。"
   },
   {
    "source": "Adv Sci",
@@ -276,6 +309,17 @@
    "grade": "high",
    "takeaway": "VIP2B 用 Type IIB 限制性标签从 bulk WMS 提取病毒特征，并在不完整参考下 benchmark；定义 6,090 例的两种肠道 virome 状态。",
    "reason": "人类肠道噬菌体方法可迁移，其不完整参考下的 benchmark 值得借鉴；但临床关联为主，未直接涉及质粒。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00139-26",
+   "title": "Gut Hi-C metagenomes of severe COVID-19 patients: bacteria and yeast involved in gut-lung axis",
+   "authors": "Revel-Muroz A, Sonets I, Chistyakov A, Vasiluev P, Surovoy Y, Ivanova V",
+   "date": "2026-05-19",
+   "url": "https://doi.org/10.1128/msphere.00139-26",
+   "grade": "high",
+   "takeaway": "对11名重症COVID-19患者粪便做Hi-C宏基因组，构建质粒-宿主网络，发现肠道与肺部间质粒介导的ARG共享。",
+   "reason": "Hi-C做质粒–宿主连接属主线3，虽样本小且为临床场景，按规则至少High；可借鉴其质粒–宿主网络方法。"
   },
   {
    "source": "Brief Bioinform",
@@ -514,6 +558,17 @@
    "grade": "high",
    "takeaway": "时间序列宏基因组结合 SNV 微多样性与 CRISPR 分析，追踪厌氧沼气式 CO2 转化群落中噬菌体–宿主 arms race。",
    "reason": "非人类肠道，但时间序列 viral microdiversity/SNV 追踪方法可迁移到肠道噬菌体或质粒的纵向动态研究。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.00711-26",
+   "title": "Autologous fecal microbiota transplantation restores the infant gut microbiome and metabolome after antibiotics: a case report",
+   "authors": "Sun H, Dulencin A, Kirn T, Vo J, Liachko I, Rao D",
+   "date": "2026-05-29",
+   "url": "https://doi.org/10.1128/mbio.00711-26",
+   "grade": "high",
+   "takeaway": "婴儿用阿莫西林后 ARG 富集，aFMT 个体的 ARG 携带者（Hi-C 解析）回归抗生素前状态；仅 1 例对比。",
+   "reason": "婴儿抗生素扰动后 resistome 纵向动态，Hi-C 连接 ARG 与宿主可借鉴；但样本极小，不够 Core。"
   },
   {
    "source": "bioRxiv",
