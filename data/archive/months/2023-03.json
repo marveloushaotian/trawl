@@ -271,6 +271,17 @@
    "reason": "属质粒维持与传播的实验研究（代价、接合、选择），其合作性耐药机制可迁移到群落中质粒动态的建模。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.04478-22",
+   "title": "Global Increase of Antibiotic Resistance Genes in Conjugative Plasmids",
+   "authors": "Wang X, Zhang H, Long X, Xu X, Ren H, Mao D",
+   "date": "2023-03-22",
+   "url": "https://doi.org/10.1128/spectrum.04478-22",
+   "grade": "high",
+   "takeaway": "摘要仅有背景；按标题，接合型质粒携带的 ARG 在全球范围内呈时空上升趋势。",
+   "reason": "质粒群体层面的时空趋势分析，可作 ARG 货物背景参考；方法细节待读全文确认。"
+  },
+  {
    "source": "Infect Dis Ther",
    "pmid": "36947392",
    "doi": "10.1007/s40121-023-00791-4",
@@ -384,6 +395,16 @@
    "reason": "虽为临床分离株，但分析了整合子在质粒骨架间的流动与质粒宿主转移，符合 High 的模块重组例外。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01547-22",
+   "title": "A Novel Anti-CRISPR AcrIE9.2 Is Associated with Dissemination of bla KPC Plasmids in Klebsiella pneumoniae Sequence Type 15",
+   "authors": "Wang C, Sun Z, Hu Y, Li D, Guo Q, Wang M",
+   "date": "2023-03-28",
+   "url": "https://doi.org/10.1128/aac.01547-22",
+   "grade": "high",
+   "takeaway": "新型 anti-CRISPR AcrIE9.2 与 K. pneumoniae ST15 中 bla KPC 质粒传播相关，可能抵消 I-E* CRISPR 屏障（摘要仅有研究目的）。"
+  },
+  {
    "source": "medRxiv",
    "doi": "10.1101/2023.03.22.23287570",
    "title": "Sterile faecal filtrate transplantation alters phage-microbe dynamics in individuals with metabolic syndrome: a double blind, randomised, placebo-controlled clinical trial assessing efficacy and safety",
@@ -398,6 +419,17 @@
    "reason": "人类肠道phage纵向干预研究；可借鉴其phage-宿主动态（virulent/temperate）分析思路，但不涉及质粒。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.04340-22",
+   "title": "Enrichment Culture but Not Metagenomic Sequencing Identified a Highly Prevalent Phage Infecting Lactiplantibacillus plantarum in Human Feces",
+   "authors": "Zhao X, Sun C, Jin M, Chen J, Xing L, Yan J",
+   "date": "2023-03-30",
+   "url": "https://doi.org/10.1128/spectrum.04340-22",
+   "grade": "high",
+   "takeaway": "富集培养而非宏基因组测序，检出了人粪便中高流行的 L. plantarum 噬菌体，提示宏基因组对噬菌体存在漏检。",
+   "reason": "人肠道噬菌体生态；宏基因组漏检的教训可迁移到质粒/噬菌体检出的灵敏度评估，但摘要信息有限。"
+  },
+  {
    "source": "Curr Opin Microbiol",
    "pmid": "37002975",
    "doi": "10.1016/j.mib.2023.102307",
@@ -408,6 +440,17 @@
    "grade": "high",
    "takeaway": "综述主张人类肠道微生物组研究应纳入 plasmid 专门分析，强调其对宿主表型和人体健康的作用。",
    "reason": "直接对应主线 1（人类肠道质粒）的综述，按规则最多 High；可用作引言背景引用。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.04667-22",
+   "title": "Transfer of the Integrative and Conjugative Element ICE St3 of Streptococcus thermophilus in Physiological Conditions Mimicking the Human Digestive Ecosystem",
+   "authors": "Herviou P, Balvay A, Bellet D, Bobet S, Maudet C, Staub J",
+   "date": "2023-03-30",
+   "url": "https://doi.org/10.1128/spectrum.04667-22",
+   "grade": "high",
+   "takeaway": "摘要极简：ICE St3 在模拟人消化道条件下发生转移，提示食源菌可向肠道菌传递 MGE。",
+   "reason": "属于 ICE/接合转移 HGT 生态，可作 MGE 转移条件参考；摘要信息少，无群落层面结论，勉强 High。"
   }
  ]
 }
