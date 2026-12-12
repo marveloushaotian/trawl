@@ -653,6 +653,17 @@
    "reason": "命中主线 1/5：婴儿肠道大型纵向队列，可借鉴 Marker-MAGu 的 marker 基因思路与元件–宿主共变分析。"
   },
   {
+   "source": "Nucleic Acids Res",
+   "doi": "10.1093/nar/gkaf045",
+   "title": "zol and fai: large-scale targeted detection and evolutionary investigation of gene clusters",
+   "authors": "Salamzade R, Tran P, Martin C, Manson A, Gilmore M, Earl A",
+   "date": "2025-01-24",
+   "url": "https://doi.org/10.1093/nar/gkaf045",
+   "grade": "high",
+   "takeaway": "fai/zol 可在上千基因组中检出同源基因簇并推断 ortholog group，含宏基因组中病毒的纵向追踪。",
+   "reason": "方法可迁移到质粒/MGE 模块的跨基因组进化分析与宏基因组纵向追踪，但非质粒专用。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2025.01.24.634696",
    "title": "Impact of natural transformation on the acquisition of novel genes in bacteria",
