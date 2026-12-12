@@ -361,6 +361,17 @@
    "reason": "解释 IncA/IncC 表观不相容和接合质粒间排斥，可迁移到质粒分型与 IME 共享；但属湿实验机制，未直接命中主线。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.04645-22",
+   "title": "Plasmer: an Accurate and Sensitive Bacterial Plasmid Prediction Tool Based on Machine Learning of Shared k-mers and Genomic Features",
+   "authors": "Zhu Q, Gao S, Xiao B, He Z, Hu S",
+   "date": "2023-05-16",
+   "url": "https://doi.org/10.1128/spectrum.04645-22",
+   "grade": "core",
+   "takeaway": "Plasmer 结合 shared k-mers 比例与基因组特征比对得分，用机器学习预测质粒序列。",
+   "reason": "属主线3的质粒序列分类新工具，可与 geNomad、PlasX 等对比并纳入宏基因组 benchmark。"
+  },
+  {
    "source": "Nucleic Acids Res",
    "doi": "10.1093/nar/gkad382",
    "title": "PHASTEST: faster than PHASTER, better than PHAST",
