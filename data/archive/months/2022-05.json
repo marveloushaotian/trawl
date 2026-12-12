@@ -34,6 +34,17 @@
    "reason": "属质粒维持与传播的高质量综述（主线4/质粒生态），可为肠道群落中质粒更替的解释提供理论框架。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.00588-22",
+   "title": "Organizing the Global Diversity of Microviruses",
+   "authors": "Kirchberger P, Martinez Z, Ochman H",
+   "date": "2022-05-02",
+   "url": "https://doi.org/10.1128/mbio.00588-22",
+   "grade": "high",
+   "takeaway": "Microviruses 是人肠道 virome 的重要组分，却被归入单一科；现有分类体系掩盖了其多样性。",
+   "reason": "肠道噬菌体分类框架，可供 virome 注释参考；摘要无质粒内容，勉强算 High。"
+  },
+  {
    "source": "Microbiome",
    "doi": "10.1186/s40168-022-01268-1",
    "title": "Geographical resistome profiling in the honeybee microbiome reveals resistance gene transfer conferred by mobilizable plasmids",
@@ -215,6 +226,17 @@
    "grade": "high",
    "takeaway": "两株ST11 CR-hvKP中，blaKPC耐药质粒与pLVPK样毒力质粒融合成巨型杂合质粒，并在院内传播和重排，适应性代价低。",
    "reason": "基于临床分离株，但分析了质粒融合与重排。可作多replicon、嵌套质粒导致read归属偏差的实例，仅勉强够High。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00496-22",
+   "title": "Studies on the Transmission of a Tigecycline Resistance-Mediating tet (A) Gene Variant from Enterobacter hormaechei via a Two-Step Recombination Process",
+   "authors": "Yu R, Chen Z, Li D, Schwarz S, Wang X, Du X",
+   "date": "2022-05-17",
+   "url": "https://doi.org/10.1128/spectrum.00496-22",
+   "grade": "high",
+   "takeaway": "E. hormaechei 中 tet(A) 变体经两步重组在不同质粒间转移，产生 UCS 与新质粒。",
+   "reason": "分析耐药模块跨质粒骨架的重组流动，属主线4模块化进化；基于分离株，证据有限。"
   },
   {
    "source": "iScience",
@@ -418,6 +440,17 @@
    "grade": "high",
    "takeaway": "Bradyrhizobium 巨型 symbiosis ICE 与染色体结构相容：整合位点和大尺度变化受约束，非原生组合预测会致死。",
    "reason": "属主线6（宿主染色体对 MGE 的约束）及 MGE 进化；非质粒、非肠道，故为 High，可借鉴相容性分析思路。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01281-21",
+   "title": "ROCker Models for Reliable Detection and Typing of Short-Read Sequences Carrying β-Lactamase Genes",
+   "authors": "Zhang S, Suttner B, Rodriguez-R L, Orellana L, Conrad R, Liu F",
+   "date": "2022-05-31",
+   "url": "https://doi.org/10.1128/msystems.01281-21",
+   "grade": "high",
+   "takeaway": "ROCker 模型用于在短读长宏基因组中可靠检出并分型 β-内酰胺酶（BL）基因；摘要仅介绍背景。",
+   "reason": "与质粒无直接关系，但可迁移到短读长 resistome 的 read 归属与同源基因分型，可借鉴其区分近缘基因的思路。"
   },
   {
    "source": "bioRxiv",
