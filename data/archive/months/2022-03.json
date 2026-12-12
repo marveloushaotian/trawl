@@ -195,6 +195,17 @@
    "takeaway": "中性零模型显示：适应性代价使耐药株消失，仅毒力增加会增加感染总数，其余机制只是替代敏感株感染。"
   },
   {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.02185-21",
+   "title": "Genetic Characteristics of the Transmissible Locus of Stress Tolerance (tLST) and tLST Harboring Escherichia coli as Revealed by Large-Scale Genomic Analysis",
+   "authors": "Zhang P, Yang X",
+   "date": "2022-03-14",
+   "url": "https://doi.org/10.1128/aem.02185-21",
+   "grade": "high",
+   "takeaway": "大规模基因组分析显示 tLST 在 E. coli 亚群中分布不均、与宿主系统发育背景强关联，并探讨其跨物种传播机制。",
+   "reason": "属 MGE 与宿主谱系关联及 HGT 传播机制，可借鉴于质粒–宿主约束分析；仅限单一物种、摘要信息有限。"
+  },
+  {
    "source": "Nat Commun",
    "doi": "10.1038/s41467-022-29028-7",
    "title": "Dynamics of plasmid-mediated niche invasion, immunity to invasion, and pheromone-inducible conjugation in the murine gastrointestinal tract",
@@ -220,6 +231,17 @@
    "reason": "属于质粒维持理论（拷贝数、适应性代价、质粒悖论），可迁移；但不直接涉及宏基因组或肠道。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.02303-21",
+   "title": "The Type IV Pilus of Plasmid TP114 Displays Adhesins Conferring Conjugation Specificity and Is Important for DNA Transfer in the Mouse Gut Microbiota",
+   "authors": "Allard N, Neil K, Grenier F, Rodrigue S",
+   "date": "2022-03-16",
+   "url": "https://doi.org/10.1128/spectrum.02303-21",
+   "grade": "high",
+   "takeaway": "TP114 质粒的 type IV pilus 携带 adhesin，决定接合受体特异性，并影响小鼠肠道内 DNA 转移（摘要仅有背景，据标题）。",
+   "reason": "涉及肠道接合转移与质粒受体选择，可为质粒宿主范围预测提供机制线索；但摘要不全，仅为单一质粒的实验研究。"
+  },
+  {
    "source": "Front Microbiol",
    "doi": "10.3389/fmicb.2022.827545",
    "title": "A Plasmid With Conserved Phage Genes Helps Klebsiella pneumoniae Defend Against the Invasion of Transferable DNA Elements at the Cost of Reduced Virulence",
@@ -229,6 +251,17 @@
    "grade": "high",
    "takeaway": "类 SSU5 的 phage-plasmid p2 被包装进膜泡而非噬菌体颗粒，缺失后质粒摄取与噬菌体爆发增强、毒力上升。",
    "reason": "phage-plasmid 与宿主防御及其他 MGE 入侵的实验证据，属 MGE 边界与质粒–噬菌体相互作用，但仅为单株湿实验。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.00213-22",
+   "title": "A Polymorphic Gene within the Mycobacterium smegmatis esx1 Locus Determines Mycobacterial Self-Identity and Conjugal Compatibility",
+   "authors": "Clark R, Lapierre P, Lasek-Nesselquist E, Gray T, Derbyshire K",
+   "date": "2022-03-17",
+   "url": "https://doi.org/10.1128/mbio.00213-22",
+   "grade": "high",
+   "takeaway": "M. smegmatis esx1 位点中单个多态基因决定接合相容性（mating type），即细菌自我识别。",
+   "reason": "宿主染色体基因约束接合转移，对应主线6；虽是湿实验且为分枝杆菌，仍值得了解。"
   },
   {
    "source": "Nat Commun",
@@ -252,6 +285,28 @@
    "grade": "high",
    "takeaway": "综述梳理未培养噬菌体基因组分析工具：组装与识别、注释、分类、噬菌体–宿主互作、微多样性。",
    "reason": "噬菌体识别与宿主预测工具可类比质粒工作；综述非质粒主线，故最多 High。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00135-22",
+   "title": "Growth-Dependent Predation and Generalized Transduction of Antimicrobial Resistance by Bacteriophage",
+   "authors": "Leclerc Q, Wildfire J, Gupta A, Lindsay J, Knight G",
+   "date": "2022-03-21",
+   "url": "https://doi.org/10.1128/msystems.00135-22",
+   "grade": "high",
+   "takeaway": "摘要仅述噬菌体可通过 generalized transduction 传递 AMR 基因；标题提示传播与宿主生长状态相关。",
+   "reason": "噬菌体介导 HGT 的生态机制，可迁移到质粒/ARG 传播与 MGE 互作研究；摘要信息有限，仅按 High 处理。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00930-21",
+   "title": "Plasmid-Mediated Stabilization of Prophages",
+   "authors": "Tuttle M, May F, Basso J, Gann E, Xu J, Buchan A",
+   "date": "2022-03-21",
+   "url": "https://doi.org/10.1128/msphere.00930-21",
+   "grade": "high",
+   "takeaway": "摘要仅述 prophage 诱导的生理后果；按标题，质粒可介导 prophage 的稳定维持。",
+   "reason": "属质粒–噬菌体相互作用方向，摘要信息有限，需读全文确认是实验研究还是评论。"
   },
   {
    "source": "Infect Drug Resist",
@@ -402,6 +457,17 @@
    "grade": "high",
    "takeaway": "75 名瑞典健康成人一年宏基因组：个体内变异占总组成方差 23%，功能通路的个体内占比高于物种。",
    "reason": "不涉及质粒；可借鉴其个体内/个体间方差分解，评估质粒轨迹是否需重复采样。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00105-22",
+   "title": "Global Distribution of mcr Gene Variants in 214K Metagenomic Samples",
+   "authors": "Martiny H, Munk P, Brinch C, Szarvas J, Aarestrup F, Petersen T",
+   "date": "2022-03-28",
+   "url": "https://doi.org/10.1128/msystems.00105-22",
+   "grade": "high",
+   "takeaway": "对 214K 个公共宏基因组做 mcr 变体全球分布分析，分布随来源和地点而异，但所在 contig 保持一致。",
+   "reason": "大规模宏基因组挖掘可移动 ARG 及其 contig 背景，可借鉴到质粒货物基因的生态分析；摘要较简略，未见质粒层面的方法。"
   },
   {
    "source": "Nat Ecol Evol",
