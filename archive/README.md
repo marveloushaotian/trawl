@@ -15,7 +15,7 @@ Every selected paper, one file per calendar month, by publication date. The dail
 | [2026-04](2026-04.md) | 6059 | 40 | 0 | complete |
 | [2026-03](2026-03.md) | 6378 | 48 | 4 | complete |
 | [2026-02](2026-02.md) | 5707 | 36 | 5 | complete |
-| [2026-01](2026-01.md) | 6830 | 44 | 3 | complete |
+| [2026-01](2026-01.md) | 7088 | 46 | 4 | complete |
 | [2025-12](2025-12.md) | 6474 | 61 | 5 | complete |
 | [2025-11](2025-11.md) | 6429 | 59 | 5 | complete |
 | [2025-10](2025-10.md) | 6284 | 29 | 2 | complete |

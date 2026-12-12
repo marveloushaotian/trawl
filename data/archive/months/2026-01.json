@@ -313,6 +313,17 @@
    "reason": "非质粒/噬菌体的 HGT，但属人肠道 HGT 生态；染色体嵌合会影响菌株追踪和宿主关联，值得知道。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.00750-25",
+   "title": "fosZ , a novel plasmid-borne fosfomycin resistance gene in Pseudomonas species, especially carbapenem-resistant Pseudomonas aeruginosa isolates",
+   "authors": "Shao Y, Lan X, Zhang X, Wang L, Yang F, Wang M",
+   "date": "2026-01-14",
+   "url": "https://doi.org/10.1128/aac.00750-25",
+   "grade": "high",
+   "takeaway": "fosZ 作为 IS Pa75 的 passenger 基因，经转座进入 IncP-2 等巨型质粒及染色体，在 Pseudomonas 中传播。",
+   "reason": "虽属单一病原菌 ARG，但分析了 IS 介导的模块在质粒与染色体间的流动和巨型质粒群体，值得了解。"
+  },
+  {
    "source": "Sci China Life Sci",
    "pmid": "41587008",
    "doi": "10.1007/s11427-025-3113-x",
@@ -516,6 +527,17 @@
    "grade": "high",
    "takeaway": "污水宏基因组中 defense systems 在质粒（尤其接合质粒）上富集约两倍，且与 MGE 基因共定位更多。",
    "reason": "环境质粒–噬菌体联合生态，质粒作为 defense 货物的结论可推广到肠道质粒货物分析；非人类肠道故不到 Core。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01282-25",
+   "title": "Recovery and microbial host assignment of mobile genetic elements in complex microbiomes: insights from a spiked gut sample",
+   "authors": "Bloemen B, Delvoye M, Hoffman S, Marchal K, Vanneste K, Fraiture M",
+   "date": "2026-01-26",
+   "url": "https://doi.org/10.1128/msystems.01282-25",
+   "grade": "core",
+   "takeaway": "用 spike-in 对照评估 Hi-C 与 ONT 甲基化在肠道模拟群落中的 MGE–宿主连接；adaptive sampling 使低丰度复制子约 2 倍富集。",
+   "reason": "命中主线3质粒–宿主连接（Hi-C、甲基化）及 phage-plasmid，可借鉴其验证设计与 Hi-C 伪信号过滤。"
   },
   {
    "source": "Gut Microbes",
