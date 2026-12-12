@@ -175,6 +175,17 @@
    "reason": "湿实验，但涉及接合转移的宿主约束（荚膜）与质粒宿主范围，可为质粒–宿主关联与传播性提供背景。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.02126-24",
+   "title": "Different effects of plasmids harboring bla OXA-232 between major and minor clones in Klebsiella pneumoniae",
+   "authors": "Cho Y, Kim H, Kim S, Wi Y, Ko K",
+   "date": "2025-06-12",
+   "url": "https://doi.org/10.1128/spectrum.02126-24",
+   "grade": "high",
+   "takeaway": "同一 bla OXA-232 ColE 质粒在 K. pneumoniae 高风险克隆中提升竞争力与毒力，在小克隆中则无此效应。",
+   "reason": "质粒–宿主基因组背景决定适应性代价/收益，可迁移到质粒维持与宿主约束；但为湿实验、规模小。"
+  },
+  {
    "source": "Front Cell Infect Microbiol",
    "doi": "10.3389/fcimb.2025.1548300",
    "title": "Genomic evolution and dissemination of non-conjugative virulence plasmid of ST65 carbapenem-resistant and hypervirulent Klebsiella pneumoniae strains in a Chinese hospital",

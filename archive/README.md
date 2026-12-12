@@ -22,7 +22,7 @@ Every selected paper, one file per calendar month, by publication date. The dail
 | [2025-09](2025-09.md) | 5783 | 38 | 2 | complete |
 | [2025-08](2025-08.md) | 5324 | 43 | 1 | complete |
 | [2025-07](2025-07.md) | 6191 | 35 | 4 | complete |
-| [2025-06](2025-06.md) | 5218 | 28 | 1 | complete |
+| [2025-06](2025-06.md) | 5500 | 29 | 1 | complete |
 | [2025-05](2025-05.md) | 5874 | 44 | 3 | complete |
 | [2025-04](2025-04.md) | 5690 | 37 | 1 | complete |
 | [2025-03](2025-03.md) | 5579 | 46 | 5 | complete |
