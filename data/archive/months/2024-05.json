@@ -22,6 +22,17 @@
    "reason": "命中主线 3：基于甲基化信号的质粒–宿主连接，可借鉴到宏基因组质粒宿主预测。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03973-23",
+   "title": "Escherichia coli cells evade inducible parE toxin expression by reducing plasmid copy number",
+   "authors": "Ruan S, Bourne C",
+   "date": "2024-05-03",
+   "url": "https://doi.org/10.1128/spectrum.03973-23",
+   "grade": "high",
+   "takeaway": "E. coli 通过降低 plasmid copy number（伴随 DNA polymerase I N845S 突变）来逃避诱导型 ParE 毒素表达。",
+   "reason": "属拷贝数适应与质粒维持的实验证据，可借鉴于 PCN 与 read depth 解读；但用的是表达载体，生态相关性有限。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2024.04.30.591963",
    "title": "PlasEval: a framework for comparing and evaluating plasmid detection tools",
@@ -48,6 +59,17 @@
    "grade": "high",
    "takeaway": "WWTP 出水中 173 个环状质粒几乎都与其他质粒共存，正上位性（epistasis）促进质粒群落中的持续存在。",
    "reason": "属质粒悖论与群落层面维持的研究，可借鉴到婴儿肠道质粒共现与共变分析；环境样本且经 E. coli 富集，故不到 Core。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03956-23",
+   "title": "Tracking antimicrobial resistance transmission in urban and rural communities in Bangladesh: a One Health study of genomic diversity of ESBL-producing and carbapenem-resistant Escherichia coli",
+   "authors": "Flatgard B, Williams A, Amin M, Hobman J, Stekel D, Rousham E",
+   "date": "2024-05-03",
+   "url": "https://doi.org/10.1128/spectrum.03956-23",
+   "grade": "high",
+   "takeaway": "孟加拉 117 株 ESBL-E. coli 中，共享 ARG 质粒的菌株多为同克隆，提示克隆扩散多于质粒转移。",
+   "reason": "基于分离株、偏监测，但分析了质粒共享与克隆背景的关系；可借鉴其区分质粒转移与克隆传播的思路。"
   },
   {
    "source": "bioRxiv",
@@ -211,6 +233,17 @@
    "grade": "high",
    "takeaway": "K. pneumoniae MDR质粒中IS26 PCTn可串联扩增并产生环状多聚体TU，抗生素选择下形成，无抗生素下仍维持。",
    "reason": "涉及质粒上耐药模块的转座与扩增动态（RecA依赖），可借鉴于质粒模块进化及拷贝数对丰度估计的影响。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00252-24",
+   "title": "Cryptic environmental conjugative plasmid recruits a novel hybrid transposon resulting in a new plasmid with higher dispersion potential",
+   "authors": "Muñoz-Gutiérrez I, Cantu L, Shanahan J, Girguis M, de la Cruz M, Mota-Bravo L",
+   "date": "2024-05-21",
+   "url": "https://doi.org/10.1128/msphere.00252-24",
+   "grade": "high",
+   "takeaway": "实验证明 Tn21/Tn1721 杂合转座子 Tn7714 携带5个ARG从IncF转座到隐蔽IncX4质粒，接合率提高两个数量级。",
+   "reason": "属于质粒骨架与耐药模块（转座子）跨骨架流动，及货物获得影响传播潜力的实验证据，可为模块化进化提供参考。"
   },
   {
    "source": "bioRxiv",
