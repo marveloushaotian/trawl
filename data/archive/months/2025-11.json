@@ -245,6 +245,17 @@
    "reason": "可迁移的宏基因组片段分类思路，可借鉴到质粒/prophage 识别；但非质粒专题，也无肠道纵向应用。"
   },
   {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01384-25",
+   "title": "A Gifsy prophage-encoded protein confers broad phage resistance in Salmonella enterica and is widely distributed across Enterobacteriaceae",
+   "authors": "Bosma J, Noireaux V, Bowden S",
+   "date": "2025-11-10",
+   "url": "https://doi.org/10.1128/aem.01384-25",
+   "grade": "high",
+   "takeaway": "Gifsy-1 prophage 编码的单基因 gipd474 赋予 Salmonella 对多种有尾噬菌体的抗性，并广布于肠杆菌科。",
+   "reason": "防御基因位于 prophage 上且做了分布分析，符合 MGE 载体防御系统条款；可参考 prophage 携带防御基因的货物分析。"
+  },
+  {
    "source": "NPJ Antimicrob Resist",
    "pmid": "41214210",
    "doi": "10.1038/s44259-025-00162-8",
@@ -255,6 +266,28 @@
    "grade": "high",
    "takeaway": "在48,183个完整基因组中系统检出tLST（含6个新变体），多见于ESKAPE-E，tLST1_AW1.7主要位于F质粒",
    "reason": "大规模跨物种MGE货物模块分布及其与F质粒的关联，可借鉴其货物基因座检索思路；偏病原菌流行病学，故仅High。"
+  },
+  {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01097-25",
+   "title": "Challenges and considerations for whole-genome-based antimicrobial resistance plasmid investigations",
+   "authors": "Beh J, Wick R, Howden B, Connor C, Webb J",
+   "date": "2025-11-11",
+   "url": "https://doi.org/10.1128/aac.01097-25",
+   "grade": "high",
+   "takeaway": "综述 AMR 质粒全基因组研究中生信工具与数据库（如 PLSDB）面临的挑战及局限。",
+   "reason": "属主线 3、4 范围的质粒生信工具综述，按规则标 High；可用于对照质粒检出与分型的已知局限。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.02341-25",
+   "title": "A synthetic gut microbiota provides an understanding of the maintenance and functional impact of phage",
+   "authors": "Koo H, Heber K, Tian S, Connolly S, Hao F, Zhao J",
+   "date": "2025-11-12",
+   "url": "https://doi.org/10.1128/mbio.02341-25",
+   "grade": "high",
+   "takeaway": "合成肠道菌群小鼠模型中，B. uniformis 噬菌体靠荚膜位点 phase variation 与宿主稳定共存，并扰动群落结构与代谢。",
+   "reason": "属肠道噬菌体生态（phage 维持与共存机制），可为纵向 virome 中噬菌体持续存在提供参考；不涉及质粒。"
   },
   {
    "source": "bioRxiv",
@@ -396,6 +429,17 @@
    "reason": "涉及质粒骨架的进化与模块化（主线4），重组检测思路和骨架稳定性结论可借鉴于质粒分型与 read 归属。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01168-25",
+   "title": "Ongoing independent evolution of linezolid and vancomycin-resistance pELF-type linear plasmids across the One Health spectrum",
+   "authors": "Hashimoto Y, Dao D, Kasuga I, Takemura T, Abe H, Hasebe F",
+   "date": "2025-11-18",
+   "url": "https://doi.org/10.1128/aac.01168-25",
+   "grade": "high",
+   "takeaway": "pELF 型线性质粒（linezolid/vancomycin 耐药）分化为两个谱系，并通过整合环状质粒而演化。",
+   "reason": "涉及质粒谱系结构与模块整合的进化，属主线4，可借鉴质粒镶嵌与嵌套结构的认识。"
+  },
+  {
    "source": "Front Microbiol",
    "doi": "10.3389/fmicb.2025.1686402",
    "title": "Comprehensive analysis of phage genomes from diverse environments reveals their diversity, potential applications, and interactions with hosts and other phages",
@@ -440,6 +484,17 @@
    "grade": "high",
    "takeaway": "micov 可快速计算各样本、各基因组的 breadth of coverage，并检测沿基因组的 differential coverage。",
    "reason": "未涉及质粒，但 breadth 判定与低丰度检出可迁移到质粒 read mapping 阈值与纵向队列检出；未处理嵌套参考。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01162-25",
+   "title": "Genomic characterization of Klebsiella spp. from bovine mastitis: dissemination of a conserved, highly transmissible lac acq + fec + plasmid drives burden of disease",
+   "authors": "Biggel M, Nüesch-Inderbinen M, Logean M, Corti S, Kelbert L, Stephan R",
+   "date": "2025-11-20",
+   "url": "https://doi.org/10.1128/aem.01162-25",
+   "grade": "high",
+   "takeaway": "60 株乳腺炎 Klebsiella 完整基因组：同一 132 kb 接合型 lac acq+fec 质粒跨多个不同谱系传播，兼有水平与垂直传递；K. michiganensis 则由 ICE 携带 lac acq。",
+   "reason": "分析了质粒谱系与宿主克隆背景的关系及质粒/ICE 对同一功能模块的携带差异，属质粒传播与 MGE 边界证据；但为动物分离株，故判 High。"
   },
   {
    "source": "Mol Biol Evol",
@@ -523,6 +578,28 @@
    "grade": "high",
    "takeaway": "Lifelines-DEEP 338 人、间隔约4年的肠道宏基因组中，从 MAG 检出 5,644 个近期 HGT 事件，移动基因池个体化且稳定。",
    "reason": "人类肠道 MGE/HGT 纵向研究，非质粒专门；可借鉴个体内移动基因池稳定性与宿主共丰度分析，用于质粒纵向队列。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00445-25",
+   "title": "Associations of diet, race, and other environmental factors with antimicrobial resistance genes in the gut bacterial communities of pregnant women and 3-month-old infants",
+   "authors": "Russell M, Sosa-Moreno A, Zhang L, Comstock S",
+   "date": "2025-11-24",
+   "url": "https://doi.org/10.1128/msphere.00445-25",
+   "grade": "high",
+   "takeaway": "3 月龄婴儿(n=212)与孕妇(n=99)resistome 差异显著；剖宫产和配方奶与 ARG 多样性升高相关。",
+   "reason": "早期生命 resistome 与母婴 ARG 重叠，但仅单时间点、无 MGE 分析，可作背景参考。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01899-25",
+   "title": "Prophages and their interactions with lytic phages in the human gut microbiota and their impact on microbial diversity, gut health, and disease",
+   "authors": "Zhang S, Easwaran M, Elafify M, Mahmoud A, Wang X, Ahn J",
+   "date": "2025-11-24",
+   "url": "https://doi.org/10.1128/aem.01899-25",
+   "grade": "high",
+   "takeaway": "综述人类肠道 prophage 及其与 lytic phage 的互作，涵盖 prophage 诱导的调控因素（饮食、抗生素、代谢物）与对菌群多样性、健康的影响。",
+   "reason": "属肠道噬菌体生态综述（主线5），按规则综述标 High；偏泛论，与质粒关联弱，可作 prophage 背景参考。"
   },
   {
    "source": "bioRxiv",
