@@ -69,6 +69,17 @@
    "reason": "不涉及质粒，但可借鉴其个体内轨迹建模思路，用于质粒丰度的纵向波动与稳定性分析。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00013-25",
+   "title": "Biases and complementarity in gut viromes obtained from bulk and virus-like particle-enriched metagenomic sequencing",
+   "authors": "Li Y, Sun C, Zhu J, Geng M, Li M, Zhao X",
+   "date": "2025-07-02",
+   "url": "https://doi.org/10.1128/spectrum.00013-25",
+   "grade": "core",
+   "takeaway": "151 名成人和 141 名婴儿的配对 bulk 与 VLP 肠道 virome 比较：VLP 回收的病毒基因组更长更完整，但群落结构有偏差，两者仅约 1/4 重叠。",
+   "reason": "婴儿和成人肠道噬菌体方法学 benchmark，对 bulk 宏基因组中 phage/MGE 的检出与解读有直接参考价值。"
+  },
+  {
    "source": "Nat Commun",
    "pmid": "40603287",
    "doi": "10.1038/s41467-025-61154-w",
@@ -161,6 +172,28 @@
    "grade": "high",
    "takeaway": "序列 barcode 系统可在人工群落中同时追踪多来源 ARG 的 HGT，并用 epicPCR 和宏基因组检测新宿主。",
    "reason": "属群落中 MGE/HGT 动态的实验方法，可借鉴其 barcode 与宿主连接思路；但为湿实验概念验证，未涉及质粒检出。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03332-24",
+   "title": "Characterization of a novel Phietavirus genus bacteriophage and its potential for efficient transfer of modified shuttle plasmids to Staphylococcus aureus strains of different clonal complexes",
+   "authors": "Kałuski Ł, Stefańczyk E, Głowacka-Rutkowska A, Gawor J, Empel J, Orczykowska-Kotyna M",
+   "date": "2025-07-11",
+   "url": "https://doi.org/10.1128/spectrum.03332-24",
+   "grade": "high",
+   "takeaway": "Phietavirus ASZ22RN 可转导质粒进入12个CC的S. aureus；加入 terS 片段使转导效率提高近五个数量级。",
+   "reason": "噬菌体介导质粒转移的实验研究，且胞内防御系统不阻止转导；属噬菌体–质粒互作，按规则判 High。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01542-25",
+   "title": "LorDist: a novel method for calculating the distance based on functional data analysis with application to longitudinal microbial data",
+   "authors": "Qi X, Zhang M, Wei T, Lin J, Zhao X, Yao Y",
+   "date": "2025-07-11",
+   "url": "https://doi.org/10.1128/spectrum.01542-25",
+   "grade": "high",
+   "takeaway": "LorDist 用 functional data analysis 构建纵向距离矩阵，可处理稀疏、不规则采样及测序深度波动。",
+   "reason": "不涉及质粒，但可借鉴其个体内时间轨迹距离建模，用于婴儿肠道质粒纵向数据的稀疏、不规则采样分析。"
   },
   {
    "source": "Microbiome",
@@ -397,6 +430,17 @@
    "reason": "人类肠道最丰富噬菌体属 phage-plasmid，模糊 MGE 边界；需在质粒检出与 read 归属中考虑此类元件。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00508-25",
+   "title": "Pangenome-scale annotation of mycobacteriophages for dissecting phage–host interactions based on a sequence clustering and structural homology analysis strategy",
+   "authors": "Guo X, He Z",
+   "date": "2025-07-29",
+   "url": "https://doi.org/10.1128/msystems.00508-25",
+   "grade": "high",
+   "takeaway": "基于结构相似性搜索，将 2,169 个分枝杆菌噬菌体基因组的蛋白注释率从 34% 提升到 52.11%，并预测 anti-CRISPR 等反防御蛋白。",
+   "reason": "可借鉴结构同源注释来提升噬菌体/MGE 蛋白注释，但对象是单一宿主属，与质粒关系弱，勉强 High。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2025.07.30.667625",
    "title": "A family of linear plasmid phages that detect a quorum-sensing autoinducer exists in multiple bacterial species",
@@ -423,6 +467,17 @@
    "grade": "high",
    "takeaway": "宏基因组 Hi-C 比对策略 benchmark：BWA MEM -5SP 在 inter-contig read pairs 与 binning 质量上最优。",
    "reason": "Hi-C 是质粒–宿主连接的主要手段，可借鉴其比对选择；但摘要未涉及质粒，故标 High。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00502-25",
+   "title": "Gut microbiota development, antibiotic resistome, and related perinatal factors in early infancy",
+   "authors": "Fan P, Ma J, Shen Q, Ouyang Y, Zhang T, Shen J",
+   "date": "2025-07-31",
+   "url": "https://doi.org/10.1128/msystems.00502-25",
+   "grade": "core",
+   "takeaway": "155名中国婴儿0–6月纵向宏基因组：多样性与ARG随月龄增加，主要ARG为macB、msbA，剖宫产和ART有影响。",
+   "reason": "婴儿肠道resistome纵向队列，命中主线1；ARG分析较浅、无质粒/MGE层面，可作对照参考。"
   },
   {
    "source": "bioRxiv",
