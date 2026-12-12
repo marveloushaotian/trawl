@@ -162,6 +162,17 @@
    "reason": "人类肠道 prophage–宿主–代谢多组学关联，可借鉴其联合分析思路；但属横断面 BMI 关联，非质粒、非早期生命。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00693-26",
+   "title": "Rethinking evolutionary inference in metagenomic time series",
+   "authors": "Eiler A",
+   "date": "2026-08-12",
+   "url": "https://doi.org/10.1128/msystems.00693-26",
+   "grade": "high",
+   "takeaway": "宏基因组时间序列中，生态谱系更替易被误判为快速适应；MAG 会塌缩微多样性谱系、割裂可移动元件。",
+   "reason": "可借鉴：把时间序列建模为时序遗传网络、泛基因组图与前向模拟，用于区分纵向质粒队列中元件的更替与进化。"
+  },
+  {
    "source": "Int J Antimicrob Agents",
    "pmid": "42595271",
    "doi": "10.1016/j.ijantimicag.2026.107964",
@@ -172,6 +183,17 @@
    "grade": "core",
    "takeaway": "分析 5.2 万余个完整质粒，ARG 共现是非随机的；接合型质粒的共现明显多于可移动型和不可转移型。",
    "reason": "大规模质粒资源上的 ARG 货物与移动性、宿主关联分析，命中主线 4 和 1 的功能货物；可用于解释货物共现对 read 归属的影响。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01254-26",
+   "title": "Plasmid-mediated dissemination of bla KPC-3 and multidrug resistance genes among different species of Klebsiella",
+   "authors": "Choi H, Hwang M, Navarathna D, Jinadatha C",
+   "date": "2026-08-13",
+   "url": "https://doi.org/10.1128/spectrum.01254-26",
+   "grade": "high",
+   "takeaway": "两名患者的 3 株 Klebsiella 经 hybrid assembly 显示，bla KPC-3 等 AMR 基因簇以片段而非完整质粒形式跨物种传播。",
+   "reason": "样本很少，但涉及耐药模块脱离质粒骨架的跨物种流动，可作质粒模块化进化的参考。"
   },
   {
    "source": "Biosystems",
@@ -309,6 +331,17 @@
    "grade": "high",
    "takeaway": "sadR 编码 RNase 防御因子，提供抗噬菌体和抗质粒防御，阻碍 SCCmec 等 MGE 进入 S. aureus。",
    "reason": "宿主防御系统限制质粒/噬菌体获得，对应主线6；可借鉴 SCCmec 整合位点邻近防御基因的分析思路。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00311-26",
+   "title": "Strain-specific outer membrane vesicle-mediated transfer of a bla OXA-24 -like plasmid in Acinetobacter baumannii restricts cross-species dissemination",
+   "authors": "Jiang S, Yan B, Liu H, Sun L, Chen Y, Liu L",
+   "date": "2026-08-20",
+   "url": "https://doi.org/10.1128/msphere.00311-26",
+   "grade": "high",
+   "takeaway": "OMV 介导的 blaOXA-72 质粒转移受宿主特异的 post-packaging 屏障限制，而非包装效率，限制跨物种传播。",
+   "reason": "属质粒传播与宿主范围限制的实验研究，涉及转移屏障机制，可迁移到宿主范围预测的思考；非监测报告。"
   },
   {
    "source": "bioRxiv",
@@ -463,6 +496,17 @@
    "grade": "high",
    "takeaway": "把质粒视为竞争宿主资源的生态实体，随机模型显示质粒多样性源于 niche differentiation 与 neutral 过程共同作用。",
    "reason": "质粒群落组装的生态理论，可迁移到质粒共存与更替分析；非直接命中检出或婴儿肠道，故 High。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00531-26",
+   "title": "Spatial constraints determine the spread of plasmid-encoded antibiotic resistance between bacterial colonies",
+   "authors": "Ramoneda J, Vinod D, Ma Y, Ruan C, Schmidt J, Manhart M",
+   "date": "2026-08-28",
+   "url": "https://doi.org/10.1128/msystems.00531-26",
+   "grade": "high",
+   "takeaway": "菌落碰撞介导质粒跨菌落传播，individual-based model 显示转移、丢失概率与空间距离共同决定传播范围。",
+   "reason": "属质粒维持与传播的理论/实验模型（接合转移 vs 丢失），可借鉴于群落接合动力学建模；非宏基因组方法。"
   },
   {
    "source": "Curr Res Microb Sci",
