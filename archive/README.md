@@ -41,7 +41,7 @@ Every selected paper, one file per calendar month, by publication date. The dail
 | [2024-02](2024-02.md) | 4670 | 28 | 5 | complete |
 | [2024-01](2024-01.md) | 5518 | 46 | 8 | complete |
 | [2023-12](2023-12.md) | 4398 | 24 | 5 | complete |
-| [2023-11](2023-11.md) | 4898 | 2 | 1 | complete |
+| [2023-11](2023-11.md) | 5160 | 5 | 1 | complete |
 | [2023-10](2023-10.md) | 4839 | 36 | 6 | complete |
 | [2023-09](2023-09.md) | 4839 | 35 | 2 | complete |
 | [2023-08](2023-08.md) | 4500 | 34 | 3 | complete |
