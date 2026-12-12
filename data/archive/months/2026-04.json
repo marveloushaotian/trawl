@@ -447,6 +447,28 @@
    "reason": "可迁移的 binning 方法，未涉及质粒；可借鉴分类信息辅助 contig 聚类，用于质粒 contig 分箱与宿主关联。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.04084-25",
+   "title": "Multiple prophage acquisition events over the course of an outbreak drive lysogenic conversion of capsular polysaccharides produced by carbapenem-resistant Acinetobacter baumannii isolates",
+   "authors": "Sharar N, Harmer C, Hall R, Kenyon J",
+   "date": "2026-04-27",
+   "url": "https://doi.org/10.1128/spectrum.04084-25",
+   "grade": "high",
+   "takeaway": "暴发期内多次 prophage 获得，其携带的 wzy 基因在 prophage 间转移，改变 A. baumannii 荚膜多糖结构。",
+   "reason": "prophage 携带货物基因的短期进化与跨 prophage 流动，可借鉴；但基于单一病原菌暴发，非质粒研究。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03487-25",
+   "title": "Variations in plasmid transfer in Acinetobacter baumannii : insights from epigenetics, strain properties, and experimental conditions",
+   "authors": "Koong J, W. Luu L, Duggin I, Hamidian M",
+   "date": "2026-04-27",
+   "url": "https://doi.org/10.1128/spectrum.03487-25",
+   "grade": "high",
+   "takeaway": "A. baumannii 质粒转移效率主要由受体菌株的遗传与表观特征（R-M 系统、甲基化）决定，而非实验条件。",
+   "reason": "对应主线6：宿主 R-M/甲基化约束质粒宿主范围；湿实验但结论可推广，可用于解释质粒宿主预测。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.64898/2026.04.25.720813",
    "title": "Human Gut Phageome Analysis Uncovers Thousands of Highly Modular Endolysins",
