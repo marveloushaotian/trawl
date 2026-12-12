@@ -56,6 +56,17 @@
    "reason": "婴儿肠道噬菌体–宿主纵向动态，命中主线1/5；spacer可借鉴用于质粒–宿主关联与质粒靶向分析。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01277-23",
+   "title": "An Endogenous Staphylococcus aureus CRISPR-Cas System Limits Phage Proliferation and Is Efficiently Excised from the Genome as Part of the SCC mec Cassette",
+   "authors": "Mikkelsen K, Bowring J, Ng Y, Svanberg Frisinger F, Maglegaard J, Li Q",
+   "date": "2023-07-05",
+   "url": "https://doi.org/10.1128/spectrum.01277-23",
+   "grade": "high",
+   "takeaway": "S. aureus 内源 CRISPR-Cas 位于 SCCmec 元件内，能限制 phage 增殖，并随 SCCmec 一起被切除。",
+   "reason": "防御系统位于可移动的 SCCmec 元件上，涉及 MGE–phage–宿主互作；可借鉴 MGE 携带防御系统的思路，但摘要信息有限。"
+  },
+  {
    "source": "Antibiotics",
    "doi": "10.3390/antibiotics12071154",
    "title": "The Spatial–Temporal Effects of Bacterial Growth Substrates on Antibiotic Resistance Gene Spread in the Biofilm",
@@ -65,6 +76,17 @@
    "grade": "high",
    "takeaway": "微流控实时观察显示，生物膜中底物浓度影响接合子增殖；高底物下转移频率比低底物高 8.2 倍。",
    "reason": "属于群落中接合转移动力学的实验，结论可迁移；但是环境模拟体系、不涉及宏基因组，所以只到 High。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01309-23",
+   "title": "Urinary Plasmids Reduce Permissivity to Coliphage Infection",
+   "authors": "Montelongo Hernandez C, Putonti C, Wolfe A",
+   "date": "2023-07-06",
+   "url": "https://doi.org/10.1128/spectrum.01309-23",
+   "grade": "high",
+   "takeaway": "摘要仅有背景，按标题判断：泌尿道来源质粒会降低宿主对 coliphage 感染的 permissivity。",
+   "reason": "属质粒–噬菌体相互作用实验研究，可借鉴于质粒–噬菌体联合生态；摘要缺乏细节，需读全文确认。"
   },
   {
    "source": "FEMS Microbiol Rev",
@@ -134,6 +156,17 @@
    "grade": "high",
    "takeaway": "临床 E. coli 中 blaNDM-1 融合质粒（IncFII + IncA/C2）在接合和传代中发生结构解离，并通过同源重组产生子代质粒。",
    "reason": "虽基于临床分离株，但分析了多 replicon 融合质粒的骨架重组与结构演化，可借鉴到嵌套质粒的 read 归属问题。"
+  },
+  {
+   "source": "Annu Rev Microbiol",
+   "doi": "10.1146/annurev-micro-032521-022006",
+   "title": "Mobile Genetic Element Flexibility as an Underlying Principle to Bacterial Evolution",
+   "authors": "Weisberg A, Chang J",
+   "date": "2023-07-12",
+   "url": "https://doi.org/10.1146/annurev-micro-032521-022006",
+   "grade": "high",
+   "takeaway": "Annu Rev Microbiol 综述：MGE 的层级模块化体系，其 flexibility、robustness、genetic capacitance 驱动细菌进化。",
+   "reason": "顶刊综述，覆盖主线4的模块化与跨 MGE 性状共享，可作质粒模块进化的理论框架，判 High。"
   },
   {
    "source": "mSystems",
