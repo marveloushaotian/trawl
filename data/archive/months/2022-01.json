@@ -330,6 +330,17 @@
    "reason": "可迁移的菌株追踪方法；可用于大型婴儿粪便宏基因组队列质控，避免误判质粒跨样本共享。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00831-21",
+   "title": "Fine-Scale Reconstruction of the Evolution of FII-33 Multidrug Resistance Plasmids Enables High-Resolution Genomic Surveillance",
+   "authors": "Hu Y, Moran R, Blackwell G, McNally A, Zong Z",
+   "date": "2022-01-18",
+   "url": "https://doi.org/10.1128/msystems.00831-21",
+   "grade": "high",
+   "takeaway": "重建 FII-33 多重耐药质粒的精细进化，解决简单分型无法界定质粒亚谱系的问题。",
+   "reason": "属质粒谱系与进化的方法性工作，可借鉴于质粒聚类和亚谱系划分；摘要较短，细节不明。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2022.01.18.476738",
    "title": "In vitro demonstration of broad host range mobile genetic elements transferring antibiotic resistance from the human microbiome",
@@ -342,6 +353,39 @@
    "grade": "high",
    "takeaway": "1354 株肠道共生菌与 45,403 株肠道病原菌间预测 64,188 次 MGE 介导 ARG 转移，15 个广宿主 MGE 经实验验证可跨门转移。",
    "reason": "人类肠道 MGE/HGT 生态与宿主范围证据，但基于培养株而非宏基因组，可借鉴其宿主范围预测思路。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03552-21",
+   "title": "The Role of Antibiotic Resistance Genes in the Fitness Cost of Multiresistance Plasmids",
+   "authors": "Rajer F, Sandegren L",
+   "date": "2022-01-18",
+   "url": "https://doi.org/10.1128/mbio.03552-21",
+   "grade": "high",
+   "takeaway": "摘要仅有背景，按标题判断：研究 ARG 对多重耐药质粒 fitness cost 的贡献。",
+   "reason": "属质粒维持与适应性代价方向，可迁移；摘要无结果，需读全文确认结论。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.02140-21",
+   "title": "Intracellular Transposition and Capture of Mobile Genetic Elements following Intercellular Conjugation of Multidrug Resistance Conjugative Plasmids from Clinical Enterobacteriaceae Isolates",
+   "authors": "Tansirichaiya S, Goodman R, Guo X, Bulgasim I, Samuelsen Ø, Al-Haroni M",
+   "date": "2022-01-19",
+   "url": "https://doi.org/10.1128/spectrum.02140-21",
+   "grade": "high",
+   "takeaway": "接合后在无 MGE 受体中追踪 IS 转座、复合转座子形成及不同 replicon 间 cointegration/重组。",
+   "reason": "属 MGE 模块化进化与跨 replicon 重组的实验证据，可为质粒骨架/货物嵌套和 read 归属提供背景。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01505-21",
+   "title": "Plasmid Fusion and Recombination Events That Occurred during Conjugation of poxtA -Carrying Plasmids in Enterococci",
+   "authors": "Shan X, Yang M, Wang N, Schwarz S, Li D, Du X",
+   "date": "2022-01-19",
+   "url": "https://doi.org/10.1128/spectrum.01505-21",
+   "grade": "high",
+   "takeaway": "可移动的 poxtA 质粒借助接合型质粒转移，经同源重组或复制型转座发生质粒融合。",
+   "reason": "涉及质粒融合与重组（模块化进化、MGE 边界），可借鉴到嵌套质粒与 read 归属问题；但仅限肠球菌实验。"
   },
   {
    "source": "Plasmid",
@@ -365,6 +409,17 @@
    "grade": "high",
    "takeaway": "10 对母婴 metatranscriptome 显示，母源菌株传递到婴儿肠道后基因表达大幅转变，Bacteroides 最显著。",
    "reason": "不涉及质粒，但母婴菌株传递与持续存在属早期肠道组装；可借鉴其菌株水平转录比较，用于质粒货物表达。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01212-21",
+   "title": "F Plasmid Lineages in Escherichia coli ST95: Implications for Host Range, Antibiotic Resistance, and Zoonoses",
+   "authors": "Cummins M, Reid C, Djordjevic S",
+   "date": "2022-01-25",
+   "url": "https://doi.org/10.1128/msystems.01212-21",
+   "grade": "high",
+   "takeaway": "E. coli ST95 中 F replicon 序列型与宿主 clade 结构及人畜共患潜力相关（phylogenomics）。",
+   "reason": "分析质粒谱系与宿主克隆背景的关系，可借鉴于质粒–宿主关联与宿主范围研究；但限于单一病原谱系。"
   },
   {
    "source": "Microbiome",
