@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-12"
+   "2026-12-13"
   ]
  ],
  "items": [
@@ -310,6 +310,34 @@
   },
   {
    "source": "bioRxiv",
+   "doi": "10.64898/2026.12.10.772750",
+   "title": "Akkermansia genomic phase variation shapes context-dependent host interactions",
+   "authors": "Ksiezarek, M.; Ni, M.; Fan, Y.; Portillo, J. A.; Qiao, W.; Zhang, M.; Mead, E. A.; Li, Y.; Debebe, A.; Picker, M.; Marron, T.; Faith, J. J.; Bressman, S.; Saunders-Pullman, R.; Peter, I.; Zhang, X.-S.; Blaser, M. J.; Davey, L. E.; Valdivia, R. H.; Fang, G.",
+   "date": "2026-12-11",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772750",
+   "grade": "high",
+   "takeaway": "在约3000份宏基因组中检出 Akkermansia 的 genomic phase variation（gPV）；同一菌株内个体内时间稳定性高于个体间，婴儿期波动更大。",
+   "reason": "不涉及质粒，但短读长宏基因组检出株内结构变异并做纵向个体内比较的思路，可借鉴到质粒轨迹分析。",
+   "run_date": "2026-12-13"
+  },
+  {
+   "source": "Gastroenterology",
+   "pmid": "43172368",
+   "doi": "10.1053/j.gastro.2026.11.021",
+   "title": "Distinct Gut Viral Alterations as Biomarkers for Colorectal Cancer Diagnosis.",
+   "authors": "Ding Y, Guo G, Coker OO, Wong CC, Zhao L, Liu G",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1053/j.gastro.2026.11.021",
+   "grade": "high",
+   "takeaway": "VLP富集+PacBio长读长组装22,751个肠道病毒基因组（5,204个新），噬菌体标志物可区分CRC与健康对照",
+   "reason": "人类肠道噬菌体长读长资源与宿主预测，方法可借鉴；但主题是疾病生物标志物，非质粒或纵向，故判High。",
+   "run_date": "2026-12-13"
+  },
+  {
+   "source": "bioRxiv",
    "doi": "10.64898/2026.12.09.772651",
    "title": "Gene transfer agent production is a conserved feature across the Caulobacterales",
    "authors": "Zahrah, D.; Ali, J.; Ediale, N.; Ruiz, K.; Thewedros, N.; Barnett, A.; Gozzi, K.",
@@ -334,6 +362,21 @@
    "takeaway": "1990年代初日本42株bla IMP-1分离株中，该基因均位于class 1/3整合子，载体涉及多种质粒、整合型质粒元件和ICE。",
    "reason": "分析了整合子在不同质粒骨架、ICE间的流动及公共质粒序列的时间变化，属MGE模块化与跨骨架传播；仍基于临床分离株。",
    "run_date": "2026-12-12"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.11.773402",
+   "title": "Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden",
+   "authors": "King, G. A.; Perry, N. S.; Conner, D. J.; Young, J. M.; Tu, F.; Victor, S.; Huang, W.; Werner, B.; Biggins, S.; Malik, H. S.",
+   "date": "2026-12-12",
+   "version": "1",
+   "category": "genetics",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773402",
+   "grade": "high",
+   "takeaway": "酵母 2μ 质粒在天然拷贝数下无适应性代价，建模显示这是长期持续的前提；拷贝数失控则产生代价",
+   "reason": "真核 ecDNA，但\"零代价+拷贝数平衡\"的质粒维持理论可迁移到质粒悖论和拷贝数研究，仅作参考。",
+   "run_date": "2026-12-13"
   }
  ]
 }

@@ -1,6 +1,16 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-12 04:15. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-13 00:02. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-13 (Sun)
+
+Screened 198 · selected 3
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Distinct Gut Viral Alterations as Biomarkers for Colorectal Cancer Diagnosis.](https://doi.org/10.1053/j.gastro.2026.11.021) — Ding Y et al. | Gastroenterology | 2026-12-11 | VLP富集+PacBio长读长组装22,751个肠道病毒基因组（5,204个新），噬菌体标志物可区分CRC与健康对照 | 人类肠道噬菌体长读长资源与宿主预测，方法可借鉴；但主题是疾病生物标志物，非质粒或纵向，故判High。 |
+| High | [Akkermansia genomic phase variation shapes context-dependent host interactions](https://www.biorxiv.org/content/10.64898/2026.12.10.772750) — Ksiezarek, M. et al. | bioRxiv | 2026-12-11 | 在约3000份宏基因组中检出 Akkermansia 的 genomic phase variation（gPV）；同一菌株内个体内时间稳定性高于个体间，婴儿期波动更大。 | 不涉及质粒，但短读长宏基因组检出株内结构变异并做纵向个体内比较的思路，可借鉴到质粒轨迹分析。 |
+| High | [Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden](https://www.biorxiv.org/content/10.64898/2026.12.11.773402) — King, G. A. et al. | bioRxiv | 2026-12-12 | 酵母 2μ 质粒在天然拷贝数下无适应性代价，建模显示这是长期持续的前提；拷贝数失控则产生代价 | 真核 ecDNA，但"零代价+拷贝数平衡"的质粒维持理论可迁移到质粒悖论和拷贝数研究，仅作参考。 |
 
 ## 2026-12-12 (Sat)
 
@@ -120,12 +130,3 @@ Screened 323 · selected 3
 Screened 27 · selected 0
 
 No matching papers.
-
-## 2026-11-29 (Sun)
-
-Screened 73 · selected 2
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Systematic discovery of plasmid-dependent inoviruses highlights broad infectivity across divergent IncF plasmids](https://www.biorxiv.org/content/10.64898/2026.11.23.768622) — Githuku, E. et al. | bioRxiv | 2026-11-28 | 用 Phage DisCo 系统分离 27 株 F 依赖 inovirus，均能感染携带 F 或 pED208 的菌，宿主质粒范围宽。 | 属噬菌体–质粒相互作用实验研究（PDP），湿实验也算 High；可为质粒–噬菌体联合生态提供参考。 |
-| High | [Evidence of widespread balancing selection in a bacterial pangenome](https://www.biorxiv.org/content/10.64898/2026.11.28.769857) — Conradsen, C. et al. | bioRxiv | 2026-11-28 | 用同义位点多样性检验 accessory gene 选择；K. pneumoniae 4,071 个基因中 28.8% 呈 balancing selection。 | 不直接涉及质粒，但可借鉴其检验 MGE 携带 accessory gene 维持的思路，用于质粒货物基因的选择分析。 |
