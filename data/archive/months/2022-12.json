@@ -238,6 +238,17 @@
    "reason": "噬菌体生态理论，不涉质粒；可借鉴其共存与波动模型，解读肠道 virome 纵向动态。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03278-22",
+   "title": "Intracellular Transposition of Mobile Genetic Elements Associated with the Colistin Resistance Gene mcr-1",
+   "authors": "Goodman R, Tansirichaiya S, Brouwer M, Roberts A",
+   "date": "2022-12-13",
+   "url": "https://doi.org/10.1128/spectrum.03278-22",
+   "grade": "high",
+   "takeaway": "用 pBACpAK entrapment vector 证明含 mcr-1 的新转座子 Tn7511 可在细胞内转座，影响 ARG 传播。",
+   "reason": "涉及 MGE 间（质粒与转座子）模块流动与 ARG 货物进化，属主线4；湿实验，可作背景参考。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2022.12.15.520556",
    "title": "Restriction-modification systems have shaped the evolution and distribution of plasmids across bacteria",
