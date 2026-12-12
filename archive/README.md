@@ -57,7 +57,7 @@ Every selected paper, one file per calendar month, by publication date. The dail
 | [2022-10](2022-10.md) | 4631 | 11 | 0 | complete |
 | [2022-09](2022-09.md) | 4894 | 38 | 1 | complete |
 | [2022-08](2022-08.md) | 4706 | 27 | 1 | complete |
-| [2022-07](2022-07.md) | 4677 | 36 | 2 | complete |
+| [2022-07](2022-07.md) | 4879 | 39 | 2 | complete |
 | [2022-06](2022-06.md) | 4973 | 40 | 3 | complete |
 | [2022-05](2022-05.md) | 4910 | 37 | 1 | complete |
 | [2022-04](2022-04.md) | 4573 | 36 | 0 | complete |

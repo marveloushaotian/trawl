@@ -148,6 +148,17 @@
    "reason": "单一分离株，但分析了 ICE 与质粒间货物模块的模块化进化和重组，可借鉴于 MGE 边界与跨 MGE 基因家族共享研究。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00154-22",
+   "title": "Plasmid-Assisted Horizontal Transfer of a Large lsa (E)-Carrying Genomic Island in Enterococcus faecalis",
+   "authors": "Shan X, Li X, Schwarz S, Chen Y, Xu C, Du X",
+   "date": "2022-07-06",
+   "url": "https://doi.org/10.1128/spectrum.00154-22",
+   "grade": "high",
+   "takeaway": "信息素响应型接合质粒协助 E. faecalis 中携带 lsa(E) 的大型基因组岛水平转移，兼具传播质粒与染色体 MGE 的双重作用。",
+   "reason": "涉及质粒与染色体 MGE 的相互动员及 HGT，属 MGE 边界/重叠问题，可迁移；仅单一菌种的实验，故非 core。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2022.07.06.498992",
    "title": "Host-specific plasmid evolution explains the variable spread of clinical antibiotic-resistance plasmids",
@@ -262,6 +273,17 @@
    "grade": "high",
    "takeaway": "综述纵向微生物组统计方法：随时间差异丰度、共演化聚类、网络建模，并用模拟与案例比较前两类方法。",
    "reason": "不涉及质粒，但时间序列聚类与差异丰度方法可借鉴到婴儿肠道质粒纵向轨迹建模；综述最多标 High。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01364-22",
+   "title": "Transmission of Nonconjugative Virulence or Resistance Plasmids Mediated by a Self-Transferable IncN3 Plasmid from Carbapenem-Resistant Klebsiella pneumoniae",
+   "authors": "Wang X, Tang B, Liu G, Wang M, Sun J, Tan R",
+   "date": "2022-07-14",
+   "url": "https://doi.org/10.1128/spectrum.01364-22",
+   "grade": "high",
+   "takeaway": "自转移 IncN3 质粒可动员 K. pneumoniae 中不可接合的毒力/耐药质粒，揭示质粒 mobilization 的 helper 机制。",
+   "reason": "属质粒接合与动员的 HGT 机制，对理解非接合质粒传播及 read 归属相关；为湿实验分离株，故 High。"
   },
   {
    "source": "medRxiv",
@@ -417,6 +439,17 @@
    "grade": "high",
    "takeaway": "海洋病毒颗粒中发现大量多样的 phage satellites，整合于优势浮游细菌基因组，全球海洋广泛分布。",
    "reason": "属环境中噬菌体寄生型 MGE 生态，可推广；可借鉴从病毒颗粒挖掘并检测肠道 satellite，与质粒边界相关。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00326-22",
+   "title": "Mining of Thousands of Prokaryotic Genomes Reveals High Abundance of Prophages with a Strictly Narrow Host Range",
+   "authors": "López-Leal G, Camelo-Valera L, Hurtado-Ramírez J, Verleyen J, Castillo-Ramírez S, Reyes-Muñoz A",
+   "date": "2022-07-26",
+   "url": "https://doi.org/10.1128/msystems.00326-22",
+   "grade": "high",
+   "takeaway": "基于标题（摘要仅为背景）：数千个原核基因组中 prophage 丰度高，且宿主范围严格狭窄。",
+   "reason": "prophage 宿主范围的大规模基因组证据，可借鉴到 MGE–宿主关联与宿主范围预测；摘要信息有限，故不判 core。"
   },
   {
    "source": "Microorganisms",
