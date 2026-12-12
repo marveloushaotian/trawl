@@ -34,6 +34,17 @@
    "reason": "可借鉴多 replicon 基因组中 megaplasmid 与染色体的群体结构和重组差异分析，对应主线 6；但基于分离株。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.00787-22",
+   "title": "Emergence of Tn 1999.7 , a New Transposon in bla OXA-48 -Harboring Plasmids Associated with Increased Plasmid Stability",
+   "authors": "Sattler J, Tsvetkov T, Stelzer Y, Schäfer S, Sommer J, Noster J",
+   "date": "2022-10-06",
+   "url": "https://doi.org/10.1128/aac.00787-22",
+   "grade": "high",
+   "takeaway": "摘要不完整，按标题判断：blaOXA-48 质粒上新转座子 Tn1999.7 的出现与质粒稳定性提高相关。",
+   "reason": "涉及转座子模块与质粒维持的关联，可借鉴于货物模块与骨架的研究；但摘要无结果，需看全文确认。"
+  },
+  {
    "source": "Environ Microbiol",
    "pmid": "36123315",
    "doi": "10.1111/1462-2920.16205",
