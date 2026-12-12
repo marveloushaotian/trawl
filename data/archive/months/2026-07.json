@@ -141,6 +141,17 @@
    "reason": "不涉及质粒，但可借鉴其稀疏纵向数据的动态建模，用于质粒与宿主轨迹及互作推断。"
   },
   {
+   "source": "Annu Rev Microbiol",
+   "doi": "10.1146/annurev-micro-042424-071953",
+   "title": "Common Strategies Governing Temperate Phage and α-Herpesvirus Persistence",
+   "authors": "Wilson A, Mohr I",
+   "date": "2026-07-07",
+   "url": "https://doi.org/10.1146/annurev-micro-042424-071953",
+   "grade": "high",
+   "takeaway": "温和噬菌体溶原与 α-疱疹病毒潜伏共享保守策略：基因组完整性、营养状态、细胞通讯信号决定持续或增殖。",
+   "reason": "Annu Rev Microbiol 综述，涉及 prophage 溶原–裂解决策的生理线索，可借鉴于解读肠道 prophage 动态；疱疹病毒部分无关。"
+  },
+  {
    "source": "Bioinformatics",
    "doi": "10.1093/bioinformatics/btag262",
    "title": "PhageMind: generalized strain-level phage host range prediction via meta-learning",
@@ -294,6 +305,17 @@
    "reason": "不是质粒检出工具，但组装图提取 MGE 上下文的思路可迁移到质粒骨架与货物分析；可试用于婴儿肠道数据。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03793-25",
+   "title": "Widespread dissemination of the RepA_N-type megaplasmid conferring a carbohydrate utilization advantage in clonal complex 17 Enterococcus faecium in Taiwan",
+   "authors": "Chen Y, Peng H, Wu D, Lin S, Li F, Wang Y",
+   "date": "2026-07-14",
+   "url": "https://doi.org/10.1128/spectrum.03793-25",
+   "grade": "high",
+   "takeaway": "RepA_N 型巨型质粒在台湾 465 株 E. faecium（CC17）中广泛分布，同时携带 HLGR 与碳水化合物利用基因，IS1216V 插入变化与谱系动态相关。",
+   "reason": "虽基于临床分离株，但涉及质粒与谱系背景关系及 IS 介导的 ARG 模块重组、代谢货物共选择，可借鉴货物模块分析。"
+  },
+  {
    "source": "Mob DNA",
    "pmid": "42464358",
    "doi": "10.1186/s13100-026-00410-2",
@@ -304,6 +326,17 @@
    "grade": "high",
    "takeaway": "7,330 个 ESKAPE 去冗余质粒中，抗噬菌体防御系统与 ARG、IS6/IS3/Tn3 等转座元件共现且结构化。",
    "reason": "涉及大规模质粒集的货物模块与 MGE 共现、质粒–噬菌体相互作用，可借鉴到质粒货物分析。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00192-26",
+   "title": "Plasmid-mediated antimicrobial resistance across One Health sectors: transmission dynamics and surveillance needs",
+   "authors": "Fairusya N, Wang R, Honda R",
+   "date": "2026-07-17",
+   "url": "https://doi.org/10.1128/msphere.00192-26",
+   "grade": "high",
+   "takeaway": "综述指出少数 Inc 群质粒跨人、动物、环境反复出现且常独立于宿主谱系；ARG 中心的监测忽略了质粒层面。",
+   "reason": "属主线 3、4 范围内的质粒生态综述，提出质粒分类与重建用于监测；可作背景参考，但期刊层级一般。"
   },
   {
    "source": "Int J Antimicrob Agents",
