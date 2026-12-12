@@ -194,6 +194,17 @@
    "reason": "不直接涉及质粒，但跨样本共丰度推断菌株携带基因的思路可迁移到质粒–宿主关联与 pangenome 参考下的 read 归属。"
   },
   {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.00246-24",
+   "title": "An autonomous plasmid as an inovirus phage satellite",
+   "authors": "Schmid N, Brandt D, Walasek C, Rolland C, Wittmann J, Fischer D",
+   "date": "2024-04-10",
+   "url": "https://doi.org/10.1128/aem.00246-24",
+   "grade": "high",
+   "takeaway": "自主复制质粒 pDolos 劫持 inovirus Dolos 被包装并传播，是一类新的 phage satellite。",
+   "reason": "属于噬菌体–质粒相互作用与 MGE 边界（phage satellite/phagemid），湿实验但方向相关；可提示宏基因组中质粒的噬菌体介导传播。"
+  },
+  {
    "source": "Nat Commun",
    "doi": "10.1038/s41467-024-47272-x",
    "title": "Plasmids in the human gut reveal neutral dispersal and recombination that is overpowered by inflammatory diseases",
@@ -278,6 +289,17 @@
    "grade": "high",
    "takeaway": "DNABERT 微调区分质粒/染色体序列（外部集 AUC 0.764，仅比传统模型高 0.02），并用随机森林预测接合转移率（AUC 0.7956）。",
    "reason": "质粒序列分类的 LLM 思路可借鉴到宏基因组质粒识别；但性能提升有限，接合率模型基于文献数据。"
+  },
+  {
+   "source": "Plasmid",
+   "doi": "10.1016/j.plasmid.2024.102722",
+   "title": "Variation in the plasmid backbone and dif module content of R3-T33 Acinetobacter plasmids",
+   "authors": "Ambrose S, Hall R",
+   "date": "2024-04-16",
+   "url": "https://doi.org/10.1016/j.plasmid.2024.102722",
+   "grade": "high",
+   "takeaway": "暂无摘要，按标题判断：分析 R3-T33 型 Acinetobacter 质粒的骨架变异与 dif 模块（货物）组成差异。",
+   "reason": "涉及质粒骨架与 dif 货物模块的模块化进化（主线4），可借鉴到质粒分类；仅凭标题判断，需看全文确认。"
   },
   {
    "source": "bioRxiv",
@@ -452,6 +474,28 @@
    "grade": "high",
    "takeaway": "综述新生儿肠道 virome 的发育及其在 NEC 中的作用，并讨论 phage therapy 与 fecal virome transplantation。",
    "reason": "涉及早期生命肠道噬菌体动态（主线5），可作背景参考；但是疾病导向的综述，无质粒内容，最多 High。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03994-23",
+   "title": "A novel variant in Salmonella genomic island 1 of multidrug-resistant Salmonella enterica serovar Kentucky ST198",
+   "authors": "Intuy R, Supa-Amornkul S, Jaemsai B, Ruangchai W, Wiriyarat W, Chaturongakul S",
+   "date": "2024-04-30",
+   "url": "https://doi.org/10.1128/spectrum.03994-23",
+   "grade": "high",
+   "takeaway": "Kentucky ST198 的 SGI1-K 新变体：骨架大缺失，IntI1 及耐药区经 IS26 重组发生倒位和移位。",
+   "reason": "仅两株家禽分离株，但分析了 MGE 骨架与耐药模块的 IS26 重组，符合第4条模块化进化；价值有限。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.04240-23",
+   "title": "Coexistence of a nonresistance-conferring IncI1 plasmid favors persistence of the bla CTX-M -bearing IncFII plasmid in Escherichia coli",
+   "authors": "He K, Lin J, Liang Y, Cui J, Chen Q, Dong Y",
+   "date": "2024-04-30",
+   "url": "https://doi.org/10.1128/spectrum.04240-23",
+   "grade": "high",
+   "takeaway": "共存的非耐药 IncI1 质粒降低 IncFII-blaCTX-M 质粒拷贝数与接合效率，减轻宿主代价，提升其无抗生素下的稳定性",
+   "reason": "属质粒维持与适应性代价、质粒–质粒互作的实验研究，可迁移到多质粒共存与 read 归属的生态解读。"
   },
   {
    "source": "Nat Commun",
