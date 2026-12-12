@@ -148,6 +148,17 @@
    "reason": "湿实验成像的质粒–宿主关联新方法，可作测序宿主预测的独立验证；MGE 空间聚集提示传播热点。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01523-23",
+   "title": "Global Map of Specialized Metabolites Encoded in Prokaryotic Plasmids",
+   "authors": "Saati-Santamaría Z",
+   "date": "2023-06-13",
+   "url": "https://doi.org/10.1128/spectrum.01523-23",
+   "grade": "high",
+   "takeaway": "摘要仅提出问题：质粒是否携带次级代谢物（SM）合成基因，暂无具体结果；按标题判断为全球质粒 SM 货物图谱。",
+   "reason": "质粒功能货物的大规模普查，涉及主线4货物模块；摘要信息有限，可作质粒货物分析参考。"
+  },
+  {
    "source": "mBio",
    "doi": "10.1128/mbio.00442-23",
    "title": "The evolution of infectious transmission promotes the persistence of mcr-1 plasmids",
@@ -183,6 +194,28 @@
    "grade": "high",
    "takeaway": "用 5,230 份肠道宏基因组经矩阵分解得到 5 种 enterosignatures，可刻画群落渐变并做时间分析。",
    "reason": "不涉及质粒；可借鉴 NMF 式共现签名与时间动态建模，用于质粒–宿主共变和纵向分析。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.00789-23",
+   "title": "A Globally Distributed Bacteroides caccae Strain Is the Most Prevalent Mother-Child Shared Bacteroidaceae Strain in a Large Scandinavian Cohort",
+   "authors": "Nilsen M, Rehbinder E, Lødrup Carlsen K, Haugen G, Hedlin G, Jonassen C",
+   "date": "2023-06-20",
+   "url": "https://doi.org/10.1128/aem.00789-23",
+   "grade": "high",
+   "takeaway": "大型斯堪的纳维亚队列中，B. caccae 与 P. vulgatus 菌株在母婴间共享，B. caccae 菌株最常见且全球分布。",
+   "reason": "属早期生命肠道菌株传递，不涉及质粒；可作菌株水平母婴传递框架，用于推断质粒随宿主菌株的垂直传递。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00614-23",
+   "title": "Birth Mode Does Not Determine the Presence of Shared Bacterial Strains between the Maternal Vaginal Microbiome and the Infant Stool Microbiome",
+   "authors": "Dos Santos S, Shukla I, Hill J, Money D, Money D",
+   "date": "2023-06-20",
+   "url": "https://doi.org/10.1128/spectrum.00614-23",
+   "grade": "high",
+   "takeaway": "标题提示：母体阴道与婴儿粪便共有菌株的存在并不取决于分娩方式（摘要信息有限）。",
+   "reason": "属早期生命肠道菌株传递研究，可借鉴到质粒母婴传递分析；摘要无方法细节，仅列 High。"
   },
   {
    "source": "Nat Commun",
