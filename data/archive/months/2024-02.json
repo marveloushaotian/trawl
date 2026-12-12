@@ -79,6 +79,17 @@
    "reason": "婴儿肠道纵向 resistome 与菌株持续性研究，未涉及质粒；可作为 ARG 货物和菌株持续性的背景参照。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.03602-23",
+   "title": "Detecting horizontal gene transfer with metagenomics co-barcoding sequencing",
+   "authors": "Han K, Li J, Yang D, Zhuang Q, Zeng H, Rong C",
+   "date": "2024-02-05",
+   "url": "https://doi.org/10.1128/spectrum.03602-23",
+   "grade": "high",
+   "takeaway": "MECOS co-barcoding 测序使 contig 长度较短读长 mNGS 提升 10 倍以上，在人/鼠肠道样本中检出约 3,000 个 HGT block。",
+   "reason": "方法可迁移到肠道 MGE/HGT 检出与宿主连接；但非质粒专门工具，且样本规模小，判 High。"
+  },
+  {
    "source": "Nat Microbiol",
    "doi": "10.1038/s41564-023-01598-2",
    "title": "COBRA improves the completeness and contiguity of viral genomes assembled from metagenomes",
@@ -181,6 +192,17 @@
    "reason": "人类肠道噬菌体大型资源，并含宏基因组定量；其检出与丰度估计思路可借鉴到质粒。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01177-23",
+   "title": "Bacteriophage specificity is impacted by interactions between bacteria",
+   "authors": "Bisesi A, Möbius W, Nadell C, Hansen E, Bowden S, Harcombe W",
+   "date": "2024-02-20",
+   "url": "https://doi.org/10.1128/msystems.01177-23",
+   "grade": "high",
+   "takeaway": "数学模型加E. coli/Salmonella合成群落实验：猎物竞争时generalist噬菌体占优，互养时specialist占优。",
+   "reason": "噬菌体宿主范围的生态选择，可迁移到噬菌体/质粒宿主范围研究；但非MGE、非肠道，仅勉强够High。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2024.02.17.580834",
    "title": "High-resolution lineage tracking of within-host evolution and strain transmission in a human gut symbiont across ecological scales",
@@ -193,6 +215,28 @@
    "grade": "high",
    "takeaway": "用 >50,000 个条形码谱系追踪小鼠间 B. theta 的体内进化与菌株传播，适应性突变可快速跨宿主扩散",
    "reason": "不涉及质粒，但谱系追踪与传播率估计、群落对 engraftment 的影响，可借鉴到肠道菌株与元件的持续和传递建模。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01193-23",
+   "title": "Multidrug resistance plasmids commonly reprogram the expression of metabolic genes in Escherichia coli",
+   "authors": "Hall R, Snaith A, Thomas M, Brockhurst M, McNally A",
+   "date": "2024-02-20",
+   "url": "https://doi.org/10.1128/msystems.01193-23",
+   "grade": "high",
+   "takeaway": "8种MDR质粒导入E. coli K-12后，转录扰动（<20至>650基因）与适应性代价无显著相关，代谢基因趋同受影响。",
+   "reason": "属质粒适应性代价与维持的实验研究，可迁移到质粒持久性与宿主-质粒互作的理解；非群落层面，故为High。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00945-23",
+   "title": "Nanopore adaptive sampling effectively enriches bacterial plasmids",
+   "authors": "Ulrich J, Epping L, Pilz T, Walther B, Stingl K, Semmler T",
+   "date": "2024-02-20",
+   "url": "https://doi.org/10.1128/msystems.00945-23",
+   "grade": "high",
+   "takeaway": "Nanopore adaptive sampling 可显著富集已知分离株中的低丰度质粒，改善组装，但目标与非目标序列相似时出现问题。",
+   "reason": "长读长质粒检出方法，且揭示参考序列重叠导致的偏差，与嵌套参考问题相关；但仅限分离株，非宏基因组。"
   },
   {
    "source": "Nat Commun",
