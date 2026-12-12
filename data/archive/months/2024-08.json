@@ -171,6 +171,17 @@
    "reason": "虽是单一病原菌 ARG 研究，但把选择压力解除当作自然实验，可借鉴其对质粒骨架、IS 与适应性代价的分析。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.00817-24",
+   "title": "Plasmid-mediated acquisition and chromosomal integration of bla CTX-M-14 in a subclade of Escherichia coli ST131- H 30 clade C1",
+   "authors": "Komori K, Aoki K, Harada S, Ishii Y, Tateda K",
+   "date": "2024-08-12",
+   "url": "https://doi.org/10.1128/aac.00817-24",
+   "grade": "high",
+   "takeaway": "bla CTX-M-14 经 IncFII、IncB/O/K/Z 接合质粒进入多种 E. coli 谱系，并在 ST131 C1 亚支经 ISEcp1 转座整合入染色体。",
+   "reason": "虽基于临床分离株，但分析了质粒到染色体的 ARG 模块流动与 IS 介导转座，可借鉴于 MGE 边界研究。"
+  },
+  {
    "source": "Nat Commun",
    "pmid": "39138193",
    "doi": "10.1038/s41467-024-51346-1",
@@ -181,6 +192,17 @@
    "grade": "high",
    "takeaway": "E. faecalis 可移动质粒上的 TIV-RE 限制噬菌体 phi47，噬菌体经 tifA 抑制蛋白突变逃逸。",
    "reason": "质粒携带抗噬菌体防御，属质粒–噬菌体相互作用的湿实验；机制为单系统，边缘 High。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01120-24",
+   "title": "Functional and practical insights into three lactococcal antiphage systems",
+   "authors": "Grafakou A, Mosterd C, de Waal P, van Rijswijck I, van Peij N, Mahony J",
+   "date": "2024-08-13",
+   "url": "https://doi.org/10.1128/aem.01120-24",
+   "grade": "high",
+   "takeaway": "三种质粒编码的乳球菌抗噬菌体系统在牛奶中有效；Kamadhenu 所在接合质粒可转移并赋予新宿主抗性。",
+   "reason": "防御系统位于接合质粒（pMRC01-like）上，可迁移性有实验证据；符合 MGE 载体防御系统的 High 标准。"
   },
   {
    "source": "Nat Commun",
@@ -216,6 +238,17 @@
    "grade": "high",
    "takeaway": "提出 truncated time-shift (TTS) 检验：只要一条序列平稳，就能在任意相关统计量下控制假阳性率，并应用于微生物组数据。",
    "reason": "不涉及质粒，但可借鉴于纵向队列中质粒与宿主或噬菌体丰度的共变检验，能处理自相关。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.01749-24",
+   "title": "Natural selection and recombination at host-interacting lipoprotein loci drive genome diversification of Lyme disease and related bacteria",
+   "authors": "Akther S, Mongodin E, Morgan R, Di L, Yang X, Golovchenko M",
+   "date": "2024-08-15",
+   "url": "https://doi.org/10.1128/mbio.01749-24",
+   "grade": "high",
+   "takeaway": "47 个 Borrelia 完整基因组显示质粒集合在属内长期保留，质粒上脂蛋白位点是重组热点。",
+   "reason": "属于质粒进化与重组的群体层面分析，可借鉴质粒与染色体重组速率的对比；但对象是单一病原属，故仅为 High。"
   },
   {
    "source": "Sci Adv",
@@ -289,6 +322,17 @@
    "grade": "high",
    "takeaway": "236 名早产儿 2,512 份粪便宏基因组做 strain tracking，揭示菌株个体内持续与跨中心传播，药物影响大于母体变量。",
    "reason": "不涉及质粒/MGE，但属早期生命肠道纵向大队列，其菌株追踪和临床元数据关联可借鉴到质粒宿主推断。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.00434-24",
+   "title": "New evidence supports the prophage origin of RcGTA",
+   "authors": "Xu Y, Liu B, Jiao N, Liu J, Chen F",
+   "date": "2024-08-27",
+   "url": "https://doi.org/10.1128/aem.00434-24",
+   "grade": "high",
+   "takeaway": "在 Mesorhizobium 可诱导 prophage 中发现 12 个 RcGTA 同源基因，为 GTA 起源于 prophage 提供较直接证据。",
+   "reason": "涉及 prophage 与类噬菌体 MGE 的边界和进化，属主线 4 的 MGE 边界；但为单一系统，不直接涉及质粒。"
   },
   {
    "source": "bioRxiv",
