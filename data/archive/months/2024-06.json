@@ -202,6 +202,17 @@
    "reason": "属质粒拷贝数、不相容性与维持的实验研究，可为质粒维持理论提供参考；但为合成生物学设计，非群落生态。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.02078-23",
+   "title": "Stability and gene strand bias of lambda prophages and chromosome organization in Escherichia coli",
+   "authors": "Li X, Gallardo O, August E, Dassa B, Court D, Stavans J",
+   "date": "2024-06-18",
+   "url": "https://doi.org/10.1128/mbio.02078-23",
+   "grade": "high",
+   "takeaway": "λ prophage 的整合位置与方向影响溶原稳定性（近 origin 效应更强），但对生长和 cI 转录无明显差异。",
+   "reason": "属于宿主染色体组织对 MGE（prophage）维持的约束，可类比质粒；但为单一 λ 系统湿实验，仅作参考。"
+  },
+  {
    "source": "Cell Rep",
    "pmid": "38923465",
    "doi": "10.1016/j.celrep.2024.114351",
