@@ -99,6 +99,17 @@
    "reason": "涉及质粒进化、IS 介导的货物获得及适应性代价与维持机制，可借鉴；但对象限于肠球菌临床株，故为 High。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.01410-22",
+   "title": "Similarities of P1-Like Phage Plasmids and Their Role in the Dissemination of bla CTX-M-55",
+   "authors": "Wang M, Jiang L, Wei J, Zhu H, Zhang J, Liu Z",
+   "date": "2022-09-07",
+   "url": "https://doi.org/10.1128/spectrum.01410-22",
+   "grade": "high",
+   "takeaway": "P1-like phage-plasmid 以低拷贝质粒形式自主复制，可能稳定参与 bla CTX-M-55 的传播（摘要信息有限）。",
+   "reason": "属 phage-plasmid 与 ARG 传播，命中主线 4 的 MGE 边界；可借鉴到宏基因组中 phage-plasmid 的识别与归类。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2022.09.08.507074",
    "title": "A widespread family of phage-inducible chromosomal islands only steals bacteriophage tails to spread in nature",
@@ -132,6 +143,17 @@
    "date": "2022-09-08",
    "url": "https://doi.org/10.1128/spectrum.02287-22",
    "grade": "high"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00758-22",
+   "title": "Zebra: Static and Dynamic Genome Cover Thresholds with Overlapping References",
+   "authors": "Hakim D, Wandro S, Zengler K, Zaramela L, Nowinski B, Swafford A",
+   "date": "2022-09-08",
+   "url": "https://doi.org/10.1128/msystems.00758-22",
+   "grade": "core",
+   "takeaway": "Zebra 针对重叠参考基因组设计静态/动态 genome cover（breadth）阈值，用于 read 归属与分类判定（摘要信息有限，部分按标题判断）。",
+   "reason": "命中主线 2：重叠参考上的 read 归属与 breadth 阈值；值得检验能否迁移到嵌套质粒参考集。"
   },
   {
    "source": "medRxiv",
