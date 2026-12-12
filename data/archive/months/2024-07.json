@@ -158,6 +158,17 @@
    "reason": "人类肠道 phage 的纵向 shotgun 宏基因组研究；可借鉴其供体–受者 engraftment 追踪思路迁移到质粒传递。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.01408-24",
+   "title": "Dependence of post-segregational killing mediated by Type II restriction–modification systems on the lifetime of restriction endonuclease effective activity",
+   "authors": "Kozlova S, Morozova N, Ispolatov Y, Severinov K",
+   "date": "2024-07-09",
+   "url": "https://doi.org/10.1128/mbio.01408-24",
+   "grade": "high",
+   "takeaway": "质粒携带的 Type II RM 系统介导 PSK 取决于限制酶活性寿命，需超过两个复制周期；附数学模型。",
+   "reason": "属质粒维持与稳定性的理论加实验，属 MGE 上防御系统；可借鉴于质粒持续性解释，但是湿实验单一宿主。"
+  },
+  {
    "source": "Nat Commun",
    "doi": "10.1038/s41467-024-49958-8",
    "title": "MAGinator enables accurate profiling of de novo MAGs with strain-level phylogenies",
@@ -167,6 +178,17 @@
    "grade": "high",
    "takeaway": "MAGinator 结合 gene 与 contig 信息，对 de novo MAG 做亚种水平的丰度估计和菌株系统发育。",
    "reason": "摘要未涉及质粒；但其基因/contig 联合定量和按宿主归属基因的思路，可迁移到质粒 read 归属与宿主关联。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00213-24",
+   "title": "Metapresence: a tool for accurate species detection in metagenomics based on the genome-wide distribution of mapping reads",
+   "authors": "Sanguineti D, Zampieri G, Treu L, Campanaro S",
+   "date": "2024-07-09",
+   "url": "https://doi.org/10.1128/msystems.00213-24",
+   "grade": "high",
+   "takeaway": "Metapresence 用 breadth of coverage 与相邻 reads 间距分布判定物种存在，在近缘/污染基因组下的低丰度检出更准。",
+   "reason": "不针对质粒，但 breadth/depth 判定思路可迁移到嵌套质粒参考集的 read mapping 检出阈值。"
   },
   {
    "source": "bioRxiv",
