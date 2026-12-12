@@ -8,6 +8,17 @@
  ],
  "items": [
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.01597-21",
+   "title": "Mobilization of tet (X4) by IS 1 Family Elements in Porcine Escherichia coli Isolates",
+   "authors": "Yu R, Chen Z, Schwarz S, Yao H, Du X",
+   "date": "2021-11-01",
+   "url": "https://doi.org/10.1128/aac.01597-21",
+   "grade": "high",
+   "takeaway": "猪源 E. coli 中 tet(X4) 两侧的 IS1 可形成 translocatable units，IS1A 实验证实能介导其转座到染色体。",
+   "reason": "涉及 IS 与质粒货物模块的移动（转座单元），可借鉴于质粒骨架与货物的模块化进化分析；但对象是动物分离株。"
+  },
+  {
    "source": "Proc Biol Sci",
    "pmid": "34727719",
    "doi": "10.1098/rspb.2021.2027",
@@ -18,6 +29,17 @@
    "grade": "high",
    "takeaway": "鸡肠道乳酸菌分泌物降低 E. coli 生长但不改变 IncI1 质粒转移率；模型显示小适应性代价即可致质粒丢失。",
    "reason": "属质粒维持与接合的实验-数学模型，控制密度依赖交配机会的转移率估计可借鉴；对象为鸡肠道体外体系。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00850-21",
+   "title": "Molecular Analysis of bla KPC-2 -Harboring Plasmids: Tn 4401a Interplasmid Transposition and Tn 4401a -Carrying ColRNAI Plasmid Mobilization from Klebsiella pneumoniae to Citrobacter europaeus and Morganella morganii in a Single Patient",
+   "authors": "Sugita K, Aoki K, Komori K, Nagasawa T, Ishii Y, Iwata S",
+   "date": "2021-11-03",
+   "url": "https://doi.org/10.1128/msphere.00850-21",
+   "grade": "high",
+   "takeaway": "单一患者体内 Tn4401a 在质粒间转座，携 Tn4401a 的 ColRNAI 质粒从 K. pneumoniae 转移到 Citrobacter 和 Morganella。",
+   "reason": "属转座子货物在不同质粒骨架间流动的实例，可作 MGE 模块化与跨物种转移的参考；仅单患者分离株，故不到 Core。"
   },
   {
    "source": "Front Microbiol",
@@ -420,6 +442,17 @@
    "grade": "high",
    "takeaway": "E. coli 中 phage λ 转导与 RP4 接合的 ARG 转移频率相当，相对重要性随细胞浓度和 Re 变化。",
    "reason": "比较噬菌体转导与质粒接合的 HGT 实验，属 MGE 生态；可借鉴其对转移机制相对贡献的框架。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03068-21",
+   "title": "Broad Dissemination of Plasmids across Groundwater-Fed Rapid Sand Filter Microbiomes",
+   "authors": "Pinilla-Redondo R, Olesen A, Russel J, de Vries L, Christensen L, Musovic S",
+   "date": "2021-11-30",
+   "url": "https://doi.org/10.1128/mbio.03068-21",
+   "grade": "high",
+   "takeaway": "摘要仅有背景，按标题判断：质粒在地下水快速砂滤池微生物组间广泛传播，可能携带污染物降解基因。",
+   "reason": "属环境质粒生态，结论可能可推广；摘要缺方法与结果，需读全文确认是否用了可迁移的质粒检出方法。"
   },
   {
    "source": "PLoS Genet",
