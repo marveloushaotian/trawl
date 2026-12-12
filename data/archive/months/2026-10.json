@@ -246,6 +246,17 @@
    "reason": "可借鉴到质粒纵向轨迹的缺失采样处理与不确定性传递；本身不涉及质粒。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00986-26",
+   "title": "Escherichia coli -derived enterobactin is associated with delayed gut microbiome maturation in infants born to mothers with obesity",
+   "authors": "Kovenskiy A, Mukhanbetzhanov N, Jarmukhanov Z, Duisebayeva A, Morenko M, Kossumov A",
+   "date": "2026-10-07",
+   "url": "https://doi.org/10.1128/msystems.00986-26",
+   "grade": "core",
+   "takeaway": "母亲肥胖婴儿0–12月肠道 resistome 与 virulome 更高，Enterobacteriaceae 早期富集、微生物组成熟延迟。",
+   "reason": "婴儿队列 resistome 纵向研究，符合主线1；可对照质粒 ARG 货物，但队列较小、未分析质粒。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.64898/2026.10.01.756044",
    "title": "Approximate local alignment via chained MEM divergence estimation for detecting horizontal gene transfer",
@@ -365,6 +376,17 @@
    "grade": "high",
    "takeaway": "RM 系统强度与水平转移能力存在 trade-off，负频率依赖选择维持 RM 多样性并形成 pan-immunity。",
    "reason": "噬菌体–宿主防御 MGE 的维持与传播实验进化，可借鉴到质粒维持/转移和噬菌体–质粒共生态；非质粒直接研究。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00934-26",
+   "title": "Acquisition of a toxin-antitoxin system within a mobile genetic element likely enhances Mycobacterium abscessus fitness by enforcing cargo retention",
+   "authors": "Amin N, Troian E, Maldonado H, Woychik N",
+   "date": "2026-10-13",
+   "url": "https://doi.org/10.1128/msystems.00934-26",
+   "grade": "high",
+   "takeaway": "M. abscessus 的 MGE 上 VapC2 毒素切割 tRNA fMet，通过类似 postsegregational killing 的机制强制保留 MGE 及其货物基因。",
+   "reason": "属 MGE 维持与保留机制，可借鉴到质粒稳定性研究；但仅限单一病原菌，无宏基因组层面分析。"
   },
   {
    "source": "Nucleic Acids Res",
