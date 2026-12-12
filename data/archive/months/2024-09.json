@@ -34,6 +34,17 @@
    "reason": "命中主线 4 质粒分类与进化，可补充 replicon 分型和宿主范围分析，用于质粒检出与归属。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03206-23",
+   "title": "Improving viral annotation with artificial intelligence",
+   "authors": "Flamholz Z, Li C, Kelly L",
+   "date": "2024-09-04",
+   "url": "https://doi.org/10.1128/mbio.03206-23",
+   "grade": "high",
+   "takeaway": "综述 protein language model 用于宏基因组噬菌体蛋白的远缘同源注释，及其优势与局限。",
+   "reason": "可迁移到 phage/prophage 与质粒共享基因家族的功能注释；属于噬菌体宏基因组方法综述，未直接涉及质粒。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2024.09.03.610986",
    "title": "Pre and Post antibiotic epoch: insights into the historical spread of antimicrobial resistance",
@@ -143,6 +154,17 @@
    "reason": "摘要未涉及质粒；但 Hi-C binning 可迁移到质粒–宿主连接，可借鉴接触图补全思路，值得了解。"
   },
   {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.01360-24",
+   "title": "Genomic analysis of conjugative and chromosomally integrated mobile genetic elements in oral streptococci",
+   "authors": "Lee E, Priutt E, Woods S, Quick A, King S, McLellan L",
+   "date": "2024-09-10",
+   "url": "https://doi.org/10.1128/aem.01360-24",
+   "grade": "high",
+   "takeaway": "551个口腔链球菌基因组中鉴定486个cciMGE（173个ICE、233个IME），发现新relaxase及广布的携带耐药转运蛋白的IME。",
+   "reason": "属一般MGE/ICE的HGT生态与进化，relaxase分型与货物分析可借鉴；但非肠道、非质粒，仅为High。"
+  },
+  {
    "source": "Crit Rev Microbiol",
    "pmid": "39257231",
    "doi": "10.1080/1040841x.2024.2400150",
@@ -167,6 +189,17 @@
    "grade": "core",
    "takeaway": "CAP-seq 单细胞基因组平台在儿童肠道中解析 pBI143 质粒的宿主关联，发现 6 个新版本并在个体内共存。",
    "reason": "命中主线1和3：单细胞质粒–宿主连接、人类肠道纵向质粒/ARG动态，可用于验证短读长宏基因组的宿主预测。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00607-24",
+   "title": "Evolution of the Tn 4371 ICE family: traR -mediated coordination of cargo gene upregulation and horizontal transfer",
+   "authors": "Matsumoto S, Kishida K, Nonoyama S, Sakai K, Tsuda M, Nagata Y",
+   "date": "2024-09-12",
+   "url": "https://doi.org/10.1128/spectrum.00607-24",
+   "grade": "high",
+   "takeaway": "Tn4371 家族 ICE 中保守的 traR 与 cargo（bph operon）共转录，并激活 xis 和 ICE 转移。",
+   "reason": "属一般 MGE 模块化进化：cargo 激活与转移耦合；湿实验，可为质粒/ICE 的 cargo–转移关联提供思路。"
   },
   {
    "source": "Environ Sci Ecotechnol",
@@ -251,6 +284,17 @@
    "grade": "high",
    "takeaway": "mbDriver：NB 平滑样条去噪加 gLV 回归，基于因果图量化各微生物对群落稳态的贡献。",
    "reason": "不涉及质粒；可借鉴 NB 样条平滑与 gLV 因果图，用于纵向队列中质粒–宿主共变建模。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.02377-24",
+   "title": "Host population structure and species resolution reveal prophage transmission dynamics",
+   "authors": "Tenorio-Carnalla K, Aguilar-Vera A, Hernández-Alvarez A, López-Leal G, Mateo-Estrada V, Santamaria R",
+   "date": "2024-09-24",
+   "url": "https://doi.org/10.1128/mbio.02377-24",
+   "grade": "high",
+   "takeaway": "A. baumannii 4,152 个 prophage 按 95%/90% 聚类定义物种并结合宿主群体结构，多数窄宿主，少数广宿主且丰富。",
+   "reason": "虽是单一病原菌，但有 prophage 物种界定与宿主结构结合的方法和传播动态结论，可迁移到质粒–宿主范围分析。"
   },
   {
    "source": "bioRxiv",
