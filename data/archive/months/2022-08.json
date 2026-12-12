@@ -180,6 +180,17 @@
    "reason": "群落水平接合转移实验，含 transconjugant 宿主谱分析；可借鉴于质粒传播与宿主范围，但属环境湿实验。"
   },
   {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01522-21",
+   "title": "Genomes from Uncultivated Pelagiphages Reveal Multiple Phylogenetic Clades Exhibiting Extensive Auxiliary Metabolic Genes and Cross-Family Multigene Transfers",
+   "authors": "Wittmers F, Needham D, Hehenberger E, Giovannoni S, Worden A",
+   "date": "2022-08-16",
+   "url": "https://doi.org/10.1128/msystems.01522-21",
+   "grade": "high",
+   "takeaway": "摘要极简；标题称未培养 pelagiphage 基因组含大量 AMG，并存在跨科多基因转移（按标题判断）。",
+   "reason": "海洋噬菌体 HGT 与模块流动，结论可推广到 MGE 间基因共享；但摘要信息少，只能保守判 High。"
+  },
+  {
    "source": "Cell",
    "pmid": "35985290",
    "doi": "10.1016/j.cell.2022.07.014",
@@ -343,6 +354,17 @@
    "grade": "high",
    "takeaway": "用粪便宏基因组测量29种肠道共生菌核心基因组的近期重组事件，发现重组速率和片段长度存在系统性差异。",
    "reason": "属肠道 HGT 生态与进化，不涉质粒；可借鉴其宏基因组中检测个体内近期事件的思路，用于质粒转移分析。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00248-22",
+   "title": "A Trade-Off for Maintenance of Multidrug-Resistant IncHI2 Plasmids in Salmonella enterica Serovar Typhimurium through Adaptive Evolution",
+   "authors": "Zhang J, Fang L, Chang M, Cheng M, Zhang H, Long T",
+   "date": "2022-08-30",
+   "url": "https://doi.org/10.1128/msystems.00248-22",
+   "grade": "high",
+   "takeaway": "摘要仅给出背景：以 Salmonella Typhimurium 的 IncHI2 多重耐药质粒为对象，通过适应性进化研究“质粒悖论”与补偿进化的代价权衡。",
+   "reason": "属质粒维持与适应性代价的实验进化，可迁移；但摘要无结果，非直接命中主线。"
   }
  ]
 }
