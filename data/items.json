@@ -653,5 +653,32 @@
   "takeaway": "ColE1 质粒在细胞极点聚集会减缓再分配，快速生长的宿主反而质粒丢失率更高，生长速率是稳定性的关键。",
   "reason": "属质粒维持的理论加实验（拷贝数、丢失），可为质粒稳定性与宿主共进化提供机制背景；非宏基因组方法。",
   "run_date": "2026-12-11"
+ },
+ {
+  "source": "Microb Genom",
+  "doi": "10.1099/mgen.0.001928",
+  "title": "Genome-scale reconstruction of the bla IMP-1 genetic landscape in Japan in the early 1990s preceding global dissemination",
+  "authors": "Norizuki C, Minamigawa K, Arakawa Y, Wachino J",
+  "date": "2026-12-11",
+  "url": "https://doi.org/10.1099/mgen.0.001928",
+  "grade": "high",
+  "takeaway": "1990年代初日本42株bla IMP-1分离株中，该基因均位于class 1/3整合子，载体涉及多种质粒、整合型质粒元件和ICE。",
+  "reason": "分析了整合子在不同质粒骨架、ICE间的流动及公共质粒序列的时间变化，属MGE模块化与跨骨架传播；仍基于临床分离株。",
+  "run_date": "2026-12-12"
+ },
+ {
+  "source": "bioRxiv",
+  "doi": "10.64898/2026.12.09.772651",
+  "title": "Gene transfer agent production is a conserved feature across the Caulobacterales",
+  "authors": "Zahrah, D.; Ali, J.; Ediale, N.; Ruiz, K.; Thewedros, N.; Barnett, A.; Gozzi, K.",
+  "date": "2026-12-11",
+  "version": "1",
+  "category": "microbiology",
+  "published_doi": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772651",
+  "grade": "high",
+  "takeaway": "Caulobacterales中GTA产生高度保守；GTA优先包装IS，转移仅限近缘物种，宿主范围窄。",
+  "reason": "GTA属噬菌体样HGT元件，与IS等MGE互作并涉及宿主范围，可作MGE边界与HGT生态参考。",
+  "run_date": "2026-12-12"
  }
 ]

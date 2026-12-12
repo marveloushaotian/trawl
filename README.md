@@ -1,6 +1,15 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-11 00:32. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily around 12:00 Helsinki time. Last 14 days, newest first. Updated 2026-12-12 04:15. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-12 (Sat)
+
+Screened 466 · selected 2
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Genome-scale reconstruction of the bla IMP-1 genetic landscape in Japan in the early 1990s preceding global dissemination](https://doi.org/10.1099/mgen.0.001928) — Norizuki C et al. | Microb Genom | 2026-12-11 | 1990年代初日本42株bla IMP-1分离株中，该基因均位于class 1/3整合子，载体涉及多种质粒、整合型质粒元件和ICE。 | 分析了整合子在不同质粒骨架、ICE间的流动及公共质粒序列的时间变化，属MGE模块化与跨骨架传播；仍基于临床分离株。 |
+| High | [Gene transfer agent production is a conserved feature across the Caulobacterales](https://www.biorxiv.org/content/10.64898/2026.12.09.772651) — Zahrah, D. et al. | bioRxiv | 2026-12-11 | Caulobacterales中GTA产生高度保守；GTA优先包装IS，转移仅限近缘物种，宿主范围窄。 | GTA属噬菌体样HGT元件，与IS等MGE互作并涉及宿主范围，可作MGE边界与HGT生态参考。 |
 
 ## 2026-12-11 (Fri)
 
@@ -120,11 +129,3 @@ Screened 73 · selected 2
 |---|---|---|---|---|---|
 | High | [Systematic discovery of plasmid-dependent inoviruses highlights broad infectivity across divergent IncF plasmids](https://www.biorxiv.org/content/10.64898/2026.11.23.768622) — Githuku, E. et al. | bioRxiv | 2026-11-28 | 用 Phage DisCo 系统分离 27 株 F 依赖 inovirus，均能感染携带 F 或 pED208 的菌，宿主质粒范围宽。 | 属噬菌体–质粒相互作用实验研究（PDP），湿实验也算 High；可为质粒–噬菌体联合生态提供参考。 |
 | High | [Evidence of widespread balancing selection in a bacterial pangenome](https://www.biorxiv.org/content/10.64898/2026.11.28.769857) — Conradsen, C. et al. | bioRxiv | 2026-11-28 | 用同义位点多样性检验 accessory gene 选择；K. pneumoniae 4,071 个基因中 28.8% 呈 balancing selection。 | 不直接涉及质粒，但可借鉴其检验 MGE 携带 accessory gene 维持的思路，用于质粒货物基因的选择分析。 |
-
-## 2026-11-28 (Sat)
-
-Screened 345 · selected 1
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Adult gut microbiomes single out individuals at population scale](https://www.biorxiv.org/content/10.64898/2026.11.25.769306) — Gautreau, G. et al. | bioRxiv | 2026-11-27 | 用一份粪便宏基因组在全部公开宏基因组中检索，94% 的 483 名成人可找回同一人的另一份样本。 | 不涉及质粒，但个体特异的菌株指纹可迁移到纵向队列的个体内追踪；同时提示婴儿数据公开的隐私风险。 |
