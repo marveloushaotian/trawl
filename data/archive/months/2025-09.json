@@ -67,6 +67,17 @@
    "reason": "涉及 phage-plasmid 边界及环境质粒生态，结论可推广；但对象为单一属且为环境样本，故为 High。"
   },
   {
+   "source": "Antimicrob Agents Chemother",
+   "doi": "10.1128/aac.00647-25",
+   "title": "Transposition of Tn 552-II (a Tn 552 derivative) to the conjugative pCtra plasmid family in pediatric multidrug-resistant community-associated MRSA",
+   "authors": "Wan T, Shintani M, Kojima K, Moriguchi N, Hung W, Wang Y",
+   "date": "2025-09-03",
+   "url": "https://doi.org/10.1128/aac.00647-25",
+   "grade": "high",
+   "takeaway": "儿童 MRSA 中 9,045-bp 转座子 Tn552-II 经环状中间体转座到接合型 pCtra 质粒，增强耐药并以 10^-3 频率扩散。",
+   "reason": "属转座子与质粒骨架间的模块流动（主线4），可借鉴于质粒货物模块与 MGE 边界分析；但仅限单类分离株。"
+  },
+  {
    "source": "Philos Trans R Soc Lond B Biol Sci",
    "doi": "10.1098/rstb.2024.0070",
    "title": "Gene co-occurrence and its association with phage infectivity in bacterial pangenomes",
@@ -189,6 +200,17 @@
    "grade": "high",
    "takeaway": "LexicMap 用探针 k-mer 分层索引，可在数百万原核基因组中快速比对 >250 bp 序列（含质粒）。",
    "reason": "可迁移：可用于在大规模基因组库中查询质粒/基因的分布与宿主关联；非质粒专用，也不处理嵌套参考的 read 归属。"
+  },
+  {
+   "source": "Annu Rev Microbiol",
+   "doi": "10.1146/annurev-micro-041522-100420",
+   "title": "Horizontal Gene Transfer and Recombination in Cyanobacteriota",
+   "authors": "Bhaya D, Birzu G, Rocha E",
+   "date": "2025-09-10",
+   "url": "https://doi.org/10.1146/annurev-micro-041522-100420",
+   "grade": "high",
+   "takeaway": "Annu Rev Microbiol 综述：蓝细菌中由 mobilome（质粒、转座子、噬菌体）驱动的 HGT 与重组及其跨尺度约束。",
+   "reason": "属一般 MGE/HGT 生态与进化的顶刊综述，可借鉴基因流障碍与 mobilome 视角；非人类肠道，故判 High。"
   },
   {
    "source": "Microbiol Res",
@@ -325,6 +347,17 @@
    "reason": "短读长上的质粒/染色体归属分类方法可迁移；但仅限 ARG 且只有 176 个质粒特异 ARG，可作对照参考。"
   },
   {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00772-25",
+   "title": "Comprehensive genomic analysis of antibiotic resistance plasmids in animal-associated Staphylococcus aureus in France",
+   "authors": "Contarin R, Murri S, Drapeau A, Cayssials T, Madec J, Dordet-Frisoni E",
+   "date": "2025-09-18",
+   "url": "https://doi.org/10.1128/spectrum.00772-25",
+   "grade": "high",
+   "takeaway": "动物源 S. aureus 的 211 个质粒中，rep 家族跨 ST 和宿主传播，并出现马赛克与多 rep 杂合质粒。",
+   "reason": "虽为单一病原菌，但分析了质粒跨克隆背景传播、时间更替及马赛克/杂合结构，可借鉴于多 replicon 质粒归属问题。"
+  },
+  {
    "source": "J Bacteriol",
    "pmid": "40970722",
    "doi": "10.1128/jb.00232-25",
@@ -335,6 +368,17 @@
    "grade": "high",
    "takeaway": "TA 系统不止是质粒 addiction，而是跨 MGE（质粒、噬菌体等）的 \"MGE selfishness\"，促进维持并排斥竞争 MGE。",
    "reason": "视角性论文，涉及质粒维持与 MGE 间边界/竞争的理论，可迁移；非主线综述，最多 High。"
+  },
+  {
+   "source": "Appl Environ Microbiol",
+   "doi": "10.1128/aem.00822-25",
+   "title": "Evidence of ESBL plasmid transfer and selective persistence of multiple host-associated Escherichia coli isolates in a chicken cecal fermentation model",
+   "authors": "Leng J, Ferrandis-Vila M, Oldenkamp R, Mehat J, Fivian-Hughes A, Kumar Tiwari S",
+   "date": "2025-09-19",
+   "url": "https://doi.org/10.1128/aem.00822-25",
+   "grade": "high",
+   "takeaway": "鸡盲肠发酵模型中，bla CTX-M-1 质粒主要来自一株 generalist E. coli，转移效率与菌株基因组特征相关。",
+   "reason": "肠道群落中接合转移与宿主基因组约束的实验证据，可迁移；但为动物模型、规模小，不属 Core。"
   },
   {
    "source": "Antibiotics",
@@ -370,6 +414,28 @@
    "grade": "high",
    "takeaway": "127株hvKp中86%易接受质粒转移；少数低permissiveness株靠McrBC和Type I-like RM系统阻止质粒摄入。",
    "reason": "属主线6：宿主防御系统约束质粒获得与宿主范围；可借鉴为宿主特征–质粒可转移性关联的特征。"
+  },
+  {
+   "source": "mBio",
+   "doi": "10.1128/mbio.02243-25",
+   "title": "Hi-C-resolved metagenomics reveals host range variation among mobile genetic elements within the European honey bee",
+   "authors": "Robinson C, Dolezal A, Liachko I, Newton I",
+   "date": "2025-09-22",
+   "url": "https://doi.org/10.1128/mbio.02243-25",
+   "grade": "core",
+   "takeaway": "Hi-C 宏基因组揭示蜜蜂肠道 MGE 群落致密、嵌套且个体差异大；质粒宿主范围宽，ARG 盒经质粒重组共享。",
+   "reason": "命中主线3质粒–宿主 Hi-C 连接，并涉及嵌套 MGE 与重组；可迁移到婴儿肠道质粒宿主预测。"
+  },
+  {
+   "source": "mSphere",
+   "doi": "10.1128/msphere.00442-25",
+   "title": "Mixed-biofilm natural transformation assay reveals the presence of staphylococci in human environments that can transfer SCC mec to Staphylococcus aureus",
+   "authors": "Maree M, Ushijima Y, Krama A, Sasaki M, Miyata T, Higashide M",
+   "date": "2025-09-22",
+   "url": "https://doi.org/10.1128/msphere.00442-25",
+   "grade": "high",
+   "takeaway": "157 株 MRS 中 25 株可经混合生物膜自然转化将 SCCmec 转移给 S. aureus，供体以 S. epidermidis、S. felis、S. capitis 为主。",
+   "reason": "SCCmec 属 MGE 的 HGT 实验证据，依赖 attB/Ccr 位点特异整合；可借鉴供体范围与转移率设计，但非质粒、非宏基因组。"
   },
   {
    "source": "Nucleic Acids Res",
