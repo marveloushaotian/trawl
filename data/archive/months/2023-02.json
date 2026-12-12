@@ -277,6 +277,17 @@
    "reason": "大规模质粒群体的货物（ARG）生态分析，GAM框架可借鉴到婴儿肠道质粒货物与元数据关联；但基于公共基因组。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.02490-22",
+   "title": "Staphylococcus aureus Prophage-Encoded Protein Causes Abortive Infection and Provides Population Immunity against Kayviruses",
+   "authors": "Kuntová L, Mašlaňová I, Obořilová R, Šimečková H, Finstrlová A, Bárdy P",
+   "date": "2023-02-13",
+   "url": "https://doi.org/10.1128/mbio.02490-22",
+   "grade": "high",
+   "takeaway": "S. aureus prophage 编码蛋白引发 abortive infection，使种群对 kayviruses 产生 population immunity。",
+   "reason": "防御系统位于 prophage 上，属 MGE 携带的防御；摘要较简略，可参考其对 prophage–phage 互作的启示。"
+  },
+  {
    "source": "Front Microbiomes",
    "pmid": "41852816",
    "doi": "10.3389/frmbi.2022.1097124",
