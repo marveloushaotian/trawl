@@ -427,6 +427,17 @@
    "reason": "属质粒传播与维持的实验生态学，涉及质粒–噬菌体相互作用；为简评，只可借鉴思路，非直接命中主线。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.03127-25",
+   "title": "Spatial-temporal genome analysis and its application for the prediction of functional systems in bacteria and archaea",
+   "authors": "Karamycheva S, Wolf Y, Koonin E, Makarova K",
+   "date": "2025-12-15",
+   "url": "https://doi.org/10.1128/mbio.03127-25",
+   "grade": "high",
+   "takeaway": "Spatial-temporal phylogenomics 可检出整块获得的基因簇，大块多为 MGE，含新 pleolipovirus、Bacteroidota MGE 及防御系统。",
+   "reason": "可迁移的 MGE 发现与模块化获得分析思路，可借鉴于质粒/MGE 边界与新 MGE 识别；非质粒直接研究。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.64898/2025.12.16.694740",
    "title": "Bacterial resistance and co-existence with temperate bacteriophages in the human gut",
@@ -709,6 +720,17 @@
    "grade": "high",
    "takeaway": "污水 Hi-C 宏基因组可将 ARG 直接归属到宿主及元件类型（质粒、噬菌体、染色体），属概念验证。",
    "reason": "Hi-C 连接质粒/噬菌体与宿主的思路可迁移到肠道质粒–宿主关联，但仅为污水概念验证，无新方法。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.01631-24",
+   "title": "Elucidation of population-based bacterial adaptation to antimicrobial treatment by single-cell sequencing analysis of the gut microbiome of a hospital patient",
+   "authors": "Ye L, Wu Y, Guo J, Wang H, Cai J, Chen K",
+   "date": "2025-12-30",
+   "url": "https://doi.org/10.1128/msystems.01631-24",
+   "grade": "high",
+   "takeaway": "单个住院患者肠道 single-cell sequencing 将 ARG 关联到具体菌种/菌株，并检出 309 个 HGT 事件。",
+   "reason": "单细胞做 ARG–宿主连接与 HGT 检测可借鉴到质粒–宿主关联，但仅一例患者、未明确分析质粒。"
   },
   {
    "source": "Antibiotics",
