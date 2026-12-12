@@ -312,6 +312,17 @@
    "reason": "整合型 MGE 的大规模资源，可用于 prophage/island 与质粒的边界和共享基因家族分析；摘要未见生态学分析，故不到 Core。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.01134-25",
+   "title": "Hi-C untangles the temporal dynamics of the children’s gut resistome and mobilome, highlighting the role of transposable elements",
+   "authors": "Cifuentes S, Graham J, Trueba G, Cárdenas P",
+   "date": "2025-08-12",
+   "url": "https://doi.org/10.1128/mbio.01134-25",
+   "grade": "core",
+   "takeaway": "Hi-C 加宏基因组显示儿童肠道质粒组成随时间波动，而转座子介导高风险 ARG 的稳定与传播。",
+   "reason": "命中主线1和3：儿童肠道 resistome/mobilome 纵向研究，并用 Hi-C 连接质粒、转座子与宿主；仅15名儿童，样本量小。"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.1101/2025.08.12.669853",
    "title": "Plasmids promote antimicrobial resistance through Insertion Sequence-mediated gene inactivation",
@@ -324,6 +335,17 @@
    "grade": "high",
    "takeaway": "pOXA-48 携带的 IS1 通过基因失活提高 K. pneumoniae 耐药获得率；大规模基因组筛查与模型显示接合质粒入侵群落时促进该途径。",
    "reason": "属 MGE 间互作（质粒–IS）与群落中接合质粒进化模型，可迁移；非直接宏基因组检出，故 High。"
+  },
+  {
+   "source": "Brief Bioinform",
+   "doi": "10.1093/bib/bbaf449",
+   "title": "Phage quest: a beginner’s guide to explore viral diversity in the prokaryotic world",
+   "authors": "Wendling C, Vasse M, Wielgoss S",
+   "date": "2025-08-13",
+   "url": "https://doi.org/10.1093/bib/bbaf449",
+   "grade": "high",
+   "takeaway": "面向初学者的 (pro)phage 宏基因组检测、注释与分类工具指南，涵盖 ML/语言模型方法及丝状噬菌体检测。",
+   "reason": "属噬菌体工具综述，可借鉴于 phage/prophage 与质粒的区分及 mobilome 联合分析流程。"
   },
   {
    "source": "bioRxiv",
@@ -350,6 +372,37 @@
    "grade": "high",
    "takeaway": "综述提出早期生命菌群传播的 what/where/who/when 四要素框架，聚焦宏基因组 transmitted strain 的界定。",
    "reason": "与早期生命菌株传递相关，可借鉴到质粒的母婴传递与持续存在定义；综述仅限 High。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00905-25",
+   "title": "High transconjugation efficiency of fusion plasmid pNDM_KPC in carbapenem-resistant Citrobacter freundii and its formation driven by IS 26 -mediated integration",
+   "authors": "Li Y, Han X, Shi X, Mao C, Yu T, Zhu Y",
+   "date": "2025-08-14",
+   "url": "https://doi.org/10.1128/spectrum.00905-25",
+   "grade": "high",
+   "takeaway": "C. freundii 中 IS26 介导 pNDM 与 pKPC 整合/解离形成融合质粒 pNDM_KPC，三种质粒接合效率各异。",
+   "reason": "仅两株临床分离株，但涉及 IS26 介导质粒融合与模块重组，对 read 归属中的嵌套质粒有参考价值。"
+  },
+  {
+   "source": "Microbiol Spectr",
+   "doi": "10.1128/spectrum.00967-25",
+   "title": "Emergence of carbapenem-resistant Salmonella Mbandaka through IS 26 -driven bla NDM-1 mobilization and chromosomal structural variation",
+   "authors": "Song H, Zou S, Wang Y, Chen Z, Sun Z, Jian C",
+   "date": "2025-08-15",
+   "url": "https://doi.org/10.1128/spectrum.00967-25",
+   "grade": "high"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00144-25",
+   "title": "Metabolic remodeling of microorganisms by mobile genetic elements alters mutualistic community composition",
+   "authors": "Bisesi A, Carlson R, Cotner L, Harcombe W",
+   "date": "2025-08-15",
+   "url": "https://doi.org/10.1128/msystems.00144-25",
+   "grade": "high",
+   "takeaway": "MGE（F128 接合质粒、M13 噬菌体）即使不带代谢基因，也经 host 代谢负担改变 E. coli 生长与排泄，进而影响 cross-feeding 群落组成。",
+   "reason": "质粒/噬菌体携带代价与群落效应的实验加建模，属一般 MGE 生态，可借鉴于质粒维持与群落影响的思路。"
   },
   {
    "source": "bioRxiv",
@@ -401,6 +454,17 @@
    "takeaway": "PSOSP 基于 LexA 结合 Heterology Index 预测 prophage 的 SOS 依赖性，在 49,333 个基因组中鉴定出 11,806 个 SiPs。"
   },
   {
+   "source": "mBio",
+   "doi": "10.1128/mbio.02135-25",
+   "title": "The evolutionary replacement of restriction-modification by Ssp antiviral systems is associated with the distribution of prophages in the major clonal group of Acinetobacter baumannii",
+   "authors": "Moreno-Rodríguez A, Rubio A, Garzón A, Smani Y, Pérez-Pulido A",
+   "date": "2025-08-18",
+   "url": "https://doi.org/10.1128/mbio.02135-25",
+   "grade": "high",
+   "takeaway": "A. baumannii 数千基因组中 Ssp 取代 R-M 系统，与 prophage 数量和分布相关",
+   "reason": "防御系统与 prophage 含量共变，可借鉴其分析思路；但限于单一病原菌，边界案例。"
+  },
+  {
    "source": "Res Sq",
    "pmid": "40894065",
    "doi": "10.21203/rs.3.rs-7356405/v1",
@@ -436,6 +500,17 @@
    "grade": "high",
    "takeaway": "综述大型 extrachromosomal replicons（megaplasmid、chromid）的起源、分类与维持机制，提出 ER domestication 概念模型。",
    "reason": "属主线4质粒分类与进化的综述，涉及质粒与染色体边界，可作背景；非宏基因组方法，仅标 High。"
+  },
+  {
+   "source": "mSystems",
+   "doi": "10.1128/msystems.00175-25",
+   "title": "Unexplored diversity and potential functions of extra-chromosomal elements",
+   "authors": "Liu H, Sun J, Si J, Liao Y, Bai J, Li X",
+   "date": "2025-08-19",
+   "url": "https://doi.org/10.1128/msystems.00175-25",
+   "grade": "high",
+   "takeaway": "在36,322个完整基因组中鉴定出1,104个含chromid的菌，并开发Chromid-Finder用于宏基因组/MAG识别。",
+   "reason": "chromid与质粒边界及宏基因组次级复制子识别，可借鉴于质粒检出，并区分质粒与chromid，但非质粒本身。"
   },
   {
    "source": "Int J Antimicrob Agents",
