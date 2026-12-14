@@ -18,6 +18,8 @@ reach this feed at its next run, because the workflows call `@main`.
 
     config/profile.md        research profile and grading rules (Chinese) — the ONLY place
                              the selection criteria live
+    config/language.yaml     the Chinese wording of the engine's instructions and column
+                             headers; changing it changes grades, so evaluate it first
     config/sources.yaml      feed title, timezone (Europe/Helsinki) and language (zh);
                              windows, models, 101 journals in two tiers, bioRxiv categories,
                              keyword sets, the PubMed and local topic filters

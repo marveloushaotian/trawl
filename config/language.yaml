@@ -1,0 +1,21 @@
+# Wording for this feed's language (Chinese). The engine's own instructions are English;
+# a feed in another language puts the same keys here, said in that language.
+columns:
+- 最重要的结论
+- 相关理由
+write_tool: Record the final grade and the Chinese text for one paper.
+takeaway: 最重要的结论，中文，一句话，40 字以内，保留英文术语
+reason: 与他研究的关系或下一步，中文，一句话，40 字以内
+no_abstract: （暂无摘要，只能根据标题判断）
+tool_only: '
+
+
+  请只通过调用 {tool} 工具作答。'
+stage1: '按上面的标准给每篇论文定级：core / high / maybe / low。大多数应为 low。拿不准、但有可能是 core 或 high 的标 maybe（会交给更强的模型复核）；只有标题、没有摘要时，看起来相关就标 maybe。
+
+
+  '
+stage2: '这篇论文通过了初筛。请严格按标准定最终等级（不够格就标 low，宁缺毋滥），然后用中文写“最重要的结论”和“相关理由或下一步”。只依据摘要，不要编造摘要里没有的数字；没有摘要时，结论写“暂无摘要，按标题判断：……”。
+
+
+  '
