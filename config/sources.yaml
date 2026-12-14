@@ -1,5 +1,11 @@
 # trawl sources. Edit freely; the daily run reads this file.
 
+feed:
+  title: trawl
+  description: New papers on plasmids, phages and mobile genetic elements, screened daily
+  timezone: Europe/Helsinki
+  language: zh             # written lines (takeaway, reason) and their column names
+
 window_days: 3            # look back this many days (two days of buffer)
 max_age_days: 60          # skip papers published longer ago than this (late-indexed)
 max_candidates: 900       # hard cap on abstracts screened per run (cost guard)
@@ -137,11 +143,11 @@ journals_filtered:
   - {ta: "NAR Genom Bioinform", issn: [2631-9268]}
 
 # local version of the filter for Crossref records (prefix match on title/abstract)
-microbial_terms: [microbio, bacteri, phage, bacteriophage, prophage, plasmid, microbiome,
+topic_terms: [microbio, bacteri, phage, bacteriophage, prophage, plasmid, microbiome,
                   microbiota, metagenom, virome, viromic, "mobile genetic", "horizontal gene",
                   conjugat, integron, transposon, mobilome, gut flora, commensal]
 
-microbial_filter: >-
+topic_filter: >-
   microbio*[tiab] OR bacteri*[tiab] OR phage*[tiab] OR bacteriophage*[tiab]
   OR prophage*[tiab] OR plasmid*[tiab] OR microbiome*[tiab] OR microbiota[tiab]
   OR metagenom*[tiab] OR virome*[tiab] OR "mobile genetic"[tiab]

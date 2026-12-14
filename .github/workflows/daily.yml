@@ -2,11 +2,10 @@ name: daily
 
 on:
   schedule:
-    # GitHub delays scheduled runs on this account by roughly 8-10 hours, and the delay
-    # varies, so a fixed noon cron never lands at noon. Firing every hour instead means
-    # that whatever the delay is, some trigger surfaces soon after the gate opens.
-    # src/run.py decides whether a run is due (once per Helsinki day, 6h minimum gap);
-    # every other trigger exits in seconds without screening or committing.
+    # GitHub delays scheduled runs on this account by hours, and the delay varies, so
+    # a fixed cron never lands on time. Firing every hour means some trigger surfaces
+    # soon after the day opens; the engine's run.py decides whether a run is due (once
+    # per Helsinki day, 6h minimum gap) and every other trigger exits in seconds.
     - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
@@ -22,62 +21,27 @@ on:
         description: "Behave like a scheduled run (used by the backup trigger in the profile repo)"
         type: boolean
         default: false
+      dry_run:
+        description: "Run everything, commit nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  # its own group: the daily list must not wait behind a long backfill. Commits can no
-  # longer collide (each run writes its own per-month files and re-renders after rebasing).
+  # its own group: the daily list must not wait behind a long backfill
   group: trawl-daily
   cancel-in-progress: false
 
 jobs:
   run:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v5
-        with: { ref: main }
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-          cache: pip
-      - run: pip install -r requirements.txt
-
-      - name: Literature run
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
-        run: |
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.as_schedule }}" = "true" ]; then
-            python src/run.py --scheduled
-          else
-            ARGS=""
-            [ -n "${{ github.event.inputs.window_days }}" ] && ARGS="$ARGS --window-days ${{ github.event.inputs.window_days }}"
-            [ "${{ github.event.inputs.reset_today }}" = "true" ] && ARGS="$ARGS --reset-today"
-            python src/run.py $ARGS
-          fi
-
-      - name: Commit
-        run: |
-          git config user.name  "Haotian Zheng"
-          git config user.email "49090241+marveloushaotian@users.noreply.github.com"
-          git add README.md data/
-          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -q -m "trawl: $(TZ=Europe/Helsinki date +%F)"
-          git checkout -- .
-          for i in 1 2 3; do
-            git fetch -q origin main
-            if git rebase -q origin/main; then
-              python src/archive.py --rebuild
-              git add archive/ README.md
-              git diff --cached --quiet || git commit -q --amend --no-edit
-              git push -q && exit 0
-            fi
-            git rebase --abort || true
-            sleep $((i * 15))
-          done
-          exit 1
-
+    uses: marveloushaotian/trawl-engine/.github/workflows/daily.yml@main
+    with:
+      scheduled: ${{ github.event_name == 'schedule' || github.event.inputs.as_schedule == 'true' }}
+      window_days: ${{ github.event.inputs.window_days }}
+      reset_today: ${{ github.event.inputs.reset_today == 'true' }}
+      dry_run: ${{ github.event.inputs.dry_run == 'true' }}
+      git_name: Haotian Zheng
+      git_email: 49090241+marveloushaotian@users.noreply.github.com
+    secrets: inherit
