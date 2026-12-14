@@ -10,6 +10,7 @@ window_days: 3            # look back this many days (two days of buffer)
 max_age_days: 60          # skip papers published longer ago than this (late-indexed)
 max_candidates: 900       # hard cap on abstracts screened per run (cost guard)
 keep_days: 14             # days of results shown in README
+site: true                # write docs/, the web page GitHub Pages serves
 
 models:
   screen: claude-haiku-5-5     # stage 1: grade every abstract

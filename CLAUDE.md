@@ -32,6 +32,8 @@ reach this feed at its next run, because the workflows call `@main`.
     data/zotero_dois.sha1    sha1[:16] of his Zotero DOIs, for the "in Zotero" mark
     eval/cases.tsv           300 scored cases in three arms (see below)
     archive/                 rendered month pages and their index
+    docs/                    the web page GitHub Pages serves (main, /docs), rewritten with
+                             archive/ on every run; never edit it by hand
 
 ## When runs land
 
