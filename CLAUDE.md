@@ -102,5 +102,8 @@ engine's `requirements.txt` installed:
 
 - Single `main` branch, no feature branches, no pull requests. Commit and push
   straight to `main`, author "Haotian Zheng", never a `Co-Authored-By` trailer.
+- `trawl-engine` and `trawl-feed-template`, and anything sent to colleagues about
+  them, are English only: they are shared with international colleagues. Chinese
+  belongs only in this feed.
 - Controlled cohort data and participant-level records never enter this
   repository: it is public, and it holds only public metadata and DOI hashes.
