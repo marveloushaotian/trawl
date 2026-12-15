@@ -1,6 +1,18 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-14 23:54. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-15 08:16. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-15 (Tue)
+
+Screened 315 · selected 5
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| **Core** | [PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data](https://www.biorxiv.org/content/10.64898/2026.12.10.773082) — Chou, J. C.-C. et al. | bioRxiv | 2026-12-14 | PlasTracker 用负二项模型处理宏基因组 Hi-C 接触数，推断质粒–宿主连接及拷贝数；模拟数据中 75% 的质粒–宿主对拷贝数误差在 2 倍内。 | 命中主线 3 的质粒–宿主连接（Hi-C）新方法，并给出拷贝数推断；可借鉴其统计框架，仅有模拟数据验证。 |
+| High | [Integrons and the hidden bacterial immunity.](https://doi.org/10.5802/crbiol.210) — Darracq B et al. | C R Biol | 2026-12-14 | Sedentary chromosomal integrons 是抗噬菌体 defense systems 的巨大储库，Vibrio cholerae 中超过10%的 cassette 具抗噬菌体活性。 | 防御系统位于整合子（MGE）上，属 High；可借鉴 cassette 作为 MGE 货物的功能注释思路。 |
+| High | [Prophage 3-encoded small DagJ protein protects Pseudomonas putida against Illiduovirus jumbo phages](https://www.biorxiv.org/content/10.64898/2026.12.11.773470) — Rosendahl, S. et al. | bioRxiv | 2026-12-14 | P. putida 原噬菌体 3 编码的小蛋白 DagJ 是抵抗 Illiduovirus jumbo phage 的唯一免疫因子，抑制噬菌体基因转录。 | 防御系统位于 prophage 上，符合 MGE 载体防御条款；但偏单系统机制，生态学推广有限。 |
+| High | [Genome-resolved metagenomics attributes gut resistome expansion after hematopoietic cell transplantation to a narrow set of bacterial hosts](https://www.biorxiv.org/content/10.64898/2026.12.13.773775) — Lim, P. et al. | bioRxiv | 2026-12-14 | HCT 患者纵向肠道 resistome 扩增主要来自少数耐药谱系的克隆扩张，而非基因在宿主间转移。 | 成人队列，但按个体构建 MAG 库并将 ARG 归属到宿主，可借鉴到婴儿纵向 resistome/质粒宿主关联分析。 |
+| High | [Density-dependent activation of the sedentary chromosomal integron drives phage defense in Vibrio cholerae](https://www.biorxiv.org/content/10.64898/2026.12.12.773516) — Kibby, E. et al. | bioRxiv | 2026-12-14 | 霍乱弧菌 SCI 整合子内的噬菌体防御盒受 quorum sensing 控制，高密度下经内部启动子上调，无需 cassette 重排。 | 防御系统位于整合子（MGE）上，属 High；可借鉴整合子 cassette 的表达调控视角，但为染色体定居型、湿实验。 |
 
 ## 2026-12-14 (Mon)
 
@@ -122,16 +134,6 @@ Screened 395 · selected 3
 | High | [Aztreonam–Avibactam-Resistant NDM-5 Escherichia coli ST617 High-Risk Clone: Clinical Implications—Genomics](https://doi.org/10.3390/antibiotics15121208) — Gona F et al. | Antibiotics | 2026-12-01 | 4 株近同源 E. coli ST617（1–6 SNPs）中，同一 replicon 以游离质粒、多 replicon 共整合体或染色体整合串联结构出现，提示 IS6/IS26 介导重组。 | 虽是临床分离株，但用 HiFi 长读长分析了 IS26 模块与质粒骨架的重组和共整合，可作 MGE 可塑性的参考案例。 |
 | High | [The mcr-1-bearing IncI2 plasmid promotes persistence of MDR IncFII plasmids through PcnR-mediated cross-plasmid copy-number regulation.](https://doi.org/10.1038/s41467-026-79079-3) — He K et al. | Nat Commun | 2026-10-31 | IncI2 质粒编码的 PcnR 通过 repA tap 反义 RNA 样元件跨质粒调控 IncFII 拷贝数，促进共存质粒的持续存在。 | 属质粒维持与拷贝数理论/实验研究，可迁移：质粒共存与互作可解释宏基因组中共现模式及 read 归属。 |
 | High | [Prophage induction states drive structural and synergistic outcomes in marine bacterial biofilms](https://doi.org/10.1128/msystems.00822-26) — Tuttle M et al. | mSystems | 2026-12-01 | 宿主质粒基因型决定两种异免疫原噬菌体处于高/低诱导态，进而塑造 biofilm 结构与竞争结果，共培养出现共存与协同增强。 | 质粒基因型调控 prophage 诱导，属质粒–噬菌体联合生态的实验证据；湿实验、海洋体系，但结论可推广。 |
-
-## 2026-12-01 (Tue)
-
-Screened 323 · selected 3
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [A 29‐Year Surveillance Reveals Helper‐Plasmid‐Mediated Convergence of Carbapenem‐Resistance and Hypervirulence of Klebsiella pneumoniae in China](https://doi.org/10.1002/advs.78849) — Heng H et al. | Adv Sci | 2026-11-29 | 29年946株+1.5万国家基因组构建 plasmidome，揭示 helper plasmid 介导非可移动 hv 质粒进入 CR 谱系 | 虽为单一病原菌，但分析了质粒谱系、共携带与融合及跨克隆传播，属质粒群体层面结论；可借鉴其时间解析 plasmidome 思路。 |
-| High | [Interhost gut microbiome connectivity drives mass host colonization and buffers against antibiotic-induced collapse](https://doi.org/10.1371/journal.pbio.3003721) — Bañuelos M et al. | PLoS Biol | 2026-11-30 | 斑马鱼模型中，宿主间扩散形成再播种反馈，使 CD50 剂量下定殖由随机变为普遍，并缓冲抗生素扰动。 | 属肠道菌群组装与传播的生态模型，非质粒研究；其定殖–扩散模型可借鉴于质粒在宿主间传播与扰动后恢复。 |
-| High | [Artefact or ecology? Integrating bacteria-phage defence and mobilome signatures to distinguish human-associated MAGs from probable contaminants in low biomass cancer metagenomes](https://www.biorxiv.org/content/10.64898/2026.11.27.769564) — Muthuraman, V. et al. | bioRxiv | 2026-11-30 | 用 phage-host、defence 与 mobilome（IS、质粒、prophage）特征区分肿瘤 MAG 的人源菌与污染，污染 MAG 质粒序列负担约高 20 倍。 | 可借鉴：用 mobilome 特征做 MAG 质量/污染判定；defence 与 MGE 联合分析；但样本为癌症低生物量，故仅 High。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
