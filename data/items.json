@@ -809,5 +809,92 @@
   "takeaway": "霍乱弧菌 SCI 整合子内的噬菌体防御盒受 quorum sensing 控制，高密度下经内部启动子上调，无需 cassette 重排。",
   "reason": "防御系统位于整合子（MGE）上，属 High；可借鉴整合子 cassette 的表达调控视角，但为染色体定居型、湿实验。",
   "run_date": "2026-12-15"
+ },
+ {
+  "source": "Appl Environ Microbiol",
+  "doi": "10.1128/aem.01792-26",
+  "title": "A novel virus lineage is abundant in viromes from Dehalococcoides -containing mixed cultures",
+  "authors": "Nesbø C, Morson N, Molenda O, Lomheim L, Lossouarn J, Maxwell K",
+  "date": "2026-12-15",
+  "url": "https://doi.org/10.1128/aem.01792-26",
+  "grade": "high",
+  "takeaway": "Dehalococcoides 的 IME1 整合型可移动元件（21 个）可能是新型丝状 dsDNA 出芽病毒谱系，介于 IME 与病毒之间",
+  "reason": "模糊 MGE 与噬菌体边界的案例（整合/可移动元件 vs 病毒），可借鉴于 MGE 分类；但环境培养物，非人类肠道。",
+  "run_date": "2026-12-16"
+ },
+ {
+  "source": "Microbiology (Reading)",
+  "doi": "10.1099/mic.0.001809",
+  "title": "Plasmid competition: an overlooked driver of plasmid ecology and evolution",
+  "authors": "Ares-Arroyo M, Benz F",
+  "date": "2026-12-15",
+  "url": "https://doi.org/10.1099/mic.0.001809",
+  "grade": "high",
+  "takeaway": "综述质粒间竞争（fertility inhibition、R-M、type IV CRISPR）并分析19,317个质粒，提出质粒上隐藏大量竞争系统。",
+  "reason": "属质粒生态与进化综述及质粒上防御系统，可借鉴于质粒共现、维持与传播分析；非直接命中宏基因组主线。",
+  "run_date": "2026-12-16"
+ },
+ {
+  "source": "Nat Commun",
+  "doi": "10.1038/s41467-026-80031-8",
+  "title": "Genomic stability shapes fate of native and non-native E. coli in the gut microbiome",
+  "authors": "Allaband C, Din M, Tiu M, Zayed A, Rahman G, Siguenza N",
+  "date": "2026-12-15",
+  "url": "https://doi.org/10.1038/s41467-026-80031-8",
+  "grade": "high",
+  "takeaway": "小鼠肠道10个月、3100余株E. coli重分离：本源菌株的core genome、质粒和噬菌体防御系统更稳定。",
+  "reason": "可借鉴：肠道内菌株与质粒的纵向轨迹，以及早期适应由MGE相关基因含量变化主导；但样本是小鼠，只有两个菌株。",
+  "run_date": "2026-12-16"
+ },
+ {
+  "source": "Genome Biol",
+  "doi": "10.1186/s13059-026-04334-1",
+  "title": "DecoDiPhy: deconvolving phylogenetic distance mixtures",
+  "authors": "Arasti S, Şapcı A, Rachtman E, El-Kebir M, Mirarab S",
+  "date": "2026-12-15",
+  "url": "https://doi.org/10.1186/s13059-026-04334-1",
+  "grade": "high",
+  "takeaway": "DecoDiPhy 用混合样本到参考基因组的距离，把过度分散的 per-read 系统发育定位合并成少量带丰度的分支特征。",
+  "reason": "处理亲缘相关参考上短读长信号有限的归属问题，思路可迁移到质粒参考集的 read 归属与丰度估计。",
+  "run_date": "2026-12-16"
+ },
+ {
+  "source": "Nat Ecol Evol",
+  "doi": "10.1038/s41559-026-03253-5",
+  "title": "Starship transposons are natural vectors of fungal horizontal gene transfer",
+  "authors": "Urquhart A, O’Donnell S, Gluck-Thaler E, Vogan A",
+  "date": "2026-12-15",
+  "url": "https://doi.org/10.1038/s41559-026-03253-5",
+  "grade": "high",
+  "takeaway": "Starship 巨型转座子携带数十个货物基因，经 tyrosine recombinase captain 介导在真菌属间发生 HGT；Paecilomyces 中 18–33% 的 Starship 有水平转移证据。",
+  "reason": "对象是真菌，但属于带货物的模块化 MGE 与 HGT 进化，可与质粒/ICE 对照；不直接命中主线。",
+  "run_date": "2026-12-16"
+ },
+ {
+  "source": "Nat Commun",
+  "doi": "10.1038/s41467-026-80484-x",
+  "title": "Phage-mediated horizontal transfer of multidrug resistance islands in the human gut microbiome",
+  "authors": "He L, Zhang W, Wang C, Zou Q, Wang Y",
+  "date": "2026-12-15",
+  "url": "https://doi.org/10.1038/s41467-026-80484-x",
+  "grade": "high",
+  "takeaway": "暂无摘要，按标题判断：人类肠道微生物组中噬菌体介导的多重耐药岛（MDR islands）水平转移。",
+  "reason": "涉及肠道 MGE/HGT 与噬菌体介导的耐药货物流动，与主线 4、5 相关；无摘要故不判 Core，需读全文确认。",
+  "run_date": "2026-12-16"
+ },
+ {
+  "source": "bioRxiv",
+  "doi": "10.64898/2026.12.13.773593",
+  "title": "Complete single-cell multiomics spanning the microbial tree of life",
+  "authors": "Sgrizzi, S. R.; Li, D.; Frates, E.; Zumelzu-Castillo, N.; Jessen, G.; Marlow, J.; Henriksen, J.; Ryon, K. A.; Tierney, B. T.; Srivatsan, S. R.",
+  "date": "2026-12-15",
+  "version": "1",
+  "category": "genomics",
+  "published_doi": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773593",
+  "grade": "high",
+  "takeaway": "Capsule单细胞方法回收高完整度基因组，并在细胞内解析phage感染、CRISPR记录及群落成员间共享质粒",
+  "reason": "单细胞连接质粒/噬菌体与宿主属主线3方法，可迁移；但样本为环境，质粒分析仅为部分内容，故判High。",
+  "run_date": "2026-12-16"
  }
 ]

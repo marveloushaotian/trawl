@@ -5,6 +5,55 @@
     <link>https://github.com/marveloushaotian/trawl</link>
     <description>New papers on plasmids, phages and mobile genetic elements, screened daily</description>
     <item>
+      <title>[High] A novel virus lineage is abundant in viromes from Dehalococcoides -containing mixed cultures</title>
+      <link>https://doi.org/10.1128/aem.01792-26</link>
+      <guid isPermaLink="false">https://doi.org/10.1128/aem.01792-26</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Dehalococcoides 的 IME1 整合型可移动元件（21 个）可能是新型丝状 dsDNA 出芽病毒谱系，介于 IME 与病毒之间&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 模糊 MGE 与噬菌体边界的案例（整合/可移动元件 vs 病毒），可借鉴于 MGE 分类；但环境培养物，非人类肠道。&lt;/p&gt;&lt;p&gt;Appl Environ Microbiol · 2026-12-15 · Nesbø C, Morson N, Molenda O, Lomheim L, Lossouarn J, Maxwell K&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Plasmid competition: an overlooked driver of plasmid ecology and evolution</title>
+      <link>https://doi.org/10.1099/mic.0.001809</link>
+      <guid isPermaLink="false">https://doi.org/10.1099/mic.0.001809</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 综述质粒间竞争（fertility inhibition、R-M、type IV CRISPR）并分析19,317个质粒，提出质粒上隐藏大量竞争系统。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 属质粒生态与进化综述及质粒上防御系统，可借鉴于质粒共现、维持与传播分析；非直接命中宏基因组主线。&lt;/p&gt;&lt;p&gt;Microbiology (Reading) · 2026-12-15 · Ares-Arroyo M, Benz F&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Genomic stability shapes fate of native and non-native E. coli in the gut microbiome</title>
+      <link>https://doi.org/10.1038/s41467-026-80031-8</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80031-8</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 小鼠肠道10个月、3100余株E. coli重分离：本源菌株的core genome、质粒和噬菌体防御系统更稳定。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 可借鉴：肠道内菌株与质粒的纵向轨迹，以及早期适应由MGE相关基因含量变化主导；但样本是小鼠，只有两个菌株。&lt;/p&gt;&lt;p&gt;Nat Commun · 2026-12-15 · Allaband C, Din M, Tiu M, Zayed A, Rahman G, Siguenza N&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] DecoDiPhy: deconvolving phylogenetic distance mixtures</title>
+      <link>https://doi.org/10.1186/s13059-026-04334-1</link>
+      <guid isPermaLink="false">https://doi.org/10.1186/s13059-026-04334-1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; DecoDiPhy 用混合样本到参考基因组的距离，把过度分散的 per-read 系统发育定位合并成少量带丰度的分支特征。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 处理亲缘相关参考上短读长信号有限的归属问题，思路可迁移到质粒参考集的 read 归属与丰度估计。&lt;/p&gt;&lt;p&gt;Genome Biol · 2026-12-15 · Arasti S, Şapcı A, Rachtman E, El-Kebir M, Mirarab S&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Starship transposons are natural vectors of fungal horizontal gene transfer</title>
+      <link>https://doi.org/10.1038/s41559-026-03253-5</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41559-026-03253-5</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Starship 巨型转座子携带数十个货物基因，经 tyrosine recombinase captain 介导在真菌属间发生 HGT；Paecilomyces 中 18–33% 的 Starship 有水平转移证据。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 对象是真菌，但属于带货物的模块化 MGE 与 HGT 进化，可与质粒/ICE 对照；不直接命中主线。&lt;/p&gt;&lt;p&gt;Nat Ecol Evol · 2026-12-15 · Urquhart A, O’Donnell S, Gluck-Thaler E, Vogan A&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Phage-mediated horizontal transfer of multidrug resistance islands in the human gut microbiome</title>
+      <link>https://doi.org/10.1038/s41467-026-80484-x</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80484-x</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 暂无摘要，按标题判断：人类肠道微生物组中噬菌体介导的多重耐药岛（MDR islands）水平转移。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 涉及肠道 MGE/HGT 与噬菌体介导的耐药货物流动，与主线 4、5 相关；无摘要故不判 Core，需读全文确认。&lt;/p&gt;&lt;p&gt;Nat Commun · 2026-12-15 · He L, Zhang W, Wang C, Zou Q, Wang Y&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Complete single-cell multiomics spanning the microbial tree of life</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.13.773593</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.13.773593</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Capsule单细胞方法回收高完整度基因组，并在细胞内解析phage感染、CRISPR记录及群落成员间共享质粒&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 单细胞连接质粒/噬菌体与宿主属主线3方法，可迁移；但样本为环境，质粒分析仅为部分内容，故判High。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-15 · Sgrizzi, S. R.; Li, D.; Frates, E.; Zumelzu-Castillo, N.; Jessen, G.; Marlow, J.; Henriksen, J.; Ryon, K. A.; Tierney, B. T.; Srivatsan, S. R.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>[Core] PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data</title>
       <link>https://www.biorxiv.org/content/10.64898/2026.12.10.773082</link>
       <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.10.773082</guid>
@@ -241,27 +290,6 @@
       <guid isPermaLink="false">https://doi.org/10.1002/advs.79105</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0200</pubDate>
       <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 309 个土壤宏基因组中，IS 和质粒主导 mobilome，ARG 多样性与跨站点传播潜力均高于其他 MGE。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 跨 MGE 类型比较 ARG 载体贡献，可迁移到肠道 mobilome/resistome 分析；但样本为土壤、描述性较强。&lt;/p&gt;&lt;p&gt;Adv Sci · 2026-12-03 · Wen P, Feng S, Xiong T, Rao J, Wang X, Chao S&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Prophage induction states drive structural and synergistic outcomes in marine bacterial biofilms</title>
-      <link>https://doi.org/10.1128/msystems.00822-26</link>
-      <guid isPermaLink="false">https://doi.org/10.1128/msystems.00822-26</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 宿主质粒基因型决定两种异免疫原噬菌体处于高/低诱导态，进而塑造 biofilm 结构与竞争结果，共培养出现共存与协同增强。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 质粒基因型调控 prophage 诱导，属质粒–噬菌体联合生态的实验证据；湿实验、海洋体系，但结论可推广。&lt;/p&gt;&lt;p&gt;mSystems · 2026-12-01 · Tuttle M, Steinbach G, Goel T, Weitz J, Buchan A&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Aztreonam–Avibactam-Resistant NDM-5 Escherichia coli ST617 High-Risk Clone: Clinical Implications—Genomics</title>
-      <link>https://doi.org/10.3390/antibiotics15121208</link>
-      <guid isPermaLink="false">https://doi.org/10.3390/antibiotics15121208</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 4 株近同源 E. coli ST617（1–6 SNPs）中，同一 replicon 以游离质粒、多 replicon 共整合体或染色体整合串联结构出现，提示 IS6/IS26 介导重组。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 虽是临床分离株，但用 HiFi 长读长分析了 IS26 模块与质粒骨架的重组和共整合，可作 MGE 可塑性的参考案例。&lt;/p&gt;&lt;p&gt;Antibiotics · 2026-12-01 · Gona F, Tempesta A, Boscarelli L, Grassi P, Manuele R, Montineri A&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] The mcr-1-bearing IncI2 plasmid promotes persistence of MDR IncFII plasmids through PcnR-mediated cross-plasmid copy-number regulation.</title>
-      <link>https://doi.org/10.1038/s41467-026-79079-3</link>
-      <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-79079-3</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; IncI2 质粒编码的 PcnR 通过 repA tap 反义 RNA 样元件跨质粒调控 IncFII 拷贝数，促进共存质粒的持续存在。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 属质粒维持与拷贝数理论/实验研究，可迁移：质粒共存与互作可解释宏基因组中共现模式及 read 归属。&lt;/p&gt;&lt;p&gt;Nat Commun · 2026-10-31 · He K, Bai Y, Cui J, Dong Y, Xing S, Wei Z&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
