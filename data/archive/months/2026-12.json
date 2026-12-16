@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-16"
+   "2026-12-17"
   ]
  ],
  "items": [
@@ -537,6 +537,30 @@
    "takeaway": "Starship 巨型转座子携带数十个货物基因，经 tyrosine recombinase captain 介导在真菌属间发生 HGT；Paecilomyces 中 18–33% 的 Starship 有水平转移证据。",
    "reason": "对象是真菌，但属于带货物的模块化 MGE 与 HGT 进化，可与质粒/ICE 对照；不直接命中主线。",
    "run_date": "2026-12-16"
+  },
+  {
+   "source": "Nat Commun",
+   "doi": "10.1038/s41467-026-79867-x",
+   "title": "Prokaryotic insertion sequences of Earth’s biomes",
+   "authors": "Plewka J, Bouderka F, Bornemann T, Pfundner A, Soares A, Schulz F",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1038/s41467-026-79867-x",
+   "grade": "high",
+   "takeaway": "筛查10,740个宏基因组，构建410万条IS的PAIS图谱，IS携带货物基因并介导HGT。",
+   "reason": "大规模 MGE（IS）资源及生态分析，命中主线4的MGE边界；方法可迁移到质粒/mobilome检出，但非质粒专属。",
+   "run_date": "2026-12-17"
+  },
+  {
+   "source": "Commun Biol",
+   "doi": "10.1038/s42003-026-11288-4",
+   "title": "Systematic screening of barriers to horizontal gene transfer identifies clustering into transfer islands in MRSA",
+   "authors": "Wildfire J, Maree M, Mallinson S, Witney A, Knight G, Lindsay J",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1038/s42003-026-11288-4",
+   "grade": "high",
+   "takeaway": "转座子突变库筛选发现 MRSA 中限制噬菌体介导转导和质粒转移的 SauTI 岛，含 Wadjet 样 SMC2–Cbf1 模块。",
+   "reason": "宿主染色体防御位点约束 HGT 与质粒转移（主线6），属噬菌体–质粒互作实验，但仅限单一物种。",
+   "run_date": "2026-12-17"
   }
  ]
 }

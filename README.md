@@ -1,6 +1,15 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-16 06:11. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-17 00:31. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-17 (Thu)
+
+Screened 345 · selected 2
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Systematic screening of barriers to horizontal gene transfer identifies clustering into transfer islands in MRSA](https://doi.org/10.1038/s42003-026-11288-4) — Wildfire J et al. | Commun Biol | 2026-12-16 | 转座子突变库筛选发现 MRSA 中限制噬菌体介导转导和质粒转移的 SauTI 岛，含 Wadjet 样 SMC2–Cbf1 模块。 | 宿主染色体防御位点约束 HGT 与质粒转移（主线6），属噬菌体–质粒互作实验，但仅限单一物种。 |
+| High | [Prokaryotic insertion sequences of Earth’s biomes](https://doi.org/10.1038/s41467-026-79867-x) — Plewka J et al. | Nat Commun | 2026-12-16 | 筛查10,740个宏基因组，构建410万条IS的PAIS图谱，IS携带货物基因并介导HGT。 | 大规模 MGE（IS）资源及生态分析，命中主线4的MGE边界；方法可迁移到质粒/mobilome检出，但非质粒专属。 |
 
 ## 2026-12-16 (Wed)
 
@@ -128,16 +137,6 @@ Screened 294 · selected 2
 |---|---|---|---|---|---|
 | **Core** | [Conjugation machinery divergence defines F-like plasmid species](https://www.biorxiv.org/content/10.64898/2026.12.02.770823) — Matlock, W. et al. | bioRxiv | 2026-12-03 | F-like 质粒 T4SSF 接合机器分化（含 TraN 变体）划定质粒“物种”及基因交换边界，限制宿主范围。 | 命中主线 4、6：质粒分类/进化与宿主范围；可借鉴 TraN 作为质粒聚类与宿主预测特征。 |
 | High | [Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery](https://www.medrxiv.org/content/10.64898/2026.12.02.26369364) — Gounot, J.-S. E. E. et al. | medRxiv | 2026-12-03 | 约800份纵向粪便宏基因组揭示CPE清除伴随微生物组恢复的多状态轨迹网络，仅稳定终态清除率高。 | 不涉及质粒；可借鉴其纵向宏基因组状态转移/轨迹网络建模，用于个体内耐药组与菌群动态分析。 |
-
-## 2026-12-03 (Thu)
-
-Screened 459 · selected 3
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Unveiling Plasmids and Insertion Sequences as Dominant Mediators of Soil Antibiotic Resistomes](https://doi.org/10.1002/advs.79105) — Wen P et al. | Adv Sci | 2026-12-03 | 309 个土壤宏基因组中，IS 和质粒主导 mobilome，ARG 多样性与跨站点传播潜力均高于其他 MGE。 | 跨 MGE 类型比较 ARG 载体贡献，可迁移到肠道 mobilome/resistome 分析；但样本为土壤、描述性较强。 |
-| High | [DNA-damaging bacteriocins from human gut Escherichia coli trigger prophage induction and promote lysogeny](https://doi.org/10.1371/journal.pbio.3003844) — Henrot C et al. | PLoS Biol | 2026-12-02 | 肠道 E. coli 的 DNA-damaging bacteriocin（colicin）可诱导多种温和噬菌体 prophage 并促进新 lysogen 形成，小鼠中两群体共存。 | 人类肠道噬菌体生态：prophage 诱导的触发因子；可借鉴于解释肠道 lysogeny 动态与 MGE 水平传播，非质粒主线。 |
-| High | [Do plasmid-dependent phages promote the survival of costly plasmids?](https://doi.org/10.1128/msystems.01292-26) — Yuly J et al. | mSystems | 2026-12-02 | Population models 显示 plasmid-dependent phages 可压低高代价质粒丰度、抵消群体层面代价，延长其存续。 | 命中质粒维持理论与噬菌体–质粒相互作用（质粒悖论），模型思路可迁移到质粒–噬菌体共变分析。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 

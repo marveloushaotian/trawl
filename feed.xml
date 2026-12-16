@@ -5,6 +5,20 @@
     <link>https://github.com/marveloushaotian/trawl</link>
     <description>New papers on plasmids, phages and mobile genetic elements, screened daily</description>
     <item>
+      <title>[High] Prokaryotic insertion sequences of Earth’s biomes</title>
+      <link>https://doi.org/10.1038/s41467-026-79867-x</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-79867-x</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 筛查10,740个宏基因组，构建410万条IS的PAIS图谱，IS携带货物基因并介导HGT。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 大规模 MGE（IS）资源及生态分析，命中主线4的MGE边界；方法可迁移到质粒/mobilome检出，但非质粒专属。&lt;/p&gt;&lt;p&gt;Nat Commun · 2026-12-16 · Plewka J, Bouderka F, Bornemann T, Pfundner A, Soares A, Schulz F&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Systematic screening of barriers to horizontal gene transfer identifies clustering into transfer islands in MRSA</title>
+      <link>https://doi.org/10.1038/s42003-026-11288-4</link>
+      <guid isPermaLink="false">https://doi.org/10.1038/s42003-026-11288-4</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 转座子突变库筛选发现 MRSA 中限制噬菌体介导转导和质粒转移的 SauTI 岛，含 Wadjet 样 SMC2–Cbf1 模块。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 宿主染色体防御位点约束 HGT 与质粒转移（主线6），属噬菌体–质粒互作实验，但仅限单一物种。&lt;/p&gt;&lt;p&gt;Commun Biol · 2026-12-16 · Wildfire J, Maree M, Mallinson S, Witney A, Knight G, Lindsay J&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>[High] A novel virus lineage is abundant in viromes from Dehalococcoides -containing mixed cultures</title>
       <link>https://doi.org/10.1128/aem.01792-26</link>
       <guid isPermaLink="false">https://doi.org/10.1128/aem.01792-26</guid>
@@ -269,27 +283,6 @@
       <guid isPermaLink="false">https://www.medrxiv.org/content/10.64898/2026.12.02.26369364</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0200</pubDate>
       <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 约800份纵向粪便宏基因组揭示CPE清除伴随微生物组恢复的多状态轨迹网络，仅稳定终态清除率高。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 不涉及质粒；可借鉴其纵向宏基因组状态转移/轨迹网络建模，用于个体内耐药组与菌群动态分析。&lt;/p&gt;&lt;p&gt;medRxiv · 2026-12-03 · Gounot, J.-S. E. E.; On, Y. Y.; Pohan, C.; Tin, J. Y.; Jaffar, F. B. M.; Chua, J. Y.; Lim, A. Y.; Loy, S. Q. D.; Koh, V.; Lye, D. C.; Ng, O. T.; Marimuthu, K.; Nagarajan, N.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Do plasmid-dependent phages promote the survival of costly plasmids?</title>
-      <link>https://doi.org/10.1128/msystems.01292-26</link>
-      <guid isPermaLink="false">https://doi.org/10.1128/msystems.01292-26</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Population models 显示 plasmid-dependent phages 可压低高代价质粒丰度、抵消群体层面代价，延长其存续。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 命中质粒维持理论与噬菌体–质粒相互作用（质粒悖论），模型思路可迁移到质粒–噬菌体共变分析。&lt;/p&gt;&lt;p&gt;mSystems · 2026-12-02 · Yuly J, Avallone M, Abad L, Wingreen N&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] DNA-damaging bacteriocins from human gut Escherichia coli trigger prophage induction and promote lysogeny</title>
-      <link>https://doi.org/10.1371/journal.pbio.3003844</link>
-      <guid isPermaLink="false">https://doi.org/10.1371/journal.pbio.3003844</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 肠道 E. coli 的 DNA-damaging bacteriocin（colicin）可诱导多种温和噬菌体 prophage 并促进新 lysogen 形成，小鼠中两群体共存。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 人类肠道噬菌体生态：prophage 诱导的触发因子；可借鉴于解释肠道 lysogeny 动态与 MGE 水平传播，非质粒主线。&lt;/p&gt;&lt;p&gt;PLoS Biol · 2026-12-02 · Henrot C, Debarbieux L, Petit M&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Unveiling Plasmids and Insertion Sequences as Dominant Mediators of Soil Antibiotic Resistomes</title>
-      <link>https://doi.org/10.1002/advs.79105</link>
-      <guid isPermaLink="false">https://doi.org/10.1002/advs.79105</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 309 个土壤宏基因组中，IS 和质粒主导 mobilome，ARG 多样性与跨站点传播潜力均高于其他 MGE。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 跨 MGE 类型比较 ARG 载体贡献，可迁移到肠道 mobilome/resistome 分析；但样本为土壤、描述性较强。&lt;/p&gt;&lt;p&gt;Adv Sci · 2026-12-03 · Wen P, Feng S, Xiong T, Rao J, Wang X, Chao S&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
