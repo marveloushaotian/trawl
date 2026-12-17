@@ -1,6 +1,18 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-17 00:31. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-18 00:48. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-18 (Fri)
+
+Screened 264 · selected 5
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| **Core** | [Large-scale single-cell long-read genomics enables high-resolution microbiome profiling.](https://doi.org/10.1038/s41592-026-03360-y) — Li M et al. | Nat Methods | 2026-12-16 | CAP-seq 单细胞长读长测序构建约 54,000 个单细胞基因组图谱，揭示 pBI143 质粒的新宿主关联及个体内四个共存变体。 | 命中主线 3：单细胞法做质粒–宿主连接，含抗生素/移植下的动态；可借鉴于验证宿主预测。 |
+| High | [Sleep deprivation promotes plasmid conjugation via microbiota-derived skatole.](https://doi.org/10.1016/j.celrep.2026.118451) — Sun J et al. | Cell Rep | 2026-12-17 | 睡眠剥夺通过菌群来源的 skatole 提高小鼠肠道中耐药质粒的 conjugation 转移，靶点为 AstA。 | 属肠道中接合转移动力学与宿主/代谢物驱动因素，是质粒传播生态的 HGT 研究；为小鼠湿实验，只可作背景借鉴。 |
+| High | [Gut viral signatures are associated with metabolic phenotypes and weight-loss outcomes after Roux-en-Y gastric bypass.](https://doi.org/10.1016/j.gutmic.2026.100024) — Bak EG et al. | Gut Microbiol | 2026-12-01 | RYGB 后人肠道 virome 个体化且持续存在，群体层面无明显漂移；术前病毒基因组与减重结局相关。 | 人肠道噬菌体纵向动态与病毒–原核共变分析可借鉴；但是肥胖手术队列，非质粒、非婴儿，故不到 Core。 |
+| High | [The P1-like phage P1gmyPossum carries a CapRel M114 antiphage defense system](https://doi.org/10.1128/spectrum.01952-26) — Abdullah M et al. | Microbiol Spectr | 2026-12-17 | P1-like phage-plasmid P1gmyPossum 携带 CapRel M114 抗噬菌体防御系统，触发因子不同于 CapRel SJ46。 | 防御系统位于 phage-plasmid 上，属 MGE 载体防御与 phage-plasmid 边界；湿实验，仅作背景参考。 |
+| High | [Comparative Genomics of the Core Type III Secretion System Locus, Extended T3SS Region, and Pathogenicity Islands in Enteropathogenic Providencia alcalifaciens and P. rustigianii](https://www.biorxiv.org/content/10.64898/2026.12.15.774413) — Albert, M. J. et al. | bioRxiv | 2026-12-16 | 12个Providencia致病质粒的T3SS与PAI比较：PAI边界可变、GC偏低，提示种间质粒交换。 | 分析质粒携带PAI的模块边界、MGE侧翼与种间交换，涉及货物模块进化；样本仅12条，价值有限。 |
 
 ## 2026-12-17 (Thu)
 
@@ -128,15 +140,6 @@ Screened 69 · selected 3
 Screened 144 · selected 0
 
 No matching papers.
-
-## 2026-12-04 (Fri)
-
-Screened 294 · selected 2
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| **Core** | [Conjugation machinery divergence defines F-like plasmid species](https://www.biorxiv.org/content/10.64898/2026.12.02.770823) — Matlock, W. et al. | bioRxiv | 2026-12-03 | F-like 质粒 T4SSF 接合机器分化（含 TraN 变体）划定质粒“物种”及基因交换边界，限制宿主范围。 | 命中主线 4、6：质粒分类/进化与宿主范围；可借鉴 TraN 作为质粒聚类与宿主预测特征。 |
-| High | [Successive and transient states with unique microbial and host signatures underlie CPE decolonization and global gut microbiome recovery](https://www.medrxiv.org/content/10.64898/2026.12.02.26369364) — Gounot, J.-S. E. E. et al. | medRxiv | 2026-12-03 | 约800份纵向粪便宏基因组揭示CPE清除伴随微生物组恢复的多状态轨迹网络，仅稳定终态清除率高。 | 不涉及质粒；可借鉴其纵向宏基因组状态转移/轨迹网络建模，用于个体内耐药组与菌群动态分析。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
