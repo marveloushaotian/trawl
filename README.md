@@ -1,6 +1,17 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-18 00:48. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-19 02:27. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-19 (Sat)
+
+Screened 330 · selected 4
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Manipulation of evolving early-life gut phageome against pediatric diseases.](https://doi.org/10.1097/cm9.0000000000004354) — Zhou M et al. | Chin Med J (Engl) | 2026-12-17 | 综述：早期生命肠道 phageome 由不稳定动态走向稳定、个体化群落，受母体传递、分娩方式、饮食等驱动。 | 属主线5的早期生命肠道 virome 纵向动态综述，可作背景参考，但偏临床与治疗，未涉及质粒。 |
+| High | [Long-read characterisation of carbapenemase-encoding plasmids in carbapenem-resistant Klebsiella pneumoniae from Cape Town hospitals](https://doi.org/10.3389/fmicb.2026.1996016) — Cave R et al. | Front Microbiol | 2026-12-18 | 24株CRKP长读长测序：近乎相同的ColKP3/IncX3、pOXA-48质粒跨不同ST谱系共享，同replicon质粒结构各异 | 分析了质粒跨宿主克隆背景的传播与多replicon质粒结构，可借鉴replicon分型与read归属问题；样本量小。 |
+| High | [Plasmid-dependent phage effectively suppress pathogenic bacteria and antibiotic resistance plasmids in the chicken gut microbiome](https://doi.org/10.1093/ismejo/wrag320) — Li J et al. | ISME J | 2026-12-17 | PDP（PRD1）在鸡肠道中将沙门氏菌和 RP4 质粒抑制到检测限以下，并阻止其传给 E. coli。 | 属噬菌体–质粒相互作用实验研究（湿实验也算 High），可为质粒–噬菌体联合生态提供参考。 |
+| High | [A Shiga toxin-encoding prophage interferes with the induction of co-hosted prophages](https://doi.org/10.1038/s41467-026-80418-7) — Hashuel R et al. | Nat Commun | 2026-12-18 | 暂无摘要，按标题判断：产 Shiga 毒素的 prophage 会干扰同宿主其他 prophage 的诱导。 | prophage 间的互作会影响噬菌体生态和 MGE 动态，可借鉴到共宿主 MGE 共变分析；缺摘要，仅凭标题判断。 |
 
 ## 2026-12-18 (Fri)
 
@@ -134,12 +145,6 @@ Screened 69 · selected 3
 | High | [Prophage-membrane vesicle interactions in bacteria: Mechanisms, genetic transfer, biological consequences, and translational opportunities.](https://doi.org/10.1016/j.biotechadv.2026.109127) — Tabassum N et al. | Biotechnol Adv | 2026-12-04 | 综述 prophage 与膜囊泡的交叉：prophage 裂解因子可驱动囊泡形成但非普遍，囊泡介导的遗传转移仅在个别系统被证实。 | 属 prophage/MGE 介导 HGT 机制的综述，可为质粒与噬菌体联合生态中囊泡转移途径提供背景。 |
 | High | [DNA residence time sets an upper size limit for Wadjet plasmid restriction](https://doi.org/10.1038/s41467-026-80070-1) — Liu H et al. | Nat Commun | 2026-12-05 | Wadjet 的 DNA residence time 决定其可限制的质粒大小上限；超活性变体可切除 >150 kb 质粒。 | 防御系统与质粒大小、维持（TA 系统）相互作用，涉及质粒逃逸限制；属质粒–宿主防御互作，可借鉴解释大质粒分布。 |
 | High | [High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.](https://www.biorxiv.org/content/10.64898/2026.12.03.770804) — Nenninger, A. et al. | bioRxiv | 2026-12-04 | 防御质粒的 RM 系统会阻碍 entry exclusion 建立，引发 lethal zygosis，成本高且可变，解释防御系统的稀疏分布。 | 质粒–防御系统互作与接合代价的实验加模型研究，可迁移到质粒维持与宿主约束；非宏基因组，故判 High。 |
-
-## 2026-12-05 (Sat)
-
-Screened 144 · selected 0
-
-No matching papers.
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
