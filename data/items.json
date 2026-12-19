@@ -1035,5 +1035,48 @@
   "takeaway": "暂无摘要，按标题判断：产 Shiga 毒素的 prophage 会干扰同宿主其他 prophage 的诱导。",
   "reason": "prophage 间的互作会影响噬菌体生态和 MGE 动态，可借鉴到共宿主 MGE 共变分析；缺摘要，仅凭标题判断。",
   "run_date": "2026-12-19"
+ },
+ {
+  "source": "Int J Food Microbiol",
+  "pmid": "43211398",
+  "doi": "10.1016/j.ijfoodmicro.2026.112188",
+  "title": "Integron architecture and the divergent fates of resistance determinants in Salmonella Infantis carrying the pESI megaplasmid.",
+  "authors": "Cheng DW",
+  "date": "2026-12-17",
+  "url": "https://doi.org/10.1016/j.ijfoodmicro.2026.112188",
+  "grade": "high",
+  "takeaway": "pESI 巨型质粒的 class 1 整合子区稳定保留，class 2 区逐步丢失，blaCTX-M-65 属易丢失的模块。",
+  "reason": "分析了单一质粒内部耐药模块的差异化命运，以及与染色体和 prophage 的共遗传；可借鉴到质粒的骨架/货物模块化分析。",
+  "run_date": "2026-12-20"
+ },
+ {
+  "source": "bioRxiv",
+  "doi": "10.64898/2026.12.17.774924",
+  "title": "PRIoriT: Revealing the Origins of Transfer Across the Prokaryotic Tree of Life",
+  "authors": "Ben-Shir, O.; Burstein, D.",
+  "date": "2026-12-18",
+  "version": "1",
+  "category": "microbiology",
+  "published_doi": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774924",
+  "grade": "core",
+  "takeaway": "PRIoriT 用机器学习预测 oriT，使 IMG/PR 质粒中已注释 oriT 增加约十倍，并发现新的 relaxase 与 hijacker 质粒。",
+  "reason": "命中质粒分型/移动性注释（主线3、4）；可补充 MOB 分型，并用于评估宏基因组质粒的转移潜力。",
+  "run_date": "2026-12-20"
+ },
+ {
+  "source": "medRxiv",
+  "doi": "10.64898/2026.12.17.26370741",
+  "title": "Shigellosis caused by Shigella flexneri differs by phylogroup and is associated with pINV instability",
+  "authors": "Chong, C. E.; Bengtsson, R. J.; De Silva, P. M.; Xiong, X.; Tennant, S. M.; Kotloff, K. L.; GEMS Consortium,  ; Ingle, D. J.; Hawkey, J.; Baker, K. S.",
+  "date": "2026-12-18",
+  "version": "1",
+  "category": "infectious diseases",
+  "published_doi": "",
+  "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370741",
+  "grade": "high",
+  "takeaway": "629株 S. flexneri 的 bGWAS 发现339个疾病相关变异，在毒力质粒 pINV 上富集9倍，Phylogroup 1 的 pINV 不稳定与无症状携带相关。",
+  "reason": "质粒稳定性影响宿主表型的案例，可借鉴 bGWAS 思路做质粒变异–临床关联；但对象是单一病原菌。",
+  "run_date": "2026-12-20"
  }
 ]

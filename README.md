@@ -1,6 +1,16 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-19 02:27. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-20 01:01. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-20 (Sun)
+
+Screened 97 · selected 3
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| **Core** | [PRIoriT: Revealing the Origins of Transfer Across the Prokaryotic Tree of Life](https://www.biorxiv.org/content/10.64898/2026.12.17.774924) — Ben-Shir, O. et al. | bioRxiv | 2026-12-18 | PRIoriT 用机器学习预测 oriT，使 IMG/PR 质粒中已注释 oriT 增加约十倍，并发现新的 relaxase 与 hijacker 质粒。 | 命中质粒分型/移动性注释（主线3、4）；可补充 MOB 分型，并用于评估宏基因组质粒的转移潜力。 |
+| High | [Integron architecture and the divergent fates of resistance determinants in Salmonella Infantis carrying the pESI megaplasmid.](https://doi.org/10.1016/j.ijfoodmicro.2026.112188) — Cheng DW | Int J Food Microbiol | 2026-12-17 | pESI 巨型质粒的 class 1 整合子区稳定保留，class 2 区逐步丢失，blaCTX-M-65 属易丢失的模块。 | 分析了单一质粒内部耐药模块的差异化命运，以及与染色体和 prophage 的共遗传；可借鉴到质粒的骨架/货物模块化分析。 |
+| High | [Shigellosis caused by Shigella flexneri differs by phylogroup and is associated with pINV instability](https://www.medrxiv.org/content/10.64898/2026.12.17.26370741) — Chong, C. E. et al. | medRxiv | 2026-12-18 | 629株 S. flexneri 的 bGWAS 发现339个疾病相关变异，在毒力质粒 pINV 上富集9倍，Phylogroup 1 的 pINV 不稳定与无症状携带相关。 | 质粒稳定性影响宿主表型的案例，可借鉴 bGWAS 思路做质粒变异–临床关联；但对象是单一病原菌。 |
 
 ## 2026-12-19 (Sat)
 
@@ -135,16 +145,6 @@ Screened 123 · selected 3
 Screened 151 · selected 0
 
 No matching papers.
-
-## 2026-12-06 (Sun)
-
-Screened 69 · selected 3
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Prophage-membrane vesicle interactions in bacteria: Mechanisms, genetic transfer, biological consequences, and translational opportunities.](https://doi.org/10.1016/j.biotechadv.2026.109127) — Tabassum N et al. | Biotechnol Adv | 2026-12-04 | 综述 prophage 与膜囊泡的交叉：prophage 裂解因子可驱动囊泡形成但非普遍，囊泡介导的遗传转移仅在个别系统被证实。 | 属 prophage/MGE 介导 HGT 机制的综述，可为质粒与噬菌体联合生态中囊泡转移途径提供背景。 |
-| High | [DNA residence time sets an upper size limit for Wadjet plasmid restriction](https://doi.org/10.1038/s41467-026-80070-1) — Liu H et al. | Nat Commun | 2026-12-05 | Wadjet 的 DNA residence time 决定其可限制的质粒大小上限；超活性变体可切除 >150 kb 质粒。 | 防御系统与质粒大小、维持（TA 系统）相互作用，涉及质粒逃逸限制；属质粒–宿主防御互作，可借鉴解释大质粒分布。 |
-| High | [High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.](https://www.biorxiv.org/content/10.64898/2026.12.03.770804) — Nenninger, A. et al. | bioRxiv | 2026-12-04 | 防御质粒的 RM 系统会阻碍 entry exclusion 建立，引发 lethal zygosis，成本高且可变，解释防御系统的稀疏分布。 | 质粒–防御系统互作与接合代价的实验加模型研究，可迁移到质粒维持与宿主约束；非宏基因组，故判 High。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
