@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-20"
+   "2026-12-21"
   ]
  ],
  "items": [
@@ -719,6 +719,21 @@
    "takeaway": "629株 S. flexneri 的 bGWAS 发现339个疾病相关变异，在毒力质粒 pINV 上富集9倍，Phylogroup 1 的 pINV 不稳定与无症状携带相关。",
    "reason": "质粒稳定性影响宿主表型的案例，可借鉴 bGWAS 思路做质粒变异–临床关联；但对象是单一病原菌。",
    "run_date": "2026-12-20"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.14.773100",
+   "title": "A Scalable, Gene-Centric Framework for Tracking blaKPC Dissemination",
+   "authors": "Docherty-Kenny, M.; Roughan, M.; Williams, O.; Llamas, B.; Sheppard, A. E.",
+   "date": "2026-12-20",
+   "version": "1",
+   "category": "genomics",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773100",
+   "grade": "high",
+   "takeaway": "以 blaKPC 基因及 Tn4401 侧翼上下文为遗传单位，度量分离株间进化距离，追踪跨质粒、跨物种的基因传播。",
+   "reason": "基因中心的 MGE 追踪思路可迁移到质粒骨架与货物模块的流动分析；基于分离株，故不判 core。",
+   "run_date": "2026-12-21"
   }
  ]
 }

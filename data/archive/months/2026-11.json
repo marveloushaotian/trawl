@@ -401,6 +401,19 @@
    "run_date": "2026-11-22"
   },
   {
+   "source": "Microb Ecol",
+   "pmid": "43216052",
+   "doi": "10.1007/s00248-026-02896-y",
+   "title": "Effect of plasmid-dependent phages on the plasmid load of bacterial communities from domestic and hospital wastewater.",
+   "authors": "Parra B, Arriagada-Moreno V, He Z, Nesme J, Smets BF, Rivera D",
+   "date": "2026-11-20",
+   "url": "https://doi.org/10.1007/s00248-026-02896-y",
+   "grade": "high",
+   "takeaway": "PDP 对废水群落施加质粒层面选择压力，改变 MPF_F/MPF_T 接合质粒类型，但不影响整体群落。",
+   "reason": "属噬菌体–质粒相互作用实验研究，宏基因组追踪接合质粒类型动态，可借鉴到质粒生态分析。",
+   "run_date": "2026-12-21"
+  },
+  {
    "source": "bioRxiv",
    "doi": "10.64898/2026.11.22.768343",
    "title": "Cross-species dissemination of diverse plasmid lineages and mobile resistance modules shapes carbapenemase co-production in Chilean Enterobacterales",

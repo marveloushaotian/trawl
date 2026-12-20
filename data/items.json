@@ -1078,5 +1078,33 @@
   "takeaway": "629株 S. flexneri 的 bGWAS 发现339个疾病相关变异，在毒力质粒 pINV 上富集9倍，Phylogroup 1 的 pINV 不稳定与无症状携带相关。",
   "reason": "质粒稳定性影响宿主表型的案例，可借鉴 bGWAS 思路做质粒变异–临床关联；但对象是单一病原菌。",
   "run_date": "2026-12-20"
+ },
+ {
+  "source": "Microb Ecol",
+  "pmid": "43216052",
+  "doi": "10.1007/s00248-026-02896-y",
+  "title": "Effect of plasmid-dependent phages on the plasmid load of bacterial communities from domestic and hospital wastewater.",
+  "authors": "Parra B, Arriagada-Moreno V, He Z, Nesme J, Smets BF, Rivera D",
+  "date": "2026-11-20",
+  "url": "https://doi.org/10.1007/s00248-026-02896-y",
+  "grade": "high",
+  "takeaway": "PDP 对废水群落施加质粒层面选择压力，改变 MPF_F/MPF_T 接合质粒类型，但不影响整体群落。",
+  "reason": "属噬菌体–质粒相互作用实验研究，宏基因组追踪接合质粒类型动态，可借鉴到质粒生态分析。",
+  "run_date": "2026-12-21"
+ },
+ {
+  "source": "bioRxiv",
+  "doi": "10.64898/2026.12.14.773100",
+  "title": "A Scalable, Gene-Centric Framework for Tracking blaKPC Dissemination",
+  "authors": "Docherty-Kenny, M.; Roughan, M.; Williams, O.; Llamas, B.; Sheppard, A. E.",
+  "date": "2026-12-20",
+  "version": "1",
+  "category": "genomics",
+  "published_doi": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773100",
+  "grade": "high",
+  "takeaway": "以 blaKPC 基因及 Tn4401 侧翼上下文为遗传单位，度量分离株间进化距离，追踪跨质粒、跨物种的基因传播。",
+  "reason": "基因中心的 MGE 追踪思路可迁移到质粒骨架与货物模块的流动分析；基于分离株，故不判 core。",
+  "run_date": "2026-12-21"
  }
 ]

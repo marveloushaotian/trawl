@@ -1,6 +1,15 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-20 01:01. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-21 01:29. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-21 (Mon)
+
+Screened 143 · selected 2
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Effect of plasmid-dependent phages on the plasmid load of bacterial communities from domestic and hospital wastewater.](https://doi.org/10.1007/s00248-026-02896-y) — Parra B et al. | Microb Ecol | 2026-11-20 | PDP 对废水群落施加质粒层面选择压力，改变 MPF_F/MPF_T 接合质粒类型，但不影响整体群落。 | 属噬菌体–质粒相互作用实验研究，宏基因组追踪接合质粒类型动态，可借鉴到质粒生态分析。 |
+| High | [A Scalable, Gene-Centric Framework for Tracking blaKPC Dissemination](https://www.biorxiv.org/content/10.64898/2026.12.14.773100) — Docherty-Kenny, M. et al. | bioRxiv | 2026-12-20 | 以 blaKPC 基因及 Tn4401 侧翼上下文为遗传单位，度量分离株间进化距离，追踪跨质粒、跨物种的基因传播。 | 基因中心的 MGE 追踪思路可迁移到质粒骨架与货物模块的流动分析；基于分离株，故不判 core。 |
 
 ## 2026-12-20 (Sun)
 
@@ -139,12 +148,6 @@ Screened 123 · selected 3
 | High | [Phylogeographic diversity and impact on genome architecture of two integrating conjugative elements in Helicobacter pylori](https://doi.org/10.1038/s42003-026-11399-y) — Gutiérrez-Escobar A et al. | Commun Biol | 2026-12-07 | 1011 株 H. pylori 基因组中两类 ICE 普遍存在，货物基因随群体而异，易截短，ICE 间重组可致基因组重排。 | 属于一般 MGE/ICE 的进化与模块化研究（群体层面的货物、截短、重组），其分析思路可迁移，但对象是单一病原菌。 |
 | High | [Synteny and linkage decay in actinobacteriophage pangenomes.](https://doi.org/10.1093/molbev/msag245) — Fendley JM et al. | Mol Biol Evol | 2026-11-03 | 3,425 个 actinobacteriophage 基因组中 synteny 高度保守，附属基因集中于少数位点，同源重组受基因顺序限制。 | 噬菌体 pangenome 的模块化与重组进化，其 LD 衰减分析可借鉴到质粒骨架/货物模块研究。 |
 | High | [Host physiological permissiveness governs cyanobacteria-enhanced plasmid-mediated transfer of antibiotic resistance gene.](https://doi.org/10.1016/j.watres.2026.127498) — Xu J et al. | Water Res | 2026-12-04 | 蓝藻 Microcystis 增强 RP4 质粒接合转移，E. coli 最高 8.7 倍，P. putida ≤1.3 倍，差异由宿主生理 permissiveness 决定。 | 属群落中接合转移动力学与宿主约束，结论可推广；可借鉴宿主生理状态影响质粒转移的思路，但为湿实验。 |
-
-## 2026-12-07 (Mon)
-
-Screened 151 · selected 0
-
-No matching papers.
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
