@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-21"
+   "2026-12-22"
   ]
  ],
  "items": [
@@ -31,6 +31,19 @@
    "takeaway": "RYGB 后人肠道 virome 个体化且持续存在，群体层面无明显漂移；术前病毒基因组与减重结局相关。",
    "reason": "人肠道噬菌体纵向动态与病毒–原核共变分析可借鉴；但是肥胖手术队列，非质粒、非婴儿，故不到 Core。",
    "run_date": "2026-12-18"
+  },
+  {
+   "source": "Environ Microbiol Rep",
+   "pmid": "43218063",
+   "doi": "10.1111/1758-2229.70499",
+   "title": "Mobile Oxazolidinone Resistance Genes and Putative Phage-Associated ARGs in Integrated Poultry-Fish Farms of Bangladesh.",
+   "authors": "Das S, Kador SM, Chakrovarty T, Islam OK, Islam MT",
+   "date": "2026-12-01",
+   "url": "https://doi.org/10.1111/1758-2229.70499",
+   "grade": "high",
+   "takeaway": "宏基因组重分析显示：VirSorter2 病毒 contig 上的 ARG（5.3%）多为误判，质粒 contig 上占 27.0%。",
+   "reason": "可借鉴：用 VirSorter2、CheckV、geNomad 多工具交叉验证 ARG 的噬菌体/质粒背景；样本为动物与环境，故不判 core。",
+   "run_date": "2026-12-22"
   },
   {
    "source": "mSystems",
@@ -109,6 +122,19 @@
    "takeaway": "309 个土壤宏基因组中，IS 和质粒主导 mobilome，ARG 多样性与跨站点传播潜力均高于其他 MGE。",
    "reason": "跨 MGE 类型比较 ARG 载体贡献，可迁移到肠道 mobilome/resistome 分析；但样本为土壤、描述性较强。",
    "run_date": "2026-12-03"
+  },
+  {
+   "source": "Phys Rev Lett",
+   "pmid": "43218327",
+   "doi": "10.1103/xqzp-wpsm",
+   "title": "Evolutionary Advantage of Diversity-Generating Retroelements Hypermutating System.",
+   "authors": "Régnier L, Amoroso F, Rochette P, Laurenceau R, Bikard D, Cocco S",
+   "date": "2026-12-04",
+   "url": "https://doi.org/10.1103/xqzp-wpsm",
+   "grade": "high",
+   "takeaway": "用双时间尺度理论框架量化 DGR 超突变系统相对常规突变的适应度增益，并解释人肠 Bacteroides 中 DGR 活性模式。",
+   "reason": "DGR 是噬菌体/细菌 MGE 相关的进化机制，肠道噬菌体生态可借鉴；非质粒主线，故为 High。",
+   "run_date": "2026-12-22"
   },
   {
    "source": "bioRxiv",
@@ -734,6 +760,18 @@
    "takeaway": "以 blaKPC 基因及 Tn4401 侧翼上下文为遗传单位，度量分离株间进化距离，追踪跨质粒、跨物种的基因传播。",
    "reason": "基因中心的 MGE 追踪思路可迁移到质粒骨架与货物模块的流动分析；基于分离株，故不判 core。",
    "run_date": "2026-12-21"
+  },
+  {
+   "source": "NPJ Antimicrob Resist",
+   "doi": "10.1038/s44259-026-00311-7",
+   "title": "Plasmid backbone remodeling drives antimicrobial resistance-virulence convergence in Klebsiella pneumoniae",
+   "authors": "Liu M, Lan F, Zhang H, Ding Q, Jin L, Liu S",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1038/s44259-026-00311-7",
+   "grade": "high",
+   "takeaway": "暂无摘要，按标题判断：肺炎克雷伯菌中质粒骨架重塑推动耐药与毒力的融合。",
+   "reason": "涉及质粒骨架与货物模块的重组（主线4），虽以单一病原菌为对象，仍至少为 High；需读全文确认。",
+   "run_date": "2026-12-22"
   }
  ]
 }

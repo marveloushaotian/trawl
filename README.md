@@ -1,6 +1,16 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-21 01:29. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-22 00:25. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-22 (Tue)
+
+Screened 174 · selected 3
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Mobile Oxazolidinone Resistance Genes and Putative Phage-Associated ARGs in Integrated Poultry-Fish Farms of Bangladesh.](https://doi.org/10.1111/1758-2229.70499) — Das S et al. | Environ Microbiol Rep | 2026-12-01 | 宏基因组重分析显示：VirSorter2 病毒 contig 上的 ARG（5.3%）多为误判，质粒 contig 上占 27.0%。 | 可借鉴：用 VirSorter2、CheckV、geNomad 多工具交叉验证 ARG 的噬菌体/质粒背景；样本为动物与环境，故不判 core。 |
+| High | [Plasmid backbone remodeling drives antimicrobial resistance-virulence convergence in Klebsiella pneumoniae](https://doi.org/10.1038/s44259-026-00311-7) — Liu M et al. | NPJ Antimicrob Resist | 2026-12-21 | 暂无摘要，按标题判断：肺炎克雷伯菌中质粒骨架重塑推动耐药与毒力的融合。 | 涉及质粒骨架与货物模块的重组（主线4），虽以单一病原菌为对象，仍至少为 High；需读全文确认。 |
+| High | [Evolutionary Advantage of Diversity-Generating Retroelements Hypermutating System.](https://doi.org/10.1103/xqzp-wpsm) — Régnier L et al. | Phys Rev Lett | 2026-12-04 | 用双时间尺度理论框架量化 DGR 超突变系统相对常规突变的适应度增益，并解释人肠 Bacteroides 中 DGR 活性模式。 | DGR 是噬菌体/细菌 MGE 相关的进化机制，肠道噬菌体生态可借鉴；非质粒主线，故为 High。 |
 
 ## 2026-12-21 (Mon)
 
@@ -138,16 +148,6 @@ Screened 303 · selected 4
 | High | [Conjugation promotes allele segregation in multicopy plasmids](https://doi.org/10.1038/s41467-026-79454-0) — Hartmann L et al. | Nat Commun | 2026-12-08 | Conjugation 通过产生 homoplasmic 受体加速多拷贝质粒 allele segregation，效应随 copy number 与转移频率增大。 | 质粒拷贝数与维持/进化的理论加实验，属 High；可借鉴 heteroplasmy 概念理解宏基因组中质粒变异。 |
 | High | [Multi-Omics Processing Pipeline (MOPP): coverage-guided denoising of microbial metagenomic, metatranscriptomic, and metatranslatomic profiles](https://doi.org/10.1128/msystems.00584-26) — Weng Y et al. | mSystems | 2026-12-08 | MOPP 用匹配宏基因组的 coverage breadth 构建样本特异参考库，减少短 read 的假阳性比对（F1 从 0.02 升至 0.61）。 | 非质粒方法，但 breadth 过滤冗余参考、抑制 read 误归属的思路可迁移到质粒检出与丰度估计。 |
 | High | [Modular organization of anti-defense islands across phages and plasmids](https://doi.org/10.1128/msystems.01435-26) — Yao J et al. | mSystems | 2026-12-08 | 在 87 万 phage 与 70 万 plasmid 基因组中，anti-defense 基因呈多尺度模块化岛结构，两类 MGE 用不同家族。 | 属 MGE 载体上的防御/反防御与模块化进化，可借鉴其基因邻域比较和 guilt-by-embedding 分析质粒货物模块。 |
-
-## 2026-12-08 (Tue)
-
-Screened 123 · selected 3
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Phylogeographic diversity and impact on genome architecture of two integrating conjugative elements in Helicobacter pylori](https://doi.org/10.1038/s42003-026-11399-y) — Gutiérrez-Escobar A et al. | Commun Biol | 2026-12-07 | 1011 株 H. pylori 基因组中两类 ICE 普遍存在，货物基因随群体而异，易截短，ICE 间重组可致基因组重排。 | 属于一般 MGE/ICE 的进化与模块化研究（群体层面的货物、截短、重组），其分析思路可迁移，但对象是单一病原菌。 |
-| High | [Synteny and linkage decay in actinobacteriophage pangenomes.](https://doi.org/10.1093/molbev/msag245) — Fendley JM et al. | Mol Biol Evol | 2026-11-03 | 3,425 个 actinobacteriophage 基因组中 synteny 高度保守，附属基因集中于少数位点，同源重组受基因顺序限制。 | 噬菌体 pangenome 的模块化与重组进化，其 LD 衰减分析可借鉴到质粒骨架/货物模块研究。 |
-| High | [Host physiological permissiveness governs cyanobacteria-enhanced plasmid-mediated transfer of antibiotic resistance gene.](https://doi.org/10.1016/j.watres.2026.127498) — Xu J et al. | Water Res | 2026-12-04 | 蓝藻 Microcystis 增强 RP4 质粒接合转移，E. coli 最高 8.7 倍，P. putida ≤1.3 倍，差异由宿主生理 permissiveness 决定。 | 属群落中接合转移动力学与宿主约束，结论可推广；可借鉴宿主生理状态影响质粒转移的思路，但为湿实验。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
