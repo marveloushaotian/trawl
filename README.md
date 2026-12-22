@@ -1,6 +1,19 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-22 00:25. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-23 01:51. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-23 (Wed)
+
+Screened 274 · selected 6
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Ecological stability of Clostridium saudiense strains in the human gut across 6 months and antibiotic treatment](https://doi.org/10.3389/fcimb.2026.1897169) — Miklavcic U et al. | Front Cell Infect Microbiol | 2026-12-22 | 单人6个月内同一物种共存7个C. saudiense菌株；提出基于菌株特异marker基因的宏基因组菌株追踪法 | 可迁移的菌株追踪方法与纵向持续性证据，可借鉴于质粒–宿主菌株水平关联；但仅单人、非质粒。 |
+| High | [A mosaic IncFIB plasmid carrying a multidrug-resistance island in Cronobacter sakazakii ST148 recovered from infant cereal-based food in China.](https://doi.org/10.1016/j.ijfoodmicro.2026.112208) — Li M et al. | Int J Food Microbiol | 2026-12-20 | Cronobacter IncFIB 质粒骨架保守，其 41 kb 耐药岛来自跨物种 Enterobacterales 质粒的模块获得。 |  |
+| High | [Phylogenomic relationships and plasmid diversification of OXA-181-producing Klebsiella pneumoniae isolates from Taiwan.](https://doi.org/10.1016/j.jgar.2026.12.010) — Chen CM et al. | J Glob Antimicrob Resist | 2026-12-21 | 台湾33株OXA-181肺炎克雷伯菌：IncX3-ColKP3质粒跨ST保守传播，另见IS26介导的RepB-ColKP3杂合质粒。 | 虽为临床分离株，但分析了质粒跨谱系传播与IS26重排的结构多样化，可借鉴骨架/模块重组视角。 |
+| High | [A fertility inhibition protein targets the pilus-tip protein VirB5 to restrict the spread of competing plasmids](https://www.biorxiv.org/content/10.64898/2026.12.18.775178) — Baffert, Y. et al. | bioRxiv | 2026-12-21 | Tir 通过靶向 MPFT 菌毛尖蛋白 VirB5 抑制共存质粒转移；Tir 同源物广布于多种不相容群接合质粒 | 质粒间竞争与 fertility inhibition 的机制，可迁移到群落中接合与质粒共存的生态解释；虽为湿实验但有泛化的比较基因组结论。 |
+| High | [Tail-dependent superinfection exclusion between phage satellites](https://www.biorxiv.org/content/10.64898/2026.12.20.775658) — Rizkalla, M. et al. | bioRxiv | 2026-12-21 | PLE噬菌体卫星的 SepA 依据 tail module 组成排斥其他 PLE 变体的转导，形成 chimeric tail 虚拟体。 | MGE 间竞争与排斥的机制，属 MGE 边界与相互作用（防御位于 MGE 上）；湿实验，可借鉴其共存约束思路。 |
+| High | [Sequences of plasmids strongly influence their natural transformation efficiency in Vibrio natriegens](https://www.biorxiv.org/content/10.64898/2026.12.19.775330) — Fan, I. et al. | bioRxiv | 2026-12-22 | Vibrio natriegens 中不同质粒的自然转化效率相差数个数量级，multimer 远高于 monomer，且受 copy number 等因素影响。 | 属一般 MGE/HGT 机制：质粒序列与性质如何影响自然转化传播，可迁移理解质粒传播，但非宏基因组方法。 |
 
 ## 2026-12-22 (Tue)
 
@@ -137,17 +150,6 @@ Screened 384 · selected 6
 | High | [An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA](https://www.biorxiv.org/content/10.64898/2026.12.04.771490) — Sevillia, V. et al. | bioRxiv | 2026-12-08 | 古菌病毒 SoV 与卫星 SoS 构成新系统，SoS 劫持 SoV 结构蛋白，互作随 SoS/SoV 比例在共生与寄生间切换。 | 属于共感染 MGE 间互作与边界的实验证据，可为质粒–噬菌体联合生态提供概念参考；湿实验、非肠道。 |
 | High | [Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins](https://www.biorxiv.org/content/10.64898/2026.12.06.769917) — Fremin, B. J. et al. | bioRxiv | 2026-12-09 | MiniProt Suite 仅凭氨基酸序列分类 phage 小蛋白，在 IMG/VR 4.0 中发现 34,811 个候选 AMP 和 818 个 entericidin，并应用于 1,013 份婴儿肠道 virome 样本。 | 主体是小蛋白功能注释，与质粒无关；婴儿肠道 virome 的应用部分可参考，可借鉴其注释 phage 未知蛋白的思路。 |
 | High | [Micro-evolution of phage-bacteria interactions in natural populations](https://www.biorxiv.org/content/10.64898/2026.12.08.772219) — Bernard, C. et al. | bioRxiv | 2026-12-09 | 自然 Vibrio crassostreae 与裂解性噬菌体的 26,713 对互作显示，感染谱变异关联 MGE 整合、噬菌体重组及受体/防御系统替换。 | 属噬菌体–宿主微进化生态，涉及 MGE 整合与防御系统；其互作矩阵嵌套/模块分析可借鉴到质粒–宿主关联，非核心主线。 |
-
-## 2026-12-09 (Wed)
-
-Screened 303 · selected 4
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Cophylogenetic inference of virus-host interactions using CoEvoLink](https://doi.org/10.1101/gr.282195.126) — Chowdhury M et al. | Genome Res | 2026-12-08 | CoEvoLink 用病毒–宿主 cophylogeny 的 parsimony 框架整合序列特征，在宏基因组 benchmark 上提升 phage-host 预测。 | 非质粒专属但方法可迁移：可借鉴其 cophylogeny 思路做质粒–宿主预测，属宿主范围预测的新方法。 |
-| High | [Conjugation promotes allele segregation in multicopy plasmids](https://doi.org/10.1038/s41467-026-79454-0) — Hartmann L et al. | Nat Commun | 2026-12-08 | Conjugation 通过产生 homoplasmic 受体加速多拷贝质粒 allele segregation，效应随 copy number 与转移频率增大。 | 质粒拷贝数与维持/进化的理论加实验，属 High；可借鉴 heteroplasmy 概念理解宏基因组中质粒变异。 |
-| High | [Multi-Omics Processing Pipeline (MOPP): coverage-guided denoising of microbial metagenomic, metatranscriptomic, and metatranslatomic profiles](https://doi.org/10.1128/msystems.00584-26) — Weng Y et al. | mSystems | 2026-12-08 | MOPP 用匹配宏基因组的 coverage breadth 构建样本特异参考库，减少短 read 的假阳性比对（F1 从 0.02 升至 0.61）。 | 非质粒方法，但 breadth 过滤冗余参考、抑制 read 误归属的思路可迁移到质粒检出与丰度估计。 |
-| High | [Modular organization of anti-defense islands across phages and plasmids](https://doi.org/10.1128/msystems.01435-26) — Yao J et al. | mSystems | 2026-12-08 | 在 87 万 phage 与 70 万 plasmid 基因组中，anti-defense 基因呈多尺度模块化岛结构，两类 MGE 用不同家族。 | 属 MGE 载体上的防御/反防御与模块化进化，可借鉴其基因邻域比较和 guilt-by-embedding 分析质粒货物模块。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 

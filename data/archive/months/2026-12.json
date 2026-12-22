@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-22"
+   "2026-12-23"
   ]
  ],
  "items": [
@@ -762,6 +762,46 @@
    "run_date": "2026-12-21"
   },
   {
+   "source": "Int J Food Microbiol",
+   "pmid": "43222834",
+   "doi": "10.1016/j.ijfoodmicro.2026.112208",
+   "title": "A mosaic IncFIB plasmid carrying a multidrug-resistance island in Cronobacter sakazakii ST148 recovered from infant cereal-based food in China.",
+   "authors": "Li M, Li N, Zhao J, Bai L, Gan X",
+   "date": "2026-12-20",
+   "url": "https://doi.org/10.1016/j.ijfoodmicro.2026.112208",
+   "grade": "high",
+   "takeaway": "Cronobacter IncFIB 质粒骨架保守，其 41 kb 耐药岛来自跨物种 Enterobacterales 质粒的模块获得。",
+   "run_date": "2026-12-23"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.18.775178",
+   "title": "A fertility inhibition protein targets the pilus-tip protein VirB5 to restrict the spread of competing plasmids",
+   "authors": "Baffert, Y.; Makhloufi, Y.; Codemo, L.; Rouger, Q.; Coluzzi, C.; Val, M.-E.; Cascales, E.; Mace, K.; Lesterlin, C.; Bigot, S.",
+   "date": "2026-12-21",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775178",
+   "grade": "high",
+   "takeaway": "Tir 通过靶向 MPFT 菌毛尖蛋白 VirB5 抑制共存质粒转移；Tir 同源物广布于多种不相容群接合质粒",
+   "reason": "质粒间竞争与 fertility inhibition 的机制，可迁移到群落中接合与质粒共存的生态解释；虽为湿实验但有泛化的比较基因组结论。",
+   "run_date": "2026-12-23"
+  },
+  {
+   "source": "J Glob Antimicrob Resist",
+   "pmid": "43223346",
+   "doi": "10.1016/j.jgar.2026.12.010",
+   "title": "Phylogenomic relationships and plasmid diversification of OXA-181-producing Klebsiella pneumoniae isolates from Taiwan.",
+   "authors": "Chen CM, Lu MC, Chen YC, Tang HL, Chang HL, Chen BH",
+   "date": "2026-12-21",
+   "url": "https://doi.org/10.1016/j.jgar.2026.12.010",
+   "grade": "high",
+   "takeaway": "台湾33株OXA-181肺炎克雷伯菌：IncX3-ColKP3质粒跨ST保守传播，另见IS26介导的RepB-ColKP3杂合质粒。",
+   "reason": "虽为临床分离株，但分析了质粒跨谱系传播与IS26重排的结构多样化，可借鉴骨架/模块重组视角。",
+   "run_date": "2026-12-23"
+  },
+  {
    "source": "NPJ Antimicrob Resist",
    "doi": "10.1038/s44259-026-00311-7",
    "title": "Plasmid backbone remodeling drives antimicrobial resistance-virulence convergence in Klebsiella pneumoniae",
@@ -772,6 +812,48 @@
    "takeaway": "暂无摘要，按标题判断：肺炎克雷伯菌中质粒骨架重塑推动耐药与毒力的融合。",
    "reason": "涉及质粒骨架与货物模块的重组（主线4），虽以单一病原菌为对象，仍至少为 High；需读全文确认。",
    "run_date": "2026-12-22"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.20.775658",
+   "title": "Tail-dependent superinfection exclusion between phage satellites",
+   "authors": "Rizkalla, M.; Mathur, Y.; Seed, K. D.",
+   "date": "2026-12-21",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775658",
+   "grade": "high",
+   "takeaway": "PLE噬菌体卫星的 SepA 依据 tail module 组成排斥其他 PLE 变体的转导，形成 chimeric tail 虚拟体。",
+   "reason": "MGE 间竞争与排斥的机制，属 MGE 边界与相互作用（防御位于 MGE 上）；湿实验，可借鉴其共存约束思路。",
+   "run_date": "2026-12-23"
+  },
+  {
+   "source": "Front Cell Infect Microbiol",
+   "doi": "10.3389/fcimb.2026.1897169",
+   "title": "Ecological stability of Clostridium saudiense strains in the human gut across 6 months and antibiotic treatment",
+   "authors": "Miklavcic U, Accetto T, Rupnik M",
+   "date": "2026-12-22",
+   "url": "https://doi.org/10.3389/fcimb.2026.1897169",
+   "grade": "high",
+   "takeaway": "单人6个月内同一物种共存7个C. saudiense菌株；提出基于菌株特异marker基因的宏基因组菌株追踪法",
+   "reason": "可迁移的菌株追踪方法与纵向持续性证据，可借鉴于质粒–宿主菌株水平关联；但仅单人、非质粒。",
+   "run_date": "2026-12-23"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.19.775330",
+   "title": "Sequences of plasmids strongly influence their natural transformation efficiency in Vibrio natriegens",
+   "authors": "Fan, I.; Lee, J.; Ohl, M.; Pierson, A.; Qi, E.; Jiang, M.; Ortiz, S.; Sefogbe, M.; Singh, A.; Rashid, M.; Yu, K.; Berdy, S.; Chui, S.; Clemens, L.; Laker, M.; Iyengar, A.; Jeon, E.; Niedeck, L.; Ning, S.; Thuronyi, B.",
+   "date": "2026-12-22",
+   "version": "1",
+   "category": "molecular biology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775330",
+   "grade": "high",
+   "takeaway": "Vibrio natriegens 中不同质粒的自然转化效率相差数个数量级，multimer 远高于 monomer，且受 copy number 等因素影响。",
+   "reason": "属一般 MGE/HGT 机制：质粒序列与性质如何影响自然转化传播，可迁移理解质粒传播，但非宏基因组方法。",
+   "run_date": "2026-12-23"
   }
  ]
 }
