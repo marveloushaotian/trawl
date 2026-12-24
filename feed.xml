@@ -5,6 +5,55 @@
     <link>https://github.com/marveloushaotian/trawl</link>
     <description>New papers on plasmids, phages and mobile genetic elements, screened daily</description>
     <item>
+      <title>[High] Oxford Nanopore Technologies long-read metagenomic analysis improves resistome and mobilome characterization in pig slaughterhouse environments</title>
+      <link>https://doi.org/10.3389/fmicb.2026.2009178</link>
+      <guid isPermaLink="false">https://doi.org/10.3389/fmicb.2026.2009178</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 短读长与 ONT 长读长宏基因组互补：Illumina 检出更多 ARG 种类，ONT 能重建携带多个 ARG 的质粒区域。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 样本是屠宰场环境，但在宏基因组中比较长短读长的 resistome/mobilome 检出，可借鉴到质粒重建与 benchmark。&lt;/p&gt;&lt;p&gt;Front Microbiol · 2026-12-24 · Fernández-Trapote E, Manfreda C, Ghidini S, Alvarez-Ordóñez A, Cobo-Díaz J&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Time-resolved metagenomics reveals microbiome–resistome crosstalk and population-genomic turnover in a One Health ecosystem</title>
+      <link>https://doi.org/10.1073/pnas.2619915123</link>
+      <guid isPermaLink="false">https://doi.org/10.1073/pnas.2619915123</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; One Health 农场 1 年纵向 500 份宏基因组：菌株共享与 ARG 相关 HGT 网络，及菌株群体基因组更替&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 非婴儿队列，但菌株水平纵向追踪与 ARG HGT 共享网络的分析思路可借鉴到质粒/resistome 纵向研究。&lt;/p&gt;&lt;p&gt;Proc Natl Acad Sci U S A · 2026-12-23 · Xing J, Xu Z, Zhang Y, Zhang H, Zhang Y, Zheng L&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Moisture fluctuations amplify copper-driven phage-mediated antibiotic resistance gene dissemination in soils.</title>
+      <link>https://doi.org/10.1016/j.envint.2026.110672</link>
+      <guid isPermaLink="false">https://doi.org/10.1016/j.envint.2026.110672</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 土壤微宇宙中，Cu 胁迫叠加干湿交替会放大 phage-associated ARGs 丰度，并增强 ARG 噬菌体与耐受宿主互作。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 土壤噬菌体介导 ARG 传播的 virome+宏基因组设计，可借鉴于 phage 携带货物基因分析；但偏描述且证据为相关性。&lt;/p&gt;&lt;p&gt;Environ Int · 2026-12-19 · Shen LQ, Zhang WR, Lin D, Ye YQ, Wang YF, Zhang S&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] DeepLINK-T: Deep Learning Inference for Time Series Data Using Knockoffs and LSTM with Applications to Metagenomic Data.</title>
+      <link>https://doi.org/10.34133/csbj.0308</link>
+      <guid isPermaLink="false">https://doi.org/10.34133/csbj.0308</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; DeepLINK-T 用 LSTM 生成 knockoffs，对纵向宏基因组做可控 FDR 的变量选择，应用于婴儿肠道等数据。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 可借鉴到质粒纵向队列：用 knockoff 控制 FDR，在序列相关数据中筛选质粒/宿主与元数据的关联。&lt;/p&gt;&lt;p&gt;Comput Struct Biotechnol J · 2026-12-22 · Wang K, Zuo W, Zhu Z, Du Y, Yeh YC, Fuhrman JA&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] How well does long-read metagenomics characterize the wastewater resistome? Combining culture-independent and culture-dependent sequencing in an A2O treatment plant.</title>
+      <link>https://doi.org/10.1016/j.wroa.2026.100646</link>
+      <guid isPermaLink="false">https://doi.org/10.1016/j.wroa.2026.100646</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 污水厂 PacBio HiFi 宏基因组回收 5501 个质粒 contig，27-62% ARG 位于质粒骨架；培养富集补出 56 种 ARG。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 长读长宏基因组质粒回收与 ARG 定位可迁移；跨区室质粒谱系富集接合机制；但仅单厂单时间点。&lt;/p&gt;&lt;p&gt;Water Res X · 2026-11-26 · Hwang H, Unno T&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Characterization of two major groups of plasmids from Edwardsiella tarda isolated from Chinese bullfrog farms.</title>
+      <link>https://doi.org/10.1016/j.micres.2026.128895</link>
+      <guid isPermaLink="false">https://doi.org/10.1016/j.micres.2026.128895</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 对385个Edwardsiella质粒做PTU分类，PTU1(IncFII骨架)分三亚型，鉴定6个降低接合效率的新基因。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 属质粒分类（PTU）与接合转移，属主线4；以单一属为对象且多为湿实验，仅作High。&lt;/p&gt;&lt;p&gt;Microbiol Res · 2026-12-17 · Kalinina V, He Q, Chen M, Zhuang M, Li B, Liu X&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] High-resolution dual phage-bacteria lineage tracking reveals coevolutionary dynamics</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.20.775652</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.20.775652</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 双条形码追踪13万λ噬菌体与400株E. coli谱系，发现稀有宿主谱系(低至0.001%)也影响噬菌体动态。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 非MGE载体的噬菌体–宿主共进化实验，但谱系追踪与共变分析思路可借鉴到纵向元件–宿主轨迹建模。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-22 · Koderi Valappil, S.; Johnson, M.; Murray, I.; Selvakumar, H.; Piya, D.; Alayouni, M.; Maucourt, F.; Orihuela, B.; Deutschbauer, A.; Roux, S.; Arkin, A. P.; Meyer, J. R.; Koskella, B.; Mutalik, V. K.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>[High] Ecological stability of Clostridium saudiense strains in the human gut across 6 months and antibiotic treatment</title>
       <link>https://doi.org/10.3389/fcimb.2026.1897169</link>
       <guid isPermaLink="false">https://doi.org/10.3389/fcimb.2026.1897169</guid>
@@ -318,48 +367,6 @@
       <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.07.771820</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0200</pubDate>
       <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; ColE1 质粒在细胞极点聚集会减缓再分配，快速生长的宿主反而质粒丢失率更高，生长速率是稳定性的关键。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 属质粒维持的理论加实验（拷贝数、丢失），可为质粒稳定性与宿主共进化提供机制背景；非宏基因组方法。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-10 · Cortez, M. J.; Giannitsis, C.; Alexander, A. M.; Bennett, M. R.; Igoshin, O. A.; Josic, K.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Oyster Gut as a Potential Ecological Hub: Threshold‐Like Increase in Plasmid Conjugation Under Low‐Dose Tetracycline and Involvement of the Rare Biosphere</title>
-      <link>https://doi.org/10.1111/1462-2920.70520</link>
-      <guid isPermaLink="false">https://doi.org/10.1111/1462-2920.70520</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 牡蛎肠道在低剂量四环素下 RP4 接合转移频率出现阈值样上升，转接合子多来自稀有生物圈类群。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 环境中接合转移动力学与宿主范围的实验证据，属一般 HGT 生态；可借鉴稀有类群作为质粒受体的思路。&lt;/p&gt;&lt;p&gt;Environ Microbiol · 2026-12-08 · Long X, Feng X, Chen L, Wang X, Li X, Mao D&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] A conserved IS26-associated deletion breakpoint in the fosA3 genetic module across diverse plasmids and Gram-negative hosts.</title>
-      <link>https://doi.org/10.1016/j.plasmid.2026.102785</link>
-      <guid isPermaLink="false">https://doi.org/10.1016/j.plasmid.2026.102785</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; fosA3 的 IS26 模块在 18+ 种 replicon 质粒中有保守缺失断点，支持单一起源后随大片段水平移动。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 分析 IS26 耐药模块跨质粒骨架的重组与流动，属模块化进化；可借鉴其模块比对思路，非纯监测。&lt;/p&gt;&lt;p&gt;Plasmid · 2026-12-08 · Tozluyurt A&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Co-occurrence of optrA, poxtA, and cfr(D) in Enterococcus plasmids: structured clustering and assembly-predicted multi-copy configurations of poxtA.</title>
-      <link>https://doi.org/10.1007/s00203-026-05368-6</link>
-      <guid isPermaLink="false">https://doi.org/10.1007/s00203-026-05368-6</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; PLSDB 中 3,157 个 Enterococcus 质粒里，optrA/poxtA/cfr(D) 与其他 ARG 非随机共现；poxtA 多拷贝处于 IS1216 侧翼。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 质粒群体层面的货物基因共现及 IS 介导的模块结构，可借鉴于 ARG 货物关联分析；仅限单一属，深度有限。&lt;/p&gt;&lt;p&gt;Arch Microbiol · 2026-12-09 · Dos Santos LDR, Domingues CPF, Rebelo JS, da Silva Rosa R, Stehling EG, Nogueira T&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.04.771490</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.04.771490</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 古菌病毒 SoV 与卫星 SoS 构成新系统，SoS 劫持 SoV 结构蛋白，互作随 SoS/SoV 比例在共生与寄生间切换。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 属于共感染 MGE 间互作与边界的实验证据，可为质粒–噬菌体联合生态提供概念参考；湿实验、非肠道。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-08 · Sevillia, V.; Sonani, R. R.; Mochizuki, T.; Egelman, E. H.; Krupovic, M.; Cvirkaite-Krupovic, V.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.06.769917</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.06.769917</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; MiniProt Suite 仅凭氨基酸序列分类 phage 小蛋白，在 IMG/VR 4.0 中发现 34,811 个候选 AMP 和 818 个 entericidin，并应用于 1,013 份婴儿肠道 virome 样本。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 主体是小蛋白功能注释，与质粒无关；婴儿肠道 virome 的应用部分可参考，可借鉴其注释 phage 未知蛋白的思路。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-09 · Fremin, B. J.; Wu, R. S.; Guerra, N. I.; Ronda, C.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Micro-evolution of phage-bacteria interactions in natural populations</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.08.772219</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.08.772219</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 自然 Vibrio crassostreae 与裂解性噬菌体的 26,713 对互作显示，感染谱变异关联 MGE 整合、噬菌体重组及受体/防御系统替换。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 属噬菌体–宿主微进化生态，涉及 MGE 整合与防御系统；其互作矩阵嵌套/模块分析可借鉴到质粒–宿主关联，非核心主线。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-09 · Bernard, C.; Labbe, C.; Daszkowski, P.; Lamarche, M.; Diarra, C.; Cahier, K.; Touchon, M.; Le Roux, F.; Rocha, E. P. C.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

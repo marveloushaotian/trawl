@@ -511,6 +511,19 @@
    "run_date": "2026-11-25"
   },
   {
+   "source": "Water Res X",
+   "pmid": "43230190",
+   "doi": "10.1016/j.wroa.2026.100646",
+   "title": "How well does long-read metagenomics characterize the wastewater resistome? Combining culture-independent and culture-dependent sequencing in an A2O treatment plant.",
+   "authors": "Hwang H, Unno T",
+   "date": "2026-11-26",
+   "url": "https://doi.org/10.1016/j.wroa.2026.100646",
+   "grade": "high",
+   "takeaway": "污水厂 PacBio HiFi 宏基因组回收 5501 个质粒 contig，27-62% ARG 位于质粒骨架；培养富集补出 56 种 ARG。",
+   "reason": "长读长宏基因组质粒回收与 ARG 定位可迁移；跨区室质粒谱系富集接合机制；但仅单厂单时间点。",
+   "run_date": "2026-12-24"
+  },
+  {
    "source": "Microbiome",
    "doi": "10.1186/s40168-026-02582-8",
    "title": "VirMake: a flexible and user-friendly pipeline for viral taxonomic and functional characterization from shotgun metagenomic sequencing data",

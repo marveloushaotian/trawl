@@ -1,6 +1,20 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-23 01:51. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-24 18:12. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-24 (Thu)
+
+Screened 394 · selected 7
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [DeepLINK-T: Deep Learning Inference for Time Series Data Using Knockoffs and LSTM with Applications to Metagenomic Data.](https://doi.org/10.34133/csbj.0308) — Wang K et al. | Comput Struct Biotechnol J | 2026-12-22 | DeepLINK-T 用 LSTM 生成 knockoffs，对纵向宏基因组做可控 FDR 的变量选择，应用于婴儿肠道等数据。 | 可借鉴到质粒纵向队列：用 knockoff 控制 FDR，在序列相关数据中筛选质粒/宿主与元数据的关联。 |
+| High | [Moisture fluctuations amplify copper-driven phage-mediated antibiotic resistance gene dissemination in soils.](https://doi.org/10.1016/j.envint.2026.110672) — Shen LQ et al. | Environ Int | 2026-12-19 | 土壤微宇宙中，Cu 胁迫叠加干湿交替会放大 phage-associated ARGs 丰度，并增强 ARG 噬菌体与耐受宿主互作。 | 土壤噬菌体介导 ARG 传播的 virome+宏基因组设计，可借鉴于 phage 携带货物基因分析；但偏描述且证据为相关性。 |
+| High | [Oxford Nanopore Technologies long-read metagenomic analysis improves resistome and mobilome characterization in pig slaughterhouse environments](https://doi.org/10.3389/fmicb.2026.2009178) — Fernández-Trapote E et al. | Front Microbiol | 2026-12-24 | 短读长与 ONT 长读长宏基因组互补：Illumina 检出更多 ARG 种类，ONT 能重建携带多个 ARG 的质粒区域。 | 样本是屠宰场环境，但在宏基因组中比较长短读长的 resistome/mobilome 检出，可借鉴到质粒重建与 benchmark。 |
+| High | [Characterization of two major groups of plasmids from Edwardsiella tarda isolated from Chinese bullfrog farms.](https://doi.org/10.1016/j.micres.2026.128895) — Kalinina V et al. | Microbiol Res | 2026-12-17 | 对385个Edwardsiella质粒做PTU分类，PTU1(IncFII骨架)分三亚型，鉴定6个降低接合效率的新基因。 | 属质粒分类（PTU）与接合转移，属主线4；以单一属为对象且多为湿实验，仅作High。 |
+| High | [Time-resolved metagenomics reveals microbiome–resistome crosstalk and population-genomic turnover in a One Health ecosystem](https://doi.org/10.1073/pnas.2619915123) — Xing J et al. | Proc Natl Acad Sci U S A | 2026-12-23 | One Health 农场 1 年纵向 500 份宏基因组：菌株共享与 ARG 相关 HGT 网络，及菌株群体基因组更替 | 非婴儿队列，但菌株水平纵向追踪与 ARG HGT 共享网络的分析思路可借鉴到质粒/resistome 纵向研究。 |
+| High | [How well does long-read metagenomics characterize the wastewater resistome? Combining culture-independent and culture-dependent sequencing in an A2O treatment plant.](https://doi.org/10.1016/j.wroa.2026.100646) — Hwang H et al. | Water Res X | 2026-11-26 | 污水厂 PacBio HiFi 宏基因组回收 5501 个质粒 contig，27-62% ARG 位于质粒骨架；培养富集补出 56 种 ARG。 | 长读长宏基因组质粒回收与 ARG 定位可迁移；跨区室质粒谱系富集接合机制；但仅单厂单时间点。 |
+| High | [High-resolution dual phage-bacteria lineage tracking reveals coevolutionary dynamics](https://www.biorxiv.org/content/10.64898/2026.12.20.775652) — Koderi Valappil, S. et al. | bioRxiv | 2026-12-22 | 双条形码追踪13万λ噬菌体与400株E. coli谱系，发现稀有宿主谱系(低至0.001%)也影响噬菌体动态。 | 非MGE载体的噬菌体–宿主共进化实验，但谱系追踪与共变分析思路可借鉴到纵向元件–宿主轨迹建模。 |
 
 ## 2026-12-23 (Wed)
 
@@ -137,19 +151,6 @@ Screened 232 · selected 2
 |---|---|---|---|---|---|
 | High | [Plasmid adaptation drives mcr-1 persistence in Escherichia coli in the absence of colistin selection.](https://doi.org/10.1016/j.bioflm.2026.100410) — Wu J et al. | Biofilm | 2026-11-12 | 长期生物膜实验中，mcr-1 质粒丢失 28.2-kb MDR 区以降低代价，在无黏菌素选择下隐性持续。 | 属质粒维持/适应性代价与补偿进化，结合理论模型；质粒模块丢失机制可迁移，但非宏基因组研究。 |
 | High | [Plasmid clustering slows redistribution driving a trade-off between growth and plasmid stability](https://www.biorxiv.org/content/10.64898/2026.12.07.771820) — Cortez, M. J. et al. | bioRxiv | 2026-12-10 | ColE1 质粒在细胞极点聚集会减缓再分配，快速生长的宿主反而质粒丢失率更高，生长速率是稳定性的关键。 | 属质粒维持的理论加实验（拷贝数、丢失），可为质粒稳定性与宿主共进化提供机制背景；非宏基因组方法。 |
-
-## 2026-12-10 (Thu)
-
-Screened 384 · selected 6
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Co-occurrence of optrA, poxtA, and cfr(D) in Enterococcus plasmids: structured clustering and assembly-predicted multi-copy configurations of poxtA.](https://doi.org/10.1007/s00203-026-05368-6) — Dos Santos LDR et al. | Arch Microbiol | 2026-12-09 | PLSDB 中 3,157 个 Enterococcus 质粒里，optrA/poxtA/cfr(D) 与其他 ARG 非随机共现；poxtA 多拷贝处于 IS1216 侧翼。 | 质粒群体层面的货物基因共现及 IS 介导的模块结构，可借鉴于 ARG 货物关联分析；仅限单一属，深度有限。 |
-| High | [Oyster Gut as a Potential Ecological Hub: Threshold‐Like Increase in Plasmid Conjugation Under Low‐Dose Tetracycline and Involvement of the Rare Biosphere](https://doi.org/10.1111/1462-2920.70520) — Long X et al. | Environ Microbiol | 2026-12-08 | 牡蛎肠道在低剂量四环素下 RP4 接合转移频率出现阈值样上升，转接合子多来自稀有生物圈类群。 | 环境中接合转移动力学与宿主范围的实验证据，属一般 HGT 生态；可借鉴稀有类群作为质粒受体的思路。 |
-| High | [A conserved IS26-associated deletion breakpoint in the fosA3 genetic module across diverse plasmids and Gram-negative hosts.](https://doi.org/10.1016/j.plasmid.2026.102785) — Tozluyurt A | Plasmid | 2026-12-08 | fosA3 的 IS26 模块在 18+ 种 replicon 质粒中有保守缺失断点，支持单一起源后随大片段水平移动。 | 分析 IS26 耐药模块跨质粒骨架的重组与流动，属模块化进化；可借鉴其模块比对思路，非纯监测。 |
-| High | [An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA](https://www.biorxiv.org/content/10.64898/2026.12.04.771490) — Sevillia, V. et al. | bioRxiv | 2026-12-08 | 古菌病毒 SoV 与卫星 SoS 构成新系统，SoS 劫持 SoV 结构蛋白，互作随 SoS/SoV 比例在共生与寄生间切换。 | 属于共感染 MGE 间互作与边界的实验证据，可为质粒–噬菌体联合生态提供概念参考；湿实验、非肠道。 |
-| High | [Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins](https://www.biorxiv.org/content/10.64898/2026.12.06.769917) — Fremin, B. J. et al. | bioRxiv | 2026-12-09 | MiniProt Suite 仅凭氨基酸序列分类 phage 小蛋白，在 IMG/VR 4.0 中发现 34,811 个候选 AMP 和 818 个 entericidin，并应用于 1,013 份婴儿肠道 virome 样本。 | 主体是小蛋白功能注释，与质粒无关；婴儿肠道 virome 的应用部分可参考，可借鉴其注释 phage 未知蛋白的思路。 |
-| High | [Micro-evolution of phage-bacteria interactions in natural populations](https://www.biorxiv.org/content/10.64898/2026.12.08.772219) — Bernard, C. et al. | bioRxiv | 2026-12-09 | 自然 Vibrio crassostreae 与裂解性噬菌体的 26,713 对互作显示，感染谱变异关联 MGE 整合、噬菌体重组及受体/防御系统替换。 | 属噬菌体–宿主微进化生态，涉及 MGE 整合与防御系统；其互作矩阵嵌套/模块分析可借鉴到质粒–宿主关联，非核心主线。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
