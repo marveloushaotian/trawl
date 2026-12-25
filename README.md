@@ -1,6 +1,14 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-24 18:12. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-25 02:11. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-25 (Fri)
+
+Screened 95 · selected 1
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Spontaneously induced prophages and extrachromosomal DNA elements are pervasive in acetogenic bacteria](https://www.biorxiv.org/content/10.64898/2026.12.22.776216) — Crippa, D. et al. | bioRxiv | 2026-12-23 | 111株产乙酸菌中 prophage 与 ecDNA 普遍存在，可自发诱导，含 lateral transduction 和染色体切离元件 | 可借鉴 read-level 分析检测自发诱导 prophage 与可切离 ecDNA，及质粒/prophage 边界的模糊性。 |
 
 ## 2026-12-24 (Thu)
 
@@ -142,15 +150,6 @@ Screened 466 · selected 2
 |---|---|---|---|---|---|
 | High | [Genome-scale reconstruction of the bla IMP-1 genetic landscape in Japan in the early 1990s preceding global dissemination](https://doi.org/10.1099/mgen.0.001928) — Norizuki C et al. | Microb Genom | 2026-12-11 | 1990年代初日本42株bla IMP-1分离株中，该基因均位于class 1/3整合子，载体涉及多种质粒、整合型质粒元件和ICE。 | 分析了整合子在不同质粒骨架、ICE间的流动及公共质粒序列的时间变化，属MGE模块化与跨骨架传播；仍基于临床分离株。 |
 | High | [Gene transfer agent production is a conserved feature across the Caulobacterales](https://www.biorxiv.org/content/10.64898/2026.12.09.772651) — Zahrah, D. et al. | bioRxiv | 2026-12-11 | Caulobacterales中GTA产生高度保守；GTA优先包装IS，转移仅限近缘物种，宿主范围窄。 | GTA属噬菌体样HGT元件，与IS等MGE互作并涉及宿主范围，可作MGE边界与HGT生态参考。 |
-
-## 2026-12-11 (Fri)
-
-Screened 232 · selected 2
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Plasmid adaptation drives mcr-1 persistence in Escherichia coli in the absence of colistin selection.](https://doi.org/10.1016/j.bioflm.2026.100410) — Wu J et al. | Biofilm | 2026-11-12 | 长期生物膜实验中，mcr-1 质粒丢失 28.2-kb MDR 区以降低代价，在无黏菌素选择下隐性持续。 | 属质粒维持/适应性代价与补偿进化，结合理论模型；质粒模块丢失机制可迁移，但非宏基因组研究。 |
-| High | [Plasmid clustering slows redistribution driving a trade-off between growth and plasmid stability](https://www.biorxiv.org/content/10.64898/2026.12.07.771820) — Cortez, M. J. et al. | bioRxiv | 2026-12-10 | ColE1 质粒在细胞极点聚集会减缓再分配，快速生长的宿主反而质粒丢失率更高，生长速率是稳定性的关键。 | 属质粒维持的理论加实验（拷贝数、丢失），可为质粒稳定性与宿主共进化提供机制背景；非宏基因组方法。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 

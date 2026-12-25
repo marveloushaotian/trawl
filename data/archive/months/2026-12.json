@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-24"
+   "2026-12-25"
   ]
  ],
  "items": [
@@ -908,6 +908,21 @@
    "takeaway": "Vibrio natriegens 中不同质粒的自然转化效率相差数个数量级，multimer 远高于 monomer，且受 copy number 等因素影响。",
    "reason": "属一般 MGE/HGT 机制：质粒序列与性质如何影响自然转化传播，可迁移理解质粒传播，但非宏基因组方法。",
    "run_date": "2026-12-23"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.22.776216",
+   "title": "Spontaneously induced prophages and extrachromosomal DNA elements are pervasive in acetogenic bacteria",
+   "authors": "Crippa, D.; Priest, T.; Boeer, T.; Homann, L.; Poehlein, A.; Schoelmerich, M. C.",
+   "date": "2026-12-23",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776216",
+   "grade": "high",
+   "takeaway": "111株产乙酸菌中 prophage 与 ecDNA 普遍存在，可自发诱导，含 lateral transduction 和染色体切离元件",
+   "reason": "可借鉴 read-level 分析检测自发诱导 prophage 与可切离 ecDNA，及质粒/prophage 边界的模糊性。",
+   "run_date": "2026-12-25"
   },
   {
    "source": "Proc Natl Acad Sci U S A",
