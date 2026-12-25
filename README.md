@@ -1,6 +1,12 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-25 02:11. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-26 01:57. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-26 (Sat)
+
+Screened 53 · selected 0
+
+No matching papers.
 
 ## 2026-12-25 (Fri)
 
@@ -141,15 +147,6 @@ Screened 198 · selected 3
 | High | [Distinct Gut Viral Alterations as Biomarkers for Colorectal Cancer Diagnosis.](https://doi.org/10.1053/j.gastro.2026.11.021) — Ding Y et al. | Gastroenterology | 2026-12-11 | VLP富集+PacBio长读长组装22,751个肠道病毒基因组（5,204个新），噬菌体标志物可区分CRC与健康对照 | 人类肠道噬菌体长读长资源与宿主预测，方法可借鉴；但主题是疾病生物标志物，非质粒或纵向，故判High。 |
 | High | [Akkermansia genomic phase variation shapes context-dependent host interactions](https://www.biorxiv.org/content/10.64898/2026.12.10.772750) — Ksiezarek, M. et al. | bioRxiv | 2026-12-11 | 在约3000份宏基因组中检出 Akkermansia 的 genomic phase variation（gPV）；同一菌株内个体内时间稳定性高于个体间，婴儿期波动更大。 | 不涉及质粒，但短读长宏基因组检出株内结构变异并做纵向个体内比较的思路，可借鉴到质粒轨迹分析。 |
 | High | [Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden](https://www.biorxiv.org/content/10.64898/2026.12.11.773402) — King, G. A. et al. | bioRxiv | 2026-12-12 | 酵母 2μ 质粒在天然拷贝数下无适应性代价，建模显示这是长期持续的前提；拷贝数失控则产生代价 | 真核 ecDNA，但"零代价+拷贝数平衡"的质粒维持理论可迁移到质粒悖论和拷贝数研究，仅作参考。 |
-
-## 2026-12-12 (Sat)
-
-Screened 466 · selected 2
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Genome-scale reconstruction of the bla IMP-1 genetic landscape in Japan in the early 1990s preceding global dissemination](https://doi.org/10.1099/mgen.0.001928) — Norizuki C et al. | Microb Genom | 2026-12-11 | 1990年代初日本42株bla IMP-1分离株中，该基因均位于class 1/3整合子，载体涉及多种质粒、整合型质粒元件和ICE。 | 分析了整合子在不同质粒骨架、ICE间的流动及公共质粒序列的时间变化，属MGE模块化与跨骨架传播；仍基于临床分离株。 |
-| High | [Gene transfer agent production is a conserved feature across the Caulobacterales](https://www.biorxiv.org/content/10.64898/2026.12.09.772651) — Zahrah, D. et al. | bioRxiv | 2026-12-11 | Caulobacterales中GTA产生高度保守；GTA优先包装IS，转移仅限近缘物种，宿主范围窄。 | GTA属噬菌体样HGT元件，与IS等MGE互作并涉及宿主范围，可作MGE边界与HGT生态参考。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
