@@ -1,6 +1,12 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-26 01:57. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-27 03:28. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-27 (Sun)
+
+Screened 57 · selected 0
+
+No matching papers.
 
 ## 2026-12-26 (Sat)
 
@@ -137,16 +143,6 @@ Screened 155 · selected 1
 | Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
 |---|---|---|---|---|---|
 | **Core** | [Associations Between Intensity of Early Antibiotic Exposure and Antibiotic Resistance Gene Abundance and Diversity in the Preterm Neonatal Gut Microbiome.](https://doi.org/10.21203/rs.3.rs-11612434/v1) — Tariq J et al. | Res Sq | 2026-11-30 | 79 名早产儿 386 份纵向粪便宏基因组：近 7 天 ASI 抗生素强度与 ARG 丰度升高、多样性降低相关。 | 早期生命队列抗生素扰动下 resistome 的纵向研究，命中主线 1；可对照其 ARG 与质粒载体的关联。 |
-
-## 2026-12-13 (Sun)
-
-Screened 198 · selected 3
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Distinct Gut Viral Alterations as Biomarkers for Colorectal Cancer Diagnosis.](https://doi.org/10.1053/j.gastro.2026.11.021) — Ding Y et al. | Gastroenterology | 2026-12-11 | VLP富集+PacBio长读长组装22,751个肠道病毒基因组（5,204个新），噬菌体标志物可区分CRC与健康对照 | 人类肠道噬菌体长读长资源与宿主预测，方法可借鉴；但主题是疾病生物标志物，非质粒或纵向，故判High。 |
-| High | [Akkermansia genomic phase variation shapes context-dependent host interactions](https://www.biorxiv.org/content/10.64898/2026.12.10.772750) — Ksiezarek, M. et al. | bioRxiv | 2026-12-11 | 在约3000份宏基因组中检出 Akkermansia 的 genomic phase variation（gPV）；同一菌株内个体内时间稳定性高于个体间，婴儿期波动更大。 | 不涉及质粒，但短读长宏基因组检出株内结构变异并做纵向个体内比较的思路，可借鉴到质粒轨迹分析。 |
-| High | [Dysregulation of a native eukaryotic plasmid reveals host factors required for surviving high ecDNA burden](https://www.biorxiv.org/content/10.64898/2026.12.11.773402) — King, G. A. et al. | bioRxiv | 2026-12-12 | 酵母 2μ 质粒在天然拷贝数下无适应性代价，建模显示这是长期持续的前提；拷贝数失控则产生代价 | 真核 ecDNA，但"零代价+拷贝数平衡"的质粒维持理论可迁移到质粒悖论和拷贝数研究，仅作参考。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
