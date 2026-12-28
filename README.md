@@ -1,6 +1,12 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-27 03:28. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-28 03:01. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-28 (Mon)
+
+Screened 38 · selected 0
+
+No matching papers.
 
 ## 2026-12-27 (Sun)
 
@@ -135,14 +141,6 @@ Screened 315 · selected 5
 | High | [Prophage 3-encoded small DagJ protein protects Pseudomonas putida against Illiduovirus jumbo phages](https://www.biorxiv.org/content/10.64898/2026.12.11.773470) — Rosendahl, S. et al. | bioRxiv | 2026-12-14 | P. putida 原噬菌体 3 编码的小蛋白 DagJ 是抵抗 Illiduovirus jumbo phage 的唯一免疫因子，抑制噬菌体基因转录。 | 防御系统位于 prophage 上，符合 MGE 载体防御条款；但偏单系统机制，生态学推广有限。 |
 | High | [Genome-resolved metagenomics attributes gut resistome expansion after hematopoietic cell transplantation to a narrow set of bacterial hosts](https://www.biorxiv.org/content/10.64898/2026.12.13.773775) — Lim, P. et al. | bioRxiv | 2026-12-14 | HCT 患者纵向肠道 resistome 扩增主要来自少数耐药谱系的克隆扩张，而非基因在宿主间转移。 | 成人队列，但按个体构建 MAG 库并将 ARG 归属到宿主，可借鉴到婴儿纵向 resistome/质粒宿主关联分析。 |
 | High | [Density-dependent activation of the sedentary chromosomal integron drives phage defense in Vibrio cholerae](https://www.biorxiv.org/content/10.64898/2026.12.12.773516) — Kibby, E. et al. | bioRxiv | 2026-12-14 | 霍乱弧菌 SCI 整合子内的噬菌体防御盒受 quorum sensing 控制，高密度下经内部启动子上调，无需 cassette 重排。 | 防御系统位于整合子（MGE）上，属 High；可借鉴整合子 cassette 的表达调控视角，但为染色体定居型、湿实验。 |
-
-## 2026-12-14 (Mon)
-
-Screened 155 · selected 1
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| **Core** | [Associations Between Intensity of Early Antibiotic Exposure and Antibiotic Resistance Gene Abundance and Diversity in the Preterm Neonatal Gut Microbiome.](https://doi.org/10.21203/rs.3.rs-11612434/v1) — Tariq J et al. | Res Sq | 2026-11-30 | 79 名早产儿 386 份纵向粪便宏基因组：近 7 天 ASI 抗生素强度与 ARG 丰度升高、多样性降低相关。 | 早期生命队列抗生素扰动下 resistome 的纵向研究，命中主线 1；可对照其 ARG 与质粒载体的关联。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
