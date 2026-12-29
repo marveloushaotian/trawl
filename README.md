@@ -1,6 +1,14 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-28 03:01. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-29 02:05. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-29 (Tue)
+
+Screened 255 · selected 1
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Plasmid-Mediated Host Transfers Facilitate the Ecological Connectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted Watersheds.](https://doi.org/10.1021/acs.est.6c10883) — Hu Z et al. | Environ Sci Technol | 2026-12-28 | 流域宏基因组显示 broad-host-range 耐药质粒及 sul cassette 介导畜牧源 ARG 跨生境共享，骨架全球流通。 | 环境质粒组与 ARG 跨宿主流动，结论可推广；可借鉴其 ARG 序列共享与质粒骨架追踪思路，但非婴儿肠道。 |
 
 ## 2026-12-28 (Mon)
 
@@ -129,18 +137,6 @@ Screened 265 · selected 7
 | High | [Phage-mediated horizontal transfer of multidrug resistance islands in the human gut microbiome](https://doi.org/10.1038/s41467-026-80484-x) — He L et al. | Nat Commun | 2026-12-15 | 暂无摘要，按标题判断：人类肠道微生物组中噬菌体介导的多重耐药岛（MDR islands）水平转移。 | 涉及肠道 MGE/HGT 与噬菌体介导的耐药货物流动，与主线 4、5 相关；无摘要故不判 Core，需读全文确认。 |
 | High | [Starship transposons are natural vectors of fungal horizontal gene transfer](https://doi.org/10.1038/s41559-026-03253-5) — Urquhart A et al. | Nat Ecol Evol | 2026-12-15 | Starship 巨型转座子携带数十个货物基因，经 tyrosine recombinase captain 介导在真菌属间发生 HGT；Paecilomyces 中 18–33% 的 Starship 有水平转移证据。 | 对象是真菌，但属于带货物的模块化 MGE 与 HGT 进化，可与质粒/ICE 对照；不直接命中主线。 |
 | High | [Complete single-cell multiomics spanning the microbial tree of life](https://www.biorxiv.org/content/10.64898/2026.12.13.773593) — Sgrizzi, S. R. et al. | bioRxiv | 2026-12-15 | Capsule单细胞方法回收高完整度基因组，并在细胞内解析phage感染、CRISPR记录及群落成员间共享质粒 | 单细胞连接质粒/噬菌体与宿主属主线3方法，可迁移；但样本为环境，质粒分析仅为部分内容，故判High。 |
-
-## 2026-12-15 (Tue)
-
-Screened 315 · selected 5
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| **Core** | [PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data](https://www.biorxiv.org/content/10.64898/2026.12.10.773082) — Chou, J. C.-C. et al. | bioRxiv | 2026-12-14 | PlasTracker 用负二项模型处理宏基因组 Hi-C 接触数，推断质粒–宿主连接及拷贝数；模拟数据中 75% 的质粒–宿主对拷贝数误差在 2 倍内。 | 命中主线 3 的质粒–宿主连接（Hi-C）新方法，并给出拷贝数推断；可借鉴其统计框架，仅有模拟数据验证。 |
-| High | [Integrons and the hidden bacterial immunity.](https://doi.org/10.5802/crbiol.210) — Darracq B et al. | C R Biol | 2026-12-14 | Sedentary chromosomal integrons 是抗噬菌体 defense systems 的巨大储库，Vibrio cholerae 中超过10%的 cassette 具抗噬菌体活性。 | 防御系统位于整合子（MGE）上，属 High；可借鉴 cassette 作为 MGE 货物的功能注释思路。 |
-| High | [Prophage 3-encoded small DagJ protein protects Pseudomonas putida against Illiduovirus jumbo phages](https://www.biorxiv.org/content/10.64898/2026.12.11.773470) — Rosendahl, S. et al. | bioRxiv | 2026-12-14 | P. putida 原噬菌体 3 编码的小蛋白 DagJ 是抵抗 Illiduovirus jumbo phage 的唯一免疫因子，抑制噬菌体基因转录。 | 防御系统位于 prophage 上，符合 MGE 载体防御条款；但偏单系统机制，生态学推广有限。 |
-| High | [Genome-resolved metagenomics attributes gut resistome expansion after hematopoietic cell transplantation to a narrow set of bacterial hosts](https://www.biorxiv.org/content/10.64898/2026.12.13.773775) — Lim, P. et al. | bioRxiv | 2026-12-14 | HCT 患者纵向肠道 resistome 扩增主要来自少数耐药谱系的克隆扩张，而非基因在宿主间转移。 | 成人队列，但按个体构建 MAG 库并将 ARG 归属到宿主，可借鉴到婴儿纵向 resistome/质粒宿主关联分析。 |
-| High | [Density-dependent activation of the sedentary chromosomal integron drives phage defense in Vibrio cholerae](https://www.biorxiv.org/content/10.64898/2026.12.12.773516) — Kibby, E. et al. | bioRxiv | 2026-12-14 | 霍乱弧菌 SCI 整合子内的噬菌体防御盒受 quorum sensing 控制，高密度下经内部启动子上调，无需 cassette 重排。 | 防御系统位于整合子（MGE）上，属 High；可借鉴整合子 cassette 的表达调控视角，但为染色体定居型、湿实验。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 

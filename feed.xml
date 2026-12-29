@@ -5,6 +5,13 @@
     <link>https://github.com/marveloushaotian/trawl</link>
     <description>New papers on plasmids, phages and mobile genetic elements, screened daily</description>
     <item>
+      <title>[High] Plasmid-Mediated Host Transfers Facilitate the Ecological Connectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted Watersheds.</title>
+      <link>https://doi.org/10.1021/acs.est.6c10883</link>
+      <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c10883</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 流域宏基因组显示 broad-host-range 耐药质粒及 sul cassette 介导畜牧源 ARG 跨生境共享，骨架全球流通。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 环境质粒组与 ARG 跨宿主流动，结论可推广；可借鉴其 ARG 序列共享与质粒骨架追踪思路，但非婴儿肠道。&lt;/p&gt;&lt;p&gt;Environ Sci Technol · 2026-12-28 · Hu Z, Zhou J, Wen K, Li J, Yang J, Li J&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>[High] Spontaneously induced prophages and extrachromosomal DNA elements are pervasive in acetogenic bacteria</title>
       <link>https://www.biorxiv.org/content/10.64898/2026.12.22.776216</link>
       <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.22.776216</guid>
@@ -283,41 +290,6 @@
       <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.13.773593</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
       <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Capsule单细胞方法回收高完整度基因组，并在细胞内解析phage感染、CRISPR记录及群落成员间共享质粒&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 单细胞连接质粒/噬菌体与宿主属主线3方法，可迁移；但样本为环境，质粒分析仅为部分内容，故判High。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-15 · Sgrizzi, S. R.; Li, D.; Frates, E.; Zumelzu-Castillo, N.; Jessen, G.; Marlow, J.; Henriksen, J.; Ryon, K. A.; Tierney, B. T.; Srivatsan, S. R.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[Core] PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.10.773082</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.10.773082</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; PlasTracker 用负二项模型处理宏基因组 Hi-C 接触数，推断质粒–宿主连接及拷贝数；模拟数据中 75% 的质粒–宿主对拷贝数误差在 2 倍内。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 命中主线 3 的质粒–宿主连接（Hi-C）新方法，并给出拷贝数推断；可借鉴其统计框架，仅有模拟数据验证。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-14 · Chou, J. C.-C.; Wolf, A.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Integrons and the hidden bacterial immunity.</title>
-      <link>https://doi.org/10.5802/crbiol.210</link>
-      <guid isPermaLink="false">https://doi.org/10.5802/crbiol.210</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Sedentary chromosomal integrons 是抗噬菌体 defense systems 的巨大储库，Vibrio cholerae 中超过10%的 cassette 具抗噬菌体活性。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 防御系统位于整合子（MGE）上，属 High；可借鉴 cassette 作为 MGE 货物的功能注释思路。&lt;/p&gt;&lt;p&gt;C R Biol · 2026-12-14 · Darracq B, Brunie M, Mazel D, Loot C&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Prophage 3-encoded small DagJ protein protects Pseudomonas putida against Illiduovirus jumbo phages</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.11.773470</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.11.773470</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; P. putida 原噬菌体 3 编码的小蛋白 DagJ 是抵抗 Illiduovirus jumbo phage 的唯一免疫因子，抑制噬菌体基因转录。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 防御系统位于 prophage 上，符合 MGE 载体防御条款；但偏单系统机制，生态学推广有限。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-14 · Rosendahl, S.; Ainelo, A.; Brauer, A.; Lipu, A.; Tamman, H.; Horak, R.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Genome-resolved metagenomics attributes gut resistome expansion after hematopoietic cell transplantation to a narrow set of bacterial hosts</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.13.773775</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.13.773775</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; HCT 患者纵向肠道 resistome 扩增主要来自少数耐药谱系的克隆扩张，而非基因在宿主间转移。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 成人队列，但按个体构建 MAG 库并将 ARG 归属到宿主，可借鉴到婴儿纵向 resistome/质粒宿主关联分析。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-14 · Lim, P.; Zhao, L.; Sorgen, A. A.; Ajulo, S.; Hill, L.; Bush, A.; Chao, N. J.; Fodor, A.; Aung, A. D.; Andermann, T. M.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Density-dependent activation of the sedentary chromosomal integron drives phage defense in Vibrio cholerae</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.12.773516</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.12.773516</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 霍乱弧菌 SCI 整合子内的噬菌体防御盒受 quorum sensing 控制，高密度下经内部启动子上调，无需 cassette 重排。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 防御系统位于整合子（MGE）上，属 High；可借鉴整合子 cassette 的表达调控视角，但为染色体定居型、湿实验。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-14 · Kibby, E.; Seed, K.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

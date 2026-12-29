@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "items": [
@@ -947,6 +947,19 @@
    "takeaway": "短读长与 ONT 长读长宏基因组互补：Illumina 检出更多 ARG 种类，ONT 能重建携带多个 ARG 的质粒区域。",
    "reason": "样本是屠宰场环境，但在宏基因组中比较长短读长的 resistome/mobilome 检出，可借鉴到质粒重建与 benchmark。",
    "run_date": "2026-12-24"
+  },
+  {
+   "source": "Environ Sci Technol",
+   "pmid": "43244892",
+   "doi": "10.1021/acs.est.6c10883",
+   "title": "Plasmid-Mediated Host Transfers Facilitate the Ecological Connectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted Watersheds.",
+   "authors": "Hu Z, Zhou J, Wen K, Li J, Yang J, Li J",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1021/acs.est.6c10883",
+   "grade": "high",
+   "takeaway": "流域宏基因组显示 broad-host-range 耐药质粒及 sul cassette 介导畜牧源 ARG 跨生境共享，骨架全球流通。",
+   "reason": "环境质粒组与 ARG 跨宿主流动，结论可推广；可借鉴其 ARG 序列共享与质粒骨架追踪思路，但非婴儿肠道。",
+   "run_date": "2026-12-29"
   }
  ]
 }

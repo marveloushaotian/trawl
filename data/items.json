@@ -1332,5 +1332,18 @@
   "takeaway": "111株产乙酸菌中 prophage 与 ecDNA 普遍存在，可自发诱导，含 lateral transduction 和染色体切离元件",
   "reason": "可借鉴 read-level 分析检测自发诱导 prophage 与可切离 ecDNA，及质粒/prophage 边界的模糊性。",
   "run_date": "2026-12-25"
+ },
+ {
+  "source": "Environ Sci Technol",
+  "pmid": "43244892",
+  "doi": "10.1021/acs.est.6c10883",
+  "title": "Plasmid-Mediated Host Transfers Facilitate the Ecological Connectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted Watersheds.",
+  "authors": "Hu Z, Zhou J, Wen K, Li J, Yang J, Li J",
+  "date": "2026-12-28",
+  "url": "https://doi.org/10.1021/acs.est.6c10883",
+  "grade": "high",
+  "takeaway": "流域宏基因组显示 broad-host-range 耐药质粒及 sul cassette 介导畜牧源 ARG 跨生境共享，骨架全球流通。",
+  "reason": "环境质粒组与 ARG 跨宿主流动，结论可推广；可借鉴其 ARG 序列共享与质粒骨架追踪思路，但非婴儿肠道。",
+  "run_date": "2026-12-29"
  }
 ]
