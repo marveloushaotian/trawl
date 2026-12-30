@@ -5,6 +5,41 @@
     <link>https://github.com/marveloushaotian/trawl</link>
     <description>New papers on plasmids, phages and mobile genetic elements, screened daily</description>
     <item>
+      <title>[Core] A genomic reference for the human gut virome reveals viral signatures with broad disease associations</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.23.776574</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.23.776574</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; HRGV 收录 857,289 个肠道噬菌体基因组（251,038 vOTU），90.6% 已连到宿主，并揭示 virome 与疾病的关联。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 大规模人类肠道噬菌体资源及宿主连接与生态分析，可作 phage 参考库，用于质粒–噬菌体共变。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-29 · Lee, I.; Kim, H.-J.; Kim, W.; Ma, J.; Cha, J. H.; Kim, Y.; Lee, H. B.; Jung, Y.; Kim, J.; Lim, S.; Ahn, S.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Core] The distribution and diversity of plasmid-encoded defense systems vary with plasmid taxonomy and ecology</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.23.776395</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.23.776395</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 分析6万+质粒：超1/3携带defense systems，多见于大型可转移、中等宿主范围的质粒谱系，不同于ARG。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 命中主线4：质粒谱系、宿主范围、移动性与货物关联；可用于质粒功能货物注释与队列分析。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-29 · Jamora, A.; Contarin, R.; Coluzzi, C.; Chevallereau, A.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Core] triMGE: multiclass prediction of mobile genetic elements and phage-plasmid subtyping</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.18.775205</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.18.775205</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; triMGE 用 5-mer 频率把 phage、plasmid、phage-plasmid 分为三类，三分类准确率 91.4%，并做 15 类亚型划分。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 命中主线 3 和 4：质粒/噬菌体序列分类新工具，且单列 phage-plasmid；relatedness-aware 划分下亚型准确率降到 69.3%，可作 benchmark 参考。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-29 · Uddin, M. K.; Vatanen, T.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] paq-1, a novel mobilizable Paraquat resistance gene, drives herbicide-mediated co-selection of Antimicrobial Resistance</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.22.774968</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.22.774968</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 质粒携带的 paq-1 位于可移动复合转座子上，百草枯暴露使接合转移约 40 倍增加，并共选择磺胺耐药。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 涉及 MGE 货物模块、转座子和接合转移的选择压力，属一般 HGT/质粒传播生态；可借鉴非抗生素共选择。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-28 · Makoudi, H.; Hamieh, A.; Zerrouki, H.; Hadjadj, L.; Pinault, L.; Merhej, V.; Vo, T.; Kritiyakan, A.; Chaisiri, K.; Morand, S.; Rolain, J.-M.; Baron, S. A.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[High] Interplay between co-resident prophages shapes prophage replication programs and promotes host genome reorganization</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.29.777263</link>
+      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.29.777263</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0200</pubDate>
+      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Salmonella 中共存的 Gifsy-1/Gifsy-3 prophage 在诱导时竞争，Gifsy-3 调控 Gifsy-1 的复制与丰度，并重塑宿主染色体。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 属 MGE 间相互作用与 prophage 生态；Hi-C 看 MGE–染色体接触，可借鉴到质粒/prophage 共存分析。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-29 · Ponndara, S.; Delhaye, N.; Czarnecki, J.; Bury-Mone, S. G.; Koszul, R.; Cournac, A.; Figueroa-Bossi, N.; Boccard, F.; Bossi, L.; Lioy, V. S.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>[High] Plasmid-Mediated Host Transfers Facilitate the Ecological Connectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted Watersheds.</title>
       <link>https://doi.org/10.1021/acs.est.6c10883</link>
       <guid isPermaLink="false">https://doi.org/10.1021/acs.est.6c10883</guid>
@@ -241,55 +276,6 @@
       <guid isPermaLink="false">https://doi.org/10.1038/s42003-026-11288-4</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0200</pubDate>
       <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 转座子突变库筛选发现 MRSA 中限制噬菌体介导转导和质粒转移的 SauTI 岛，含 Wadjet 样 SMC2–Cbf1 模块。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 宿主染色体防御位点约束 HGT 与质粒转移（主线6），属噬菌体–质粒互作实验，但仅限单一物种。&lt;/p&gt;&lt;p&gt;Commun Biol · 2026-12-16 · Wildfire J, Maree M, Mallinson S, Witney A, Knight G, Lindsay J&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] A novel virus lineage is abundant in viromes from Dehalococcoides -containing mixed cultures</title>
-      <link>https://doi.org/10.1128/aem.01792-26</link>
-      <guid isPermaLink="false">https://doi.org/10.1128/aem.01792-26</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Dehalococcoides 的 IME1 整合型可移动元件（21 个）可能是新型丝状 dsDNA 出芽病毒谱系，介于 IME 与病毒之间&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 模糊 MGE 与噬菌体边界的案例（整合/可移动元件 vs 病毒），可借鉴于 MGE 分类；但环境培养物，非人类肠道。&lt;/p&gt;&lt;p&gt;Appl Environ Microbiol · 2026-12-15 · Nesbø C, Morson N, Molenda O, Lomheim L, Lossouarn J, Maxwell K&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Plasmid competition: an overlooked driver of plasmid ecology and evolution</title>
-      <link>https://doi.org/10.1099/mic.0.001809</link>
-      <guid isPermaLink="false">https://doi.org/10.1099/mic.0.001809</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 综述质粒间竞争（fertility inhibition、R-M、type IV CRISPR）并分析19,317个质粒，提出质粒上隐藏大量竞争系统。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 属质粒生态与进化综述及质粒上防御系统，可借鉴于质粒共现、维持与传播分析；非直接命中宏基因组主线。&lt;/p&gt;&lt;p&gt;Microbiology (Reading) · 2026-12-15 · Ares-Arroyo M, Benz F&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Genomic stability shapes fate of native and non-native E. coli in the gut microbiome</title>
-      <link>https://doi.org/10.1038/s41467-026-80031-8</link>
-      <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80031-8</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 小鼠肠道10个月、3100余株E. coli重分离：本源菌株的core genome、质粒和噬菌体防御系统更稳定。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 可借鉴：肠道内菌株与质粒的纵向轨迹，以及早期适应由MGE相关基因含量变化主导；但样本是小鼠，只有两个菌株。&lt;/p&gt;&lt;p&gt;Nat Commun · 2026-12-15 · Allaband C, Din M, Tiu M, Zayed A, Rahman G, Siguenza N&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] DecoDiPhy: deconvolving phylogenetic distance mixtures</title>
-      <link>https://doi.org/10.1186/s13059-026-04334-1</link>
-      <guid isPermaLink="false">https://doi.org/10.1186/s13059-026-04334-1</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; DecoDiPhy 用混合样本到参考基因组的距离，把过度分散的 per-read 系统发育定位合并成少量带丰度的分支特征。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 处理亲缘相关参考上短读长信号有限的归属问题，思路可迁移到质粒参考集的 read 归属与丰度估计。&lt;/p&gt;&lt;p&gt;Genome Biol · 2026-12-15 · Arasti S, Şapcı A, Rachtman E, El-Kebir M, Mirarab S&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Starship transposons are natural vectors of fungal horizontal gene transfer</title>
-      <link>https://doi.org/10.1038/s41559-026-03253-5</link>
-      <guid isPermaLink="false">https://doi.org/10.1038/s41559-026-03253-5</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Starship 巨型转座子携带数十个货物基因，经 tyrosine recombinase captain 介导在真菌属间发生 HGT；Paecilomyces 中 18–33% 的 Starship 有水平转移证据。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 对象是真菌，但属于带货物的模块化 MGE 与 HGT 进化，可与质粒/ICE 对照；不直接命中主线。&lt;/p&gt;&lt;p&gt;Nat Ecol Evol · 2026-12-15 · Urquhart A, O’Donnell S, Gluck-Thaler E, Vogan A&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Phage-mediated horizontal transfer of multidrug resistance islands in the human gut microbiome</title>
-      <link>https://doi.org/10.1038/s41467-026-80484-x</link>
-      <guid isPermaLink="false">https://doi.org/10.1038/s41467-026-80484-x</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; 暂无摘要，按标题判断：人类肠道微生物组中噬菌体介导的多重耐药岛（MDR islands）水平转移。&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 涉及肠道 MGE/HGT 与噬菌体介导的耐药货物流动，与主线 4、5 相关；无摘要故不判 Core，需读全文确认。&lt;/p&gt;&lt;p&gt;Nat Commun · 2026-12-15 · He L, Zhang W, Wang C, Zou Q, Wang Y&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[High] Complete single-cell multiomics spanning the microbial tree of life</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.12.13.773593</link>
-      <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.13.773593</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0200</pubDate>
-      <description>&lt;p&gt;&lt;b&gt;最重要的结论:&lt;/b&gt; Capsule单细胞方法回收高完整度基因组，并在细胞内解析phage感染、CRISPR记录及群落成员间共享质粒&lt;/p&gt;&lt;p&gt;&lt;b&gt;相关理由:&lt;/b&gt; 单细胞连接质粒/噬菌体与宿主属主线3方法，可迁移；但样本为环境，质粒分析仅为部分内容，故判High。&lt;/p&gt;&lt;p&gt;bioRxiv · 2026-12-15 · Sgrizzi, S. R.; Li, D.; Frates, E.; Zumelzu-Castillo, N.; Jessen, G.; Marlow, J.; Henriksen, J.; Ryon, K. A.; Tierney, B. T.; Srivatsan, S. R.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

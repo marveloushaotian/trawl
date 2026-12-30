@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-29"
+   "2026-12-30"
   ]
  ],
  "items": [
@@ -960,6 +960,81 @@
    "takeaway": "流域宏基因组显示 broad-host-range 耐药质粒及 sul cassette 介导畜牧源 ARG 跨生境共享，骨架全球流通。",
    "reason": "环境质粒组与 ARG 跨宿主流动，结论可推广；可借鉴其 ARG 序列共享与质粒骨架追踪思路，但非婴儿肠道。",
    "run_date": "2026-12-29"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.22.774968",
+   "title": "paq-1, a novel mobilizable Paraquat resistance gene, drives herbicide-mediated co-selection of Antimicrobial Resistance",
+   "authors": "Makoudi, H.; Hamieh, A.; Zerrouki, H.; Hadjadj, L.; Pinault, L.; Merhej, V.; Vo, T.; Kritiyakan, A.; Chaisiri, K.; Morand, S.; Rolain, J.-M.; Baron, S. A.",
+   "date": "2026-12-28",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.774968",
+   "grade": "high",
+   "takeaway": "质粒携带的 paq-1 位于可移动复合转座子上，百草枯暴露使接合转移约 40 倍增加，并共选择磺胺耐药。",
+   "reason": "涉及 MGE 货物模块、转座子和接合转移的选择压力，属一般 HGT/质粒传播生态；可借鉴非抗生素共选择。",
+   "run_date": "2026-12-30"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.23.776574",
+   "title": "A genomic reference for the human gut virome reveals viral signatures with broad disease associations",
+   "authors": "Lee, I.; Kim, H.-J.; Kim, W.; Ma, J.; Cha, J. H.; Kim, Y.; Lee, H. B.; Jung, Y.; Kim, J.; Lim, S.; Ahn, S.",
+   "date": "2026-12-29",
+   "version": "1",
+   "category": "biophysics",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776574",
+   "grade": "core",
+   "takeaway": "HRGV 收录 857,289 个肠道噬菌体基因组（251,038 vOTU），90.6% 已连到宿主，并揭示 virome 与疾病的关联。",
+   "reason": "大规模人类肠道噬菌体资源及宿主连接与生态分析，可作 phage 参考库，用于质粒–噬菌体共变。",
+   "run_date": "2026-12-30"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.29.777263",
+   "title": "Interplay between co-resident prophages shapes prophage replication programs and promotes host genome reorganization",
+   "authors": "Ponndara, S.; Delhaye, N.; Czarnecki, J.; Bury-Mone, S. G.; Koszul, R.; Cournac, A.; Figueroa-Bossi, N.; Boccard, F.; Bossi, L.; Lioy, V. S.",
+   "date": "2026-12-29",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777263",
+   "grade": "high",
+   "takeaway": "Salmonella 中共存的 Gifsy-1/Gifsy-3 prophage 在诱导时竞争，Gifsy-3 调控 Gifsy-1 的复制与丰度，并重塑宿主染色体。",
+   "reason": "属 MGE 间相互作用与 prophage 生态；Hi-C 看 MGE–染色体接触，可借鉴到质粒/prophage 共存分析。",
+   "run_date": "2026-12-30"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.23.776395",
+   "title": "The distribution and diversity of plasmid-encoded defense systems vary with plasmid taxonomy and ecology",
+   "authors": "Jamora, A.; Contarin, R.; Coluzzi, C.; Chevallereau, A.",
+   "date": "2026-12-29",
+   "version": "1",
+   "category": "microbiology",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776395",
+   "grade": "core",
+   "takeaway": "分析6万+质粒：超1/3携带defense systems，多见于大型可转移、中等宿主范围的质粒谱系，不同于ARG。",
+   "reason": "命中主线4：质粒谱系、宿主范围、移动性与货物关联；可用于质粒功能货物注释与队列分析。",
+   "run_date": "2026-12-30"
+  },
+  {
+   "source": "bioRxiv",
+   "doi": "10.64898/2026.12.18.775205",
+   "title": "triMGE: multiclass prediction of mobile genetic elements and phage-plasmid subtyping",
+   "authors": "Uddin, M. K.; Vatanen, T.",
+   "date": "2026-12-29",
+   "version": "1",
+   "category": "bioinformatics",
+   "published_doi": "",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775205",
+   "grade": "core",
+   "takeaway": "triMGE 用 5-mer 频率把 phage、plasmid、phage-plasmid 分为三类，三分类准确率 91.4%，并做 15 类亚型划分。",
+   "reason": "命中主线 3 和 4：质粒/噬菌体序列分类新工具，且单列 phage-plasmid；relatedness-aware 划分下亚型准确率降到 69.3%，可作 benchmark 参考。",
+   "run_date": "2026-12-30"
   }
  ]
 }

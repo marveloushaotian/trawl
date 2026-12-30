@@ -1,6 +1,18 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-29 02:05. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-30 02:34. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-30 (Wed)
+
+Screened 192 · selected 5
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| **Core** | [A genomic reference for the human gut virome reveals viral signatures with broad disease associations](https://www.biorxiv.org/content/10.64898/2026.12.23.776574) — Lee, I. et al. | bioRxiv | 2026-12-29 | HRGV 收录 857,289 个肠道噬菌体基因组（251,038 vOTU），90.6% 已连到宿主，并揭示 virome 与疾病的关联。 | 大规模人类肠道噬菌体资源及宿主连接与生态分析，可作 phage 参考库，用于质粒–噬菌体共变。 |
+| **Core** | [The distribution and diversity of plasmid-encoded defense systems vary with plasmid taxonomy and ecology](https://www.biorxiv.org/content/10.64898/2026.12.23.776395) — Jamora, A. et al. | bioRxiv | 2026-12-29 | 分析6万+质粒：超1/3携带defense systems，多见于大型可转移、中等宿主范围的质粒谱系，不同于ARG。 | 命中主线4：质粒谱系、宿主范围、移动性与货物关联；可用于质粒功能货物注释与队列分析。 |
+| **Core** | [triMGE: multiclass prediction of mobile genetic elements and phage-plasmid subtyping](https://www.biorxiv.org/content/10.64898/2026.12.18.775205) — Uddin, M. K. et al. | bioRxiv | 2026-12-29 | triMGE 用 5-mer 频率把 phage、plasmid、phage-plasmid 分为三类，三分类准确率 91.4%，并做 15 类亚型划分。 | 命中主线 3 和 4：质粒/噬菌体序列分类新工具，且单列 phage-plasmid；relatedness-aware 划分下亚型准确率降到 69.3%，可作 benchmark 参考。 |
+| High | [paq-1, a novel mobilizable Paraquat resistance gene, drives herbicide-mediated co-selection of Antimicrobial Resistance](https://www.biorxiv.org/content/10.64898/2026.12.22.774968) — Makoudi, H. et al. | bioRxiv | 2026-12-28 | 质粒携带的 paq-1 位于可移动复合转座子上，百草枯暴露使接合转移约 40 倍增加，并共选择磺胺耐药。 | 涉及 MGE 货物模块、转座子和接合转移的选择压力，属一般 HGT/质粒传播生态；可借鉴非抗生素共选择。 |
+| High | [Interplay between co-resident prophages shapes prophage replication programs and promotes host genome reorganization](https://www.biorxiv.org/content/10.64898/2026.12.29.777263) — Ponndara, S. et al. | bioRxiv | 2026-12-29 | Salmonella 中共存的 Gifsy-1/Gifsy-3 prophage 在诱导时竞争，Gifsy-3 调控 Gifsy-1 的复制与丰度，并重塑宿主染色体。 | 属 MGE 间相互作用与 prophage 生态；Hi-C 看 MGE–染色体接触，可借鉴到质粒/prophage 共存分析。 |
 
 ## 2026-12-29 (Tue)
 
@@ -123,20 +135,6 @@ Screened 345 · selected 2
 |---|---|---|---|---|---|
 | High | [Systematic screening of barriers to horizontal gene transfer identifies clustering into transfer islands in MRSA](https://doi.org/10.1038/s42003-026-11288-4) — Wildfire J et al. | Commun Biol | 2026-12-16 | 转座子突变库筛选发现 MRSA 中限制噬菌体介导转导和质粒转移的 SauTI 岛，含 Wadjet 样 SMC2–Cbf1 模块。 | 宿主染色体防御位点约束 HGT 与质粒转移（主线6），属噬菌体–质粒互作实验，但仅限单一物种。 |
 | High | [Prokaryotic insertion sequences of Earth’s biomes](https://doi.org/10.1038/s41467-026-79867-x) — Plewka J et al. | Nat Commun | 2026-12-16 | 筛查10,740个宏基因组，构建410万条IS的PAIS图谱，IS携带货物基因并介导HGT。 | 大规模 MGE（IS）资源及生态分析，命中主线4的MGE边界；方法可迁移到质粒/mobilome检出，但非质粒专属。 |
-
-## 2026-12-16 (Wed)
-
-Screened 265 · selected 7
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [A novel virus lineage is abundant in viromes from Dehalococcoides -containing mixed cultures](https://doi.org/10.1128/aem.01792-26) — Nesbø C et al. | Appl Environ Microbiol | 2026-12-15 | Dehalococcoides 的 IME1 整合型可移动元件（21 个）可能是新型丝状 dsDNA 出芽病毒谱系，介于 IME 与病毒之间 | 模糊 MGE 与噬菌体边界的案例（整合/可移动元件 vs 病毒），可借鉴于 MGE 分类；但环境培养物，非人类肠道。 |
-| High | [DecoDiPhy: deconvolving phylogenetic distance mixtures](https://doi.org/10.1186/s13059-026-04334-1) — Arasti S et al. | Genome Biol | 2026-12-15 | DecoDiPhy 用混合样本到参考基因组的距离，把过度分散的 per-read 系统发育定位合并成少量带丰度的分支特征。 | 处理亲缘相关参考上短读长信号有限的归属问题，思路可迁移到质粒参考集的 read 归属与丰度估计。 |
-| High | [Plasmid competition: an overlooked driver of plasmid ecology and evolution](https://doi.org/10.1099/mic.0.001809) — Ares-Arroyo M et al. | Microbiology (Reading) | 2026-12-15 | 综述质粒间竞争（fertility inhibition、R-M、type IV CRISPR）并分析19,317个质粒，提出质粒上隐藏大量竞争系统。 | 属质粒生态与进化综述及质粒上防御系统，可借鉴于质粒共现、维持与传播分析；非直接命中宏基因组主线。 |
-| High | [Genomic stability shapes fate of native and non-native E. coli in the gut microbiome](https://doi.org/10.1038/s41467-026-80031-8) — Allaband C et al. | Nat Commun | 2026-12-15 | 小鼠肠道10个月、3100余株E. coli重分离：本源菌株的core genome、质粒和噬菌体防御系统更稳定。 | 可借鉴：肠道内菌株与质粒的纵向轨迹，以及早期适应由MGE相关基因含量变化主导；但样本是小鼠，只有两个菌株。 |
-| High | [Phage-mediated horizontal transfer of multidrug resistance islands in the human gut microbiome](https://doi.org/10.1038/s41467-026-80484-x) — He L et al. | Nat Commun | 2026-12-15 | 暂无摘要，按标题判断：人类肠道微生物组中噬菌体介导的多重耐药岛（MDR islands）水平转移。 | 涉及肠道 MGE/HGT 与噬菌体介导的耐药货物流动，与主线 4、5 相关；无摘要故不判 Core，需读全文确认。 |
-| High | [Starship transposons are natural vectors of fungal horizontal gene transfer](https://doi.org/10.1038/s41559-026-03253-5) — Urquhart A et al. | Nat Ecol Evol | 2026-12-15 | Starship 巨型转座子携带数十个货物基因，经 tyrosine recombinase captain 介导在真菌属间发生 HGT；Paecilomyces 中 18–33% 的 Starship 有水平转移证据。 | 对象是真菌，但属于带货物的模块化 MGE 与 HGT 进化，可与质粒/ICE 对照；不直接命中主线。 |
-| High | [Complete single-cell multiomics spanning the microbial tree of life](https://www.biorxiv.org/content/10.64898/2026.12.13.773593) — Sgrizzi, S. R. et al. | bioRxiv | 2026-12-15 | Capsule单细胞方法回收高完整度基因组，并在细胞内解析phage感染、CRISPR记录及群落成员间共享质粒 | 单细胞连接质粒/噬菌体与宿主属主线3方法，可迁移；但样本为环境，质粒分析仅为部分内容，故判High。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
