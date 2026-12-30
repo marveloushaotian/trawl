@@ -3,7 +3,7 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-30"
+   "2026-12-31"
   ]
  ],
  "items": [
@@ -935,6 +935,19 @@
    "takeaway": "One Health 农场 1 年纵向 500 份宏基因组：菌株共享与 ARG 相关 HGT 网络，及菌株群体基因组更替",
    "reason": "非婴儿队列，但菌株水平纵向追踪与 ARG HGT 共享网络的分析思路可借鉴到质粒/resistome 纵向研究。",
    "run_date": "2026-12-24"
+  },
+  {
+   "source": "J Hazard Mater",
+   "pmid": "43253734",
+   "doi": "10.1016/j.jhazmat.2026.144611",
+   "title": "Bile acids modulate carbapenem resistance dissemination through plasmid transfer and intestinal colonization.",
+   "authors": "Tan C, Gao Y, Wang H, Wang T, Duan W, Liu D",
+   "date": "2026-12-24",
+   "url": "https://doi.org/10.1016/j.jhazmat.2026.144611",
+   "grade": "high",
+   "takeaway": "胆汁酸（DCA、CDCA）抑制 IncP 与 IncX3-blaNDM-5 质粒接合，DCA/LCA 还限制小鼠肠内 CRE 定植。",
+   "reason": "肠道环境因子调控质粒接合的实验证据，可迁移到肠道质粒转移与维持的生态学解释；湿实验，非核心。",
+   "run_date": "2026-12-31"
   },
   {
    "source": "Front Microbiol",

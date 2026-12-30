@@ -1420,5 +1420,18 @@
   "takeaway": "triMGE 用 5-mer 频率把 phage、plasmid、phage-plasmid 分为三类，三分类准确率 91.4%，并做 15 类亚型划分。",
   "reason": "命中主线 3 和 4：质粒/噬菌体序列分类新工具，且单列 phage-plasmid；relatedness-aware 划分下亚型准确率降到 69.3%，可作 benchmark 参考。",
   "run_date": "2026-12-30"
+ },
+ {
+  "source": "J Hazard Mater",
+  "pmid": "43253734",
+  "doi": "10.1016/j.jhazmat.2026.144611",
+  "title": "Bile acids modulate carbapenem resistance dissemination through plasmid transfer and intestinal colonization.",
+  "authors": "Tan C, Gao Y, Wang H, Wang T, Duan W, Liu D",
+  "date": "2026-12-24",
+  "url": "https://doi.org/10.1016/j.jhazmat.2026.144611",
+  "grade": "high",
+  "takeaway": "胆汁酸（DCA、CDCA）抑制 IncP 与 IncX3-blaNDM-5 质粒接合，DCA/LCA 还限制小鼠肠内 CRE 定植。",
+  "reason": "肠道环境因子调控质粒接合的实验证据，可迁移到肠道质粒转移与维持的生态学解释；湿实验，非核心。",
+  "run_date": "2026-12-31"
  }
 ]

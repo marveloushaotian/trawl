@@ -1,6 +1,14 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-30 02:34. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-31 00:03. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2026-12-31 (Thu)
+
+Screened 198 · selected 1
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Bile acids modulate carbapenem resistance dissemination through plasmid transfer and intestinal colonization.](https://doi.org/10.1016/j.jhazmat.2026.144611) — Tan C et al. | J Hazard Mater | 2026-12-24 | 胆汁酸（DCA、CDCA）抑制 IncP 与 IncX3-blaNDM-5 质粒接合，DCA/LCA 还限制小鼠肠内 CRE 定植。 | 肠道环境因子调控质粒接合的实验证据，可迁移到肠道质粒转移与维持的生态学解释；湿实验，非核心。 |
 
 ## 2026-12-30 (Wed)
 
@@ -126,15 +134,6 @@ Screened 264 · selected 5
 | High | [Gut viral signatures are associated with metabolic phenotypes and weight-loss outcomes after Roux-en-Y gastric bypass.](https://doi.org/10.1016/j.gutmic.2026.100024) — Bak EG et al. | Gut Microbiol | 2026-12-01 | RYGB 后人肠道 virome 个体化且持续存在，群体层面无明显漂移；术前病毒基因组与减重结局相关。 | 人肠道噬菌体纵向动态与病毒–原核共变分析可借鉴；但是肥胖手术队列，非质粒、非婴儿，故不到 Core。 |
 | High | [The P1-like phage P1gmyPossum carries a CapRel M114 antiphage defense system](https://doi.org/10.1128/spectrum.01952-26) — Abdullah M et al. | Microbiol Spectr | 2026-12-17 | P1-like phage-plasmid P1gmyPossum 携带 CapRel M114 抗噬菌体防御系统，触发因子不同于 CapRel SJ46。 | 防御系统位于 phage-plasmid 上，属 MGE 载体防御与 phage-plasmid 边界；湿实验，仅作背景参考。 |
 | High | [Comparative Genomics of the Core Type III Secretion System Locus, Extended T3SS Region, and Pathogenicity Islands in Enteropathogenic Providencia alcalifaciens and P. rustigianii](https://www.biorxiv.org/content/10.64898/2026.12.15.774413) — Albert, M. J. et al. | bioRxiv | 2026-12-16 | 12个Providencia致病质粒的T3SS与PAI比较：PAI边界可变、GC偏低，提示种间质粒交换。 | 分析质粒携带PAI的模块边界、MGE侧翼与种间交换，涉及货物模块进化；样本仅12条，价值有限。 |
-
-## 2026-12-17 (Thu)
-
-Screened 345 · selected 2
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Systematic screening of barriers to horizontal gene transfer identifies clustering into transfer islands in MRSA](https://doi.org/10.1038/s42003-026-11288-4) — Wildfire J et al. | Commun Biol | 2026-12-16 | 转座子突变库筛选发现 MRSA 中限制噬菌体介导转导和质粒转移的 SauTI 岛，含 Wadjet 样 SMC2–Cbf1 模块。 | 宿主染色体防御位点约束 HGT 与质粒转移（主线6），属噬菌体–质粒互作实验，但仅限单一物种。 |
-| High | [Prokaryotic insertion sequences of Earth’s biomes](https://doi.org/10.1038/s41467-026-79867-x) — Plewka J et al. | Nat Commun | 2026-12-16 | 筛查10,740个宏基因组，构建410万条IS的PAIS图谱，IS携带货物基因并介导HGT。 | 大规模 MGE（IS）资源及生态分析，命中主线4的MGE边界；方法可迁移到质粒/mobilome检出，但非质粒专属。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
