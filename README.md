@@ -1,6 +1,18 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2026-12-31 00:03. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2027-01-01 02:28. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2027-01-01 (Fri)
+
+Screened 273 · selected 5
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [The viral fraction of breast milk is a reservoir of antibiotic resistance genes.](https://doi.org/10.1016/j.crfs.2026.101648) — Ramos-Barbero MD et al. | Curr Res Food Sci | 2026-12-17 | 母乳噬菌体组分（53份）携带 ARG（bla TEM 79.2%），且母乳与婴儿粪便 virome 共有 ARG 和噬菌体 3M。 | 母婴 phage–ARG 传递的证据，但仅靠 qPCR 与公共数据、非纵向；可作 mobilome 母婴传递参照。 |
+| High | [PlasTree: a tree-based pipeline for clustering complete plasmids from long-read assemblies.](https://doi.org/10.3389/fbinf.2026.1960213) — Vitkova H et al. | Front Bioinform | 2026-12-16 | PlasTree 融合结构、gene content 与核苷酸组成三层相似性，构建加权共识树来聚类完整质粒。 | 针对质粒模块化/马赛克导致的分类难题（主线4），可对比 PTU/MobMess 聚类；但仅用 30 株分离株且非宏基因组。 |
+| High | [Large plasmids of haloarchaea are reservoirs for antiviral defense systems](https://www.biorxiv.org/content/10.64898/2026.12.30.777508) — Wang, Y. et al. | bioRxiv | 2026-12-30 | 嗜盐古菌大质粒富集抗病毒防御系统；质粒携带的 type V BREX 与 Hachiman 具抗病毒活性。 | 防御系统位于质粒上，并分析了古菌 mobilome 中的富集；可借鉴到质粒货物与防御模块分析。 |
+| High | [Overlooked Phytobacter populations (Enterobacteriaceae)in hospital water systems constitute dynamic reservoirs of antibiotic and metal resistance plasmids](https://www.biorxiv.org/content/10.64898/2026.12.30.776127) — Guerra-Pinto, N. et al. | bioRxiv | 2026-12-30 | 医院水系统5年纵向采样中，Phytobacter谱系、质粒骨架与附属耐药模块动态部分解耦，骨架持续而附属区变化。 | 虽为分离株研究，但分析了质粒骨架持久性与货物模块的解耦，可借鉴到质粒纵向稳定性分析。 |
+| High | [Large serine recombinase-associated integrative elements shape genomes of episymbiotic bacteria](https://www.biorxiv.org/content/10.64898/2026.12.30.777664) — Wang, S. et al. | bioRxiv | 2026-12-31 | Finddel 用长读长宏基因组重建大型 indel，发现 CPR 基因组中富含 LSR 整合元件，多插入 tRNA 基因 | 非质粒但属 MGE 边界与整合元件；长读长宏基因组重建 MGE 及宿主关联的思路可迁移。 |
 
 ## 2026-12-31 (Thu)
 
@@ -122,18 +134,6 @@ Screened 330 · selected 4
 | High | [Long-read characterisation of carbapenemase-encoding plasmids in carbapenem-resistant Klebsiella pneumoniae from Cape Town hospitals](https://doi.org/10.3389/fmicb.2026.1996016) — Cave R et al. | Front Microbiol | 2026-12-18 | 24株CRKP长读长测序：近乎相同的ColKP3/IncX3、pOXA-48质粒跨不同ST谱系共享，同replicon质粒结构各异 | 分析了质粒跨宿主克隆背景的传播与多replicon质粒结构，可借鉴replicon分型与read归属问题；样本量小。 |
 | High | [Plasmid-dependent phage effectively suppress pathogenic bacteria and antibiotic resistance plasmids in the chicken gut microbiome](https://doi.org/10.1093/ismejo/wrag320) — Li J et al. | ISME J | 2026-12-17 | PDP（PRD1）在鸡肠道中将沙门氏菌和 RP4 质粒抑制到检测限以下，并阻止其传给 E. coli。 | 属噬菌体–质粒相互作用实验研究（湿实验也算 High），可为质粒–噬菌体联合生态提供参考。 |
 | High | [A Shiga toxin-encoding prophage interferes with the induction of co-hosted prophages](https://doi.org/10.1038/s41467-026-80418-7) — Hashuel R et al. | Nat Commun | 2026-12-18 | 暂无摘要，按标题判断：产 Shiga 毒素的 prophage 会干扰同宿主其他 prophage 的诱导。 | prophage 间的互作会影响噬菌体生态和 MGE 动态，可借鉴到共宿主 MGE 共变分析；缺摘要，仅凭标题判断。 |
-
-## 2026-12-18 (Fri)
-
-Screened 264 · selected 5
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| **Core** | [Large-scale single-cell long-read genomics enables high-resolution microbiome profiling.](https://doi.org/10.1038/s41592-026-03360-y) — Li M et al. | Nat Methods | 2026-12-16 | CAP-seq 单细胞长读长测序构建约 54,000 个单细胞基因组图谱，揭示 pBI143 质粒的新宿主关联及个体内四个共存变体。 | 命中主线 3：单细胞法做质粒–宿主连接，含抗生素/移植下的动态；可借鉴于验证宿主预测。 |
-| High | [Sleep deprivation promotes plasmid conjugation via microbiota-derived skatole.](https://doi.org/10.1016/j.celrep.2026.118451) — Sun J et al. | Cell Rep | 2026-12-17 | 睡眠剥夺通过菌群来源的 skatole 提高小鼠肠道中耐药质粒的 conjugation 转移，靶点为 AstA。 | 属肠道中接合转移动力学与宿主/代谢物驱动因素，是质粒传播生态的 HGT 研究；为小鼠湿实验，只可作背景借鉴。 |
-| High | [Gut viral signatures are associated with metabolic phenotypes and weight-loss outcomes after Roux-en-Y gastric bypass.](https://doi.org/10.1016/j.gutmic.2026.100024) — Bak EG et al. | Gut Microbiol | 2026-12-01 | RYGB 后人肠道 virome 个体化且持续存在，群体层面无明显漂移；术前病毒基因组与减重结局相关。 | 人肠道噬菌体纵向动态与病毒–原核共变分析可借鉴；但是肥胖手术队列，非质粒、非婴儿，故不到 Core。 |
-| High | [The P1-like phage P1gmyPossum carries a CapRel M114 antiphage defense system](https://doi.org/10.1128/spectrum.01952-26) — Abdullah M et al. | Microbiol Spectr | 2026-12-17 | P1-like phage-plasmid P1gmyPossum 携带 CapRel M114 抗噬菌体防御系统，触发因子不同于 CapRel SJ46。 | 防御系统位于 phage-plasmid 上，属 MGE 载体防御与 phage-plasmid 边界；湿实验，仅作背景参考。 |
-| High | [Comparative Genomics of the Core Type III Secretion System Locus, Extended T3SS Region, and Pathogenicity Islands in Enteropathogenic Providencia alcalifaciens and P. rustigianii](https://www.biorxiv.org/content/10.64898/2026.12.15.774413) — Albert, M. J. et al. | bioRxiv | 2026-12-16 | 12个Providencia致病质粒的T3SS与PAI比较：PAI边界可变、GC偏低，提示种间质粒交换。 | 分析质粒携带PAI的模块边界、MGE侧翼与种间交换，涉及货物模块进化；样本仅12条，价值有限。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
