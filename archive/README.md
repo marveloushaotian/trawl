@@ -4,9 +4,9 @@ Every selected paper, one file per calendar month, by publication date. The dail
 
 | Month | Screened | Selected | Core | Coverage |
 |---|---|---|---|---|
-| [2027-01](2027-01.md) | 65 | 0 | 0 | complete |
-| [2026-12](2026-12.md) | 6102 | 83 | 7 | complete |
-| [2026-11](2026-11.md) | 6279 | 48 | 2 | complete |
+| [2027-01](2027-01.md) | 70 | 0 | 0 | complete |
+| [2026-12](2026-12.md) | 6148 | 84 | 7 | complete |
+| [2026-11](2026-11.md) | 6280 | 48 | 2 | complete |
 | [2026-10](2026-10.md) | 7291 | 60 | 9 | complete |
 | [2026-09](2026-09.md) | 7243 | 63 | 6 | complete |
 | [2026-08](2026-08.md) | 6403 | 44 | 4 | complete |

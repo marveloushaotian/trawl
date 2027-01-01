@@ -1504,5 +1504,18 @@
   "takeaway": "Finddel 用长读长宏基因组重建大型 indel，发现 CPR 基因组中富含 LSR 整合元件，多插入 tRNA 基因",
   "reason": "非质粒但属 MGE 边界与整合元件；长读长宏基因组重建 MGE 及宿主关联的思路可迁移。",
   "run_date": "2027-01-01"
+ },
+ {
+  "source": "Water Res",
+  "pmid": "43262926",
+  "doi": "10.1016/j.watres.2026.127621",
+  "title": "Non-antibiotic contaminants modulate conjugative transfer of antibiotic resistance plasmids in aquatic environments: a critical review.",
+  "authors": "Fang X, Zeng Z, Rong L, Wu L, Mo Y, Zhou Q",
+  "date": "2026-12-28",
+  "url": "https://doi.org/10.1016/j.watres.2026.127621",
+  "grade": "high",
+  "takeaway": "综述非抗生素污染物对水环境中 ARG 质粒接合转移的影响：分五类模式，促进 1.2–200 倍，并建立风险框架。",
+  "reason": "属质粒传播与接合转移的综述，落在主线范围内；可借鉴 T/R 转移指标和剂量响应框架。",
+  "run_date": "2027-01-02"
  }
 ]

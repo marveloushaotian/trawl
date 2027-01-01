@@ -1,6 +1,14 @@
 # trawl
 
-New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2027-01-01 02:28. Everything selected so far, month by month, is in the [archive](archive/).
+New papers on plasmids, phages and mobile genetic elements, screened daily. Last 14 days, newest first. Updated 2027-01-02 00:43. Everything selected so far, month by month, is in the [archive](archive/).
+
+## 2027-01-02 (Sat)
+
+Screened 58 · selected 1
+
+| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
+|---|---|---|---|---|---|
+| High | [Non-antibiotic contaminants modulate conjugative transfer of antibiotic resistance plasmids in aquatic environments: a critical review.](https://doi.org/10.1016/j.watres.2026.127621) — Fang X et al. | Water Res | 2026-12-28 | 综述非抗生素污染物对水环境中 ARG 质粒接合转移的影响：分五类模式，促进 1.2–200 倍，并建立风险框架。 | 属质粒传播与接合转移的综述，落在主线范围内；可借鉴 T/R 转移指标和剂量响应框架。 |
 
 ## 2027-01-01 (Fri)
 
@@ -123,17 +131,6 @@ Screened 97 · selected 3
 | **Core** | [PRIoriT: Revealing the Origins of Transfer Across the Prokaryotic Tree of Life](https://www.biorxiv.org/content/10.64898/2026.12.17.774924) — Ben-Shir, O. et al. | bioRxiv | 2026-12-18 | PRIoriT 用机器学习预测 oriT，使 IMG/PR 质粒中已注释 oriT 增加约十倍，并发现新的 relaxase 与 hijacker 质粒。 | 命中质粒分型/移动性注释（主线3、4）；可补充 MOB 分型，并用于评估宏基因组质粒的转移潜力。 |
 | High | [Integron architecture and the divergent fates of resistance determinants in Salmonella Infantis carrying the pESI megaplasmid.](https://doi.org/10.1016/j.ijfoodmicro.2026.112188) — Cheng DW | Int J Food Microbiol | 2026-12-17 | pESI 巨型质粒的 class 1 整合子区稳定保留，class 2 区逐步丢失，blaCTX-M-65 属易丢失的模块。 | 分析了单一质粒内部耐药模块的差异化命运，以及与染色体和 prophage 的共遗传；可借鉴到质粒的骨架/货物模块化分析。 |
 | High | [Shigellosis caused by Shigella flexneri differs by phylogroup and is associated with pINV instability](https://www.medrxiv.org/content/10.64898/2026.12.17.26370741) — Chong, C. E. et al. | medRxiv | 2026-12-18 | 629株 S. flexneri 的 bGWAS 发现339个疾病相关变异，在毒力质粒 pINV 上富集9倍，Phylogroup 1 的 pINV 不稳定与无症状携带相关。 | 质粒稳定性影响宿主表型的案例，可借鉴 bGWAS 思路做质粒变异–临床关联；但对象是单一病原菌。 |
-
-## 2026-12-19 (Sat)
-
-Screened 330 · selected 4
-
-| Grade | Paper | Source | Published | 最重要的结论 | 相关理由 |
-|---|---|---|---|---|---|
-| High | [Manipulation of evolving early-life gut phageome against pediatric diseases.](https://doi.org/10.1097/cm9.0000000000004354) — Zhou M et al. | Chin Med J (Engl) | 2026-12-17 | 综述：早期生命肠道 phageome 由不稳定动态走向稳定、个体化群落，受母体传递、分娩方式、饮食等驱动。 | 属主线5的早期生命肠道 virome 纵向动态综述，可作背景参考，但偏临床与治疗，未涉及质粒。 |
-| High | [Long-read characterisation of carbapenemase-encoding plasmids in carbapenem-resistant Klebsiella pneumoniae from Cape Town hospitals](https://doi.org/10.3389/fmicb.2026.1996016) — Cave R et al. | Front Microbiol | 2026-12-18 | 24株CRKP长读长测序：近乎相同的ColKP3/IncX3、pOXA-48质粒跨不同ST谱系共享，同replicon质粒结构各异 | 分析了质粒跨宿主克隆背景的传播与多replicon质粒结构，可借鉴replicon分型与read归属问题；样本量小。 |
-| High | [Plasmid-dependent phage effectively suppress pathogenic bacteria and antibiotic resistance plasmids in the chicken gut microbiome](https://doi.org/10.1093/ismejo/wrag320) — Li J et al. | ISME J | 2026-12-17 | PDP（PRD1）在鸡肠道中将沙门氏菌和 RP4 质粒抑制到检测限以下，并阻止其传给 E. coli。 | 属噬菌体–质粒相互作用实验研究（湿实验也算 High），可为质粒–噬菌体联合生态提供参考。 |
-| High | [A Shiga toxin-encoding prophage interferes with the induction of co-hosted prophages](https://doi.org/10.1038/s41467-026-80418-7) — Hashuel R et al. | Nat Commun | 2026-12-18 | 暂无摘要，按标题判断：产 Shiga 毒素的 prophage 会干扰同宿主其他 prophage 的诱导。 | prophage 间的互作会影响噬菌体生态和 MGE 动态，可借鉴到共宿主 MGE 共变分析；缺摘要，仅凭标题判断。 |
 
 Read it as a web page, with search and the whole archive: https://marveloushaotian.github.io/trawl/
 
